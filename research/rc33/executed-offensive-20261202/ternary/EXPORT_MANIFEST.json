@@ -1,0 +1,177 @@
+{
+  "compiled_binaries_distributed": false,
+  "date": "2026-12-02",
+  "files": {
+    "AUDIT_FOUR_CHARTS_ES.md": {
+      "bytes": 9997,
+      "sha256": "ee9fd21178373875abeaf439f1e52bec7c6c41dbf133c3dc14dd54ee12ccd7c3"
+    },
+    "BINARY_PROVENANCE.json": {
+      "bytes": 691,
+      "sha256": "2ed0228280f45b84dde4574b8808c4fc9b32f34530b42717c789b72570903eac"
+    },
+    "BUILD_ENVIRONMENT.json": {
+      "bytes": 233,
+      "sha256": "aa8de1ab5139ed265eb4302db6eabef7d3261941c2a3feab4f2aa163d8dd369e"
+    },
+    "PROVENANCE.json": {
+      "bytes": 3141,
+      "sha256": "9ace62fc420655991a41dd5d676c1db07954a3781118ca601f3f58896583e953"
+    },
+    "README.md": {
+      "bytes": 4980,
+      "sha256": "93e689359e2fca6f69fc0ecf2c18dd566e85be94c4dadcf3fc1e771bc4439f7b"
+    },
+    "RESULTS.json": {
+      "bytes": 2988,
+      "sha256": "73f1cd05346f8ad9dde53274571bf9b4d8d4bc3486529323ef02d84e53404ca6"
+    },
+    "TERNARY_ATLAS_PROOF_ES.md": {
+      "bytes": 8586,
+      "sha256": "43ae9906f3f9769008e408da4d5491261fa5ac266db04b7242cbec09e065bf1b"
+    },
+    "audit_four_charts_numeric.py": {
+      "bytes": 2553,
+      "sha256": "6a1c2076904e8a1740e4e69f9d3e22f1bca5bf59004bf5e5d4aeeff11a7e32d2"
+    },
+    "evidence/AUDIT_FOUR_CHARTS.json": {
+      "bytes": 5696,
+      "sha256": "08feb971e530082f4f5333d6ac5e58e1997b63d894af10d5f24a383f211811d0"
+    },
+    "evidence/box_100.jsonl": {
+      "bytes": 136,
+      "sha256": "393cb48dcb19d370da073aebd4b651fbd68038175b71878e77e69141ae6ba1e6"
+    },
+    "evidence/box_100_summary.json": {
+      "bytes": 235,
+      "sha256": "7538956b0306571f8f4b3329ddd206208002fdeb9605f6f5fbaf4c36f3a7b474"
+    },
+    "evidence/box_20.jsonl": {
+      "bytes": 136,
+      "sha256": "393cb48dcb19d370da073aebd4b651fbd68038175b71878e77e69141ae6ba1e6"
+    },
+    "evidence/box_20_summary.json": {
+      "bytes": 221,
+      "sha256": "c07fb97938a5ed30726760a45c2c51e4500603fef2fad43c9f1da7d0cf94fd1f"
+    },
+    "evidence/control_7_4.jsonl": {
+      "bytes": 136,
+      "sha256": "393cb48dcb19d370da073aebd4b651fbd68038175b71878e77e69141ae6ba1e6"
+    },
+    "evidence/control_7_4_summary.json": {
+      "bytes": 204,
+      "sha256": "da594c6f65106a355abd5f9d4ab58202b6ef61f41dff9b4f56e90e6dedcef14a"
+    },
+    "evidence/four_chart_review_candidate_verification.json": {
+      "bytes": 2259,
+      "sha256": "e9ba2a659977892e4879c9d0da5deabda89c1f0e702cdf82a045d03eb8b6f083"
+    },
+    "evidence/four_chart_review_known_control.jsonl": {
+      "bytes": 930,
+      "sha256": "5f4c506f41d9bfa6ce1e66e5b2e16aed0affbaba05b26de2fcf9ba598481d26b"
+    },
+    "evidence/independent_verification.json": {
+      "bytes": 672,
+      "sha256": "3855e5728621b780b2df49e6946c9f81446c9c349aecbbb07a778d2d3d233a09"
+    },
+    "evidence/overlap_100_50.jsonl": {
+      "bytes": 136,
+      "sha256": "393cb48dcb19d370da073aebd4b651fbd68038175b71878e77e69141ae6ba1e6"
+    },
+    "evidence/overlap_100_50_summary.json": {
+      "bytes": 232,
+      "sha256": "a14d2a843297d2cb01acf22c3641ba6d4ae60774a88550e8534009ab270f4285"
+    },
+    "evidence/portable_verification_preseal.json": {
+      "bytes": 5506,
+      "sha256": "76b59ea7a80fdfe1ef3276234c591cb53745c5d0ff5994aaf62104cc98d1148b"
+    },
+    "evidence/stripe_2000_50.jsonl": {
+      "bytes": 136,
+      "sha256": "393cb48dcb19d370da073aebd4b651fbd68038175b71878e77e69141ae6ba1e6"
+    },
+    "evidence/stripe_2000_50_summary.json": {
+      "bytes": 247,
+      "sha256": "f3f53c4c35540b9451804a5306f6632370f569f05a5029bb6fb62ce421d7969c"
+    },
+    "evidence/stripe_50_2000.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/stripe_50_2000_summary.json": {
+      "bytes": 248,
+      "sha256": "5d3bad4d740a02c6b15bbb2bf4278c8256358f3ea486a2ff4fcfbc6d4fa1c717"
+    },
+    "evidence/tail_d4_b10000.jsonl": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "evidence/tail_d4_b10000_summary.json": {
+      "bytes": 244,
+      "sha256": "8f00b61343298feee0e076ebd113ed38d6b3c832bb2c5ef34920d1723a6ad10d"
+    },
+    "evidence/tail_verification.json": {
+      "bytes": 96,
+      "sha256": "c782821f1f8a27cd2c9ed45c38a9ac3a47dacff1e3721b8ebc87ccb1c4761e00"
+    },
+    "evidence/window_proof_checks.json": {
+      "bytes": 295,
+      "sha256": "38e2bb417ab97050c11d2512922b733c54dc0c17f8f380743811c0c40022c9dd"
+    },
+    "four_charts/four_chart_search_v4.cpp": {
+      "bytes": 14199,
+      "sha256": "49ee942915ab9c4cec725a5ce1fc90d84e94b0a1b51091c932e3f5137656d57d"
+    },
+    "four_charts/fourchart101_result.json": {
+      "bytes": 322,
+      "sha256": "0461d317e613dbe8687c10aefbba5634e3c4b580e716033c596a30569913435a"
+    },
+    "four_charts/fourchart101_v2_result.json": {
+      "bytes": 322,
+      "sha256": "afb814f35d31b9591284e8bc66b7e983201b4f88daaafcd163437566c5763047"
+    },
+    "four_charts/fourchart101_v3_result.json": {
+      "bytes": 322,
+      "sha256": "7488b866194bf1a4bc64cbed5e47224101c154b4f2dd6b7de04f67de49cb19f2"
+    },
+    "four_charts/fourchart101_v4_result.json": {
+      "bytes": 322,
+      "sha256": "05a8cb92db9a444444ccdf6bfbfded48417fdad0c2b59afea99efd873076edb9"
+    },
+    "four_charts/fourchart101_v5_result.json": {
+      "bytes": 323,
+      "sha256": "b31ba44e50357980f0fd561b9d10472686c889ab941bbdcfde617139bffa2681"
+    },
+    "four_charts/fourchart501_v4_candidates.jsonl": {
+      "bytes": 153,
+      "sha256": "0e7c4300d95d3155a3cd874b07073d25ec2a923a1215d1ccde3f223c37be124e"
+    },
+    "four_charts/fourchart501_v4_result.json": {
+      "bytes": 337,
+      "sha256": "2f193401fc1eddcae67055552fdffbf8a0dcce8da39548d84ba0c145ac00f88a"
+    },
+    "four_charts/verify_candidates.py": {
+      "bytes": 4511,
+      "sha256": "d82f4d114b6d4fa1fbf6a5978518c23c6683ee9d0d47703a2a6bf34f8eb505df"
+    },
+    "ternary_atlas.cpp": {
+      "bytes": 6234,
+      "sha256": "c9bc8848489afcc27d17733fc83dcf486ea4b82b3a6205053eccf0bd7febc0f8"
+    },
+    "verify_export.py": {
+      "bytes": 5889,
+      "sha256": "69f10344d4b483baf4cee73df5b8857bd52d51260c2569cda763ac55ae636fd1"
+    },
+    "verify_ternary.py": {
+      "bytes": 4973,
+      "sha256": "e166fcf86192bf0e0b57244f48ce04a377df4f3f1342a94a9f89b47b3efa4532"
+    },
+    "verify_window.py": {
+      "bytes": 1105,
+      "sha256": "91f2c9ea37e4ac24e1e2f0eaedb6cb24cd44d6ffe6c9646878f9bad73bf95392"
+    }
+  },
+  "prior_source_content_included": false,
+  "schema": "RC33_MIN5_PORTABLE_EXPORT_V1",
+  "scope": "New ternary canonical-factor atlas, finalized exact execution reports, and independent review of the binary four-chart atlas. No global uniqueness or MIN5 closure."
+}

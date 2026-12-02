@@ -1,0 +1,19 @@
+{
+  "binaries": [
+    {
+      "bytes": 38160,
+      "corresponding_source": "ternary_atlas.cpp",
+      "distributed": false,
+      "name": "ternary_atlas",
+      "sha256": "3990f889b8a595195582e388b9164541475ee8aaf2400efade1e214e47b1b42e"
+    },
+    {
+      "bytes": 40320,
+      "corresponding_source": "four_charts/four_chart_search_v4.cpp",
+      "distributed": false,
+      "name": "four_chart_review_v4",
+      "sha256": "b369c2ad2ac5a24dadba2d173c758e5fbb257027ceee73980df10d5ec845b6d8"
+    }
+  ],
+  "note": "Historical compiled binaries are identified, not distributed. Portable verification recompiles into a temporary directory; byte identity of a new executable is not assumed."
+}

@@ -1,0 +1,382 @@
+{
+  "status": "PASS",
+  "archive_sha256": "aff1204f7e52a8e9845d461d3d0ba1f4a109cbdee68326f91f83920a92e9021e",
+  "archive_files_verified": 212,
+  "visible_files_matched_to_archive": 31,
+  "runtime_seconds": 6.816881234000903,
+  "subcommands": [
+    {
+      "domain": "binary",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-executed-offensive-281pibjt/binary/verify_export.py",
+        "--output",
+        "/tmp/rc33-executed-offensive-281pibjt/binary_verification_receipt.json"
+      ],
+      "exit_status": 0,
+      "seconds": 2.6899170060023607
+    },
+    {
+      "domain": "ternary",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-executed-offensive-281pibjt/ternary/verify_export.py",
+        "--output",
+        "/tmp/rc33-executed-offensive-281pibjt/ternary_verification_receipt.json"
+      ],
+      "exit_status": 0,
+      "seconds": 3.696020712999598
+    },
+    {
+      "domain": "min1",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-executed-offensive-281pibjt/min1/verify_export.py",
+        "--output",
+        "/tmp/rc33-executed-offensive-281pibjt/min1_verification_receipt.json"
+      ],
+      "exit_status": 0,
+      "seconds": 0.3566642630030401
+    }
+  ],
+  "receipts": {
+    "binary": {
+      "status": "PASS",
+      "artifact_hashes_verified": 22,
+      "frozen_execution_metadata_preserved": true,
+      "completed_census_records_verified": 4,
+      "candidate_records_read": 2,
+      "distinct_original_candidates_reverified": 1,
+      "realizable_cores_reverified": 1,
+      "all_four_divisibility_gates_verified": true,
+      "all_six_base_congruences_verified": true,
+      "all_ten_rational_edges_verified": true,
+      "matches_frozen_verified_union": true,
+      "canonical_box_1501_disjoint_union_verified": true,
+      "compiler_used_for_controls": "g++ (Debian 14.2.0-19) 14.2.0",
+      "control_compile_flags": [
+        "-O3",
+        "-march=native",
+        "-std=c++17",
+        "-fopenmp"
+      ],
+      "genuine_compiled_controls": [
+        {
+          "version": "executed_v4",
+          "source": "four_chart_search_v4.cpp",
+          "source_sha256": "49ee942915ab9c4cec725a5ce1fc90d84e94b0a1b51091c932e3f5137656d57d",
+          "compiled": true,
+          "genuine_orientations_checked": 4,
+          "matches_frozen_control_exactly": true
+        },
+        {
+          "version": "future_v5",
+          "source": "four_chart_search_v5_safe_offsets.cpp",
+          "source_sha256": "f118311168dff98127dee23c7d38ef35bdb6e3221cd249333eb3ce6b4c487408",
+          "compiled": true,
+          "genuine_orientations_checked": 4,
+          "matches_frozen_control_exactly": true
+        }
+      ],
+      "compiled_binaries_distributed": false,
+      "temporary_control_binaries_removed": true,
+      "full_censuses_repeated": false,
+      "global_uniqueness_proved": false
+    },
+    "ternary": {
+      "command_logs": [
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "",
+          "step": "compile_ternary_source"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "1 pairs, 6 cells, 3 windows, 1 four gates, 1 realized, 0.000127311 sec\n",
+          "step": "original_ternary_control"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "137 pairs, 5109 cells, 1037 windows, 1 four gates, 1 realized, 0.00103769 sec\n",
+          "step": "ternary_box20_CRT_enumerator"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\n  \"dynamical_edges\": 10,\n  \"independent_box\": {\n    \"bound\": 20,\n    \"cells_without_support_filter\": 8379,\n    \"matches_cpp\": true,\n    \"pairs_without_support_filter\": 169,\n    \"realized\": [\n      {\n        \"A\": 406,\n        \"C\": 712,\n        \"CRT\": true,\n        \"D\": 1265,\n        \"E\": 557,\n        \"Q\": 731,\n        \"b\": 7,\n        \"base\": \"88011536665779\",\n        \"d\": 4,\n        \"j\": 1,\n        \"period\": \"223336848698040\",\n        \"s\": 16,\n        \"t\": 3\n      }\n    ]\n  },\n  \"verified_files\": {\n    \"/tmp/rc33-export-verify-4u7eaap6/known.jsonl\": 1\n  }\n}\n",
+          "step": "independent_divisor_pair_box20_and_exact_edges"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\n  \"identities_exact\": true,\n  \"continuous_extremum\": {\n    \"alpha\": \"12/5\",\n    \"beta\": \"4/5\",\n    \"L\": \"5/3\",\n    \"U\": \"9/5\",\n    \"weighted_width\": \"16/45\"\n  },\n  \"D_positions_per_Q_max\": 2,\n  \"D_positions_max_if_epsilon_le_2\": 1,\n  \"proof_of_signs\": \"TERNARY_ATLAS_PROOF_ES.md, section 6\"\n}\n",
+          "step": "exact_symbolic_window_bound"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\n  \"101_reports_counters_identical\": true,\n  \"csr_capacity_entries\": {\n    \"1501\": 137171046,\n    \"501\": 13491695,\n    \"701\": 27486364,\n    \"7747\": 4294225896,\n    \"7748\": 4295385008,\n    \"9999\": 7319536362\n  },\n  \"executed_limits_501_701_1501_safe\": true,\n  \"first_uint32_overflow_integer_limit\": 7748,\n  \"gcd135_cell\": {\n    \"F\": -110295,\n    \"G\": -1803735,\n    \"M\": 11424,\n    \"R\": 6767,\n    \"S\": 3,\n    \"b\": 7,\n    \"d\": 17,\n    \"eps\": 1,\n    \"eta\": -1,\n    \"j\": 1,\n    \"u\": 1,\n    \"w\": 24\n  },\n  \"scope\": \"Arithmetic and frozen-report audit only; no repeated 501 census\",\n  \"source_v4_sha256\": \"49ee942915ab9c4cec725a5ce1fc90d84e94b0a1b51091c932e3f5137656d57d\",\n  \"status\": \"PASS\"\n}\n",
+          "step": "four_chart_arithmetic_audit"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "",
+          "step": "compile_frozen_four_chart_v4"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "four genuine known-core orientations verified\n",
+          "step": "four_known_orientations_only"
+        },
+        {
+          "exit_code": 0,
+          "stderr": "",
+          "stdout": "{\"output\": \"/tmp/rc33-export-verify-4u7eaap6/four_candidate.json\", \"realizable_cores\": 1, \"unique_candidates\": 1}\n",
+          "step": "verify_frozen_four_chart_candidate_and_edges"
+        }
+      ],
+      "compiled_binaries_distributed": false,
+      "export_files_modified": false,
+      "export_manifest_sha256": "3769457436c95831642fc1b9f146e14bb651f3905a3e894cf10ae1ee0d4f5748",
+      "four_chart_arithmetic": {
+        "101_reports_counters_identical": true,
+        "csr_capacity_entries": {
+          "1501": 137171046,
+          "501": 13491695,
+          "701": 27486364,
+          "7747": 4294225896,
+          "7748": 4295385008,
+          "9999": 7319536362
+        },
+        "executed_limits_501_701_1501_safe": true,
+        "first_uint32_overflow_integer_limit": 7748,
+        "gcd135_cell": {
+          "F": -110295,
+          "G": -1803735,
+          "M": 11424,
+          "R": 6767,
+          "S": 3,
+          "b": 7,
+          "d": 17,
+          "eps": 1,
+          "eta": -1,
+          "j": 1,
+          "u": 1,
+          "w": 24
+        },
+        "scope": "Arithmetic and frozen-report audit only; no repeated 501 census",
+        "source_v4_sha256": "49ee942915ab9c4cec725a5ce1fc90d84e94b0a1b51091c932e3f5137656d57d",
+        "status": "PASS"
+      },
+      "four_chart_final_candidates_verified": 1,
+      "four_chart_known_orientations_verified": 4,
+      "hashes_verified_before_and_after": 42,
+      "independent_box20": {
+        "bound": 20,
+        "cells_without_support_filter": 8379,
+        "matches_cpp": true,
+        "pairs_without_support_filter": 169,
+        "realized": [
+          {
+            "A": 406,
+            "C": 712,
+            "CRT": true,
+            "D": 1265,
+            "E": 557,
+            "Q": 731,
+            "b": 7,
+            "base": "88011536665779",
+            "d": 4,
+            "j": 1,
+            "period": "223336848698040",
+            "s": 16,
+            "t": 3
+          }
+        ]
+      },
+      "large_censuses_repeated": false,
+      "prior_private_source_contents_required": false,
+      "schema": "RC33_MIN5_PORTABLE_EXPORT_VERIFICATION_V1",
+      "status": "PASS",
+      "ternary_original_control": {
+        "A": 406,
+        "C": 712,
+        "CRT": true,
+        "D": 1265,
+        "E": 557,
+        "Q": 731,
+        "b": 7,
+        "base": "88011536665779",
+        "d": 4,
+        "j": 1,
+        "period": "223336848698040",
+        "s": 16,
+        "t": 3
+      },
+      "window_symbolic_checks": {
+        "D_positions_max_if_epsilon_le_2": 1,
+        "D_positions_per_Q_max": 2,
+        "continuous_extremum": {
+          "L": "5/3",
+          "U": "9/5",
+          "alpha": "12/5",
+          "beta": "4/5",
+          "weighted_width": "16/45"
+        },
+        "identities_exact": true,
+        "proof_of_signs": "TERNARY_ATLAS_PROOF_ES.md, section 6"
+      }
+    },
+    "min1": {
+      "status": "PASS",
+      "seconds": 0.3156271609987016,
+      "manifest_sha256": "003b71f1187eaf8e65cddc06d49e6aaca44daceed3ded4ef6741765f69dc3d79",
+      "checks": {
+        "file_hashes": 145,
+        "fraction_core_bases": [
+          207,
+          208,
+          209,
+          210,
+          211,
+          212,
+          213,
+          214,
+          215,
+          216,
+          217,
+          218,
+          219,
+          220,
+          221,
+          222,
+          223,
+          224,
+          225,
+          226,
+          227,
+          228,
+          229,
+          230,
+          231,
+          232,
+          233,
+          234,
+          235,
+          236,
+          237,
+          238,
+          239,
+          240,
+          241,
+          242,
+          243,
+          244,
+          245,
+          246,
+          247,
+          248,
+          249,
+          250,
+          251,
+          252,
+          253,
+          254,
+          255,
+          256,
+          257,
+          258,
+          259,
+          260
+        ],
+        "known_positive": {
+          "B": 88011536665779,
+          "states": 5,
+          "exact_edges": 10
+        },
+        "mixed_cycle": {
+          "letters": [
+            "T",
+            "S",
+            "T",
+            "S"
+          ],
+          "recovered_states": 5
+        },
+        "independent_full_rational_grids": [
+          {
+            "B": 209,
+            "Q": 200
+          },
+          {
+            "B": 210,
+            "Q": 200
+          },
+          {
+            "B": 231,
+            "Q": 200
+          },
+          {
+            "B": 256,
+            "Q": 200
+          },
+          {
+            "B": 330,
+            "Q": 200
+          },
+          {
+            "B": 2310,
+            "Q": 200
+          }
+        ],
+        "alternate_B207_outputs_identical": true,
+        "bounded_ledger_rows": {
+          "consecutive": 20000,
+          "selected": 56,
+          "CRT_perturbations": 3861
+        },
+        "full_B54_partition_replayed": false
+      },
+      "verifies": [
+        "Byte hashes and export inventory.",
+        "Geometry, rational candidates, closure and terminal SCCs of all 54 reported cores using Fraction.",
+        "The known five-state positive and its genuinely mixed branch cycle.",
+        "Six complete rational-grid controls at Q=200.",
+        "Coverage and declared limits of the bounded-search logs."
+      ],
+      "does_not_verify": [
+        "The imported all-height prefix B<=206.",
+        "A fresh enumeration of all GMP intervals for B=207..260.",
+        "A fresh execution of the 20000-base and CRT bounded searches.",
+        "The exact value of MIN1, a new MIN5 bound, or global binary uniqueness."
+      ],
+      "conclusion": "The export is internally verified. MIN1>=261 depends explicitly on the imported prefix B<=206 and the complete enumerator whose final cores were checked here."
+    }
+  },
+  "scope": [
+    "All packaged source and evidence hashes checked",
+    "Declared exact controls independently rerun by each export verifier",
+    "All 54 final interval cores reconstructed with exact arithmetic",
+    "Known binary and ternary witnesses checked against original maps"
+  ],
+  "not_rerun": [
+    "Large binary and ternary factor censuses",
+    "Full initial interval enumeration for all 54 bases",
+    "All 20000 bounded-denominator base scans",
+    "Canonical imported all-height base prefix through 206",
+    "Canonical imported MIN5 lower-bound census"
+  ],
+  "global_goals": {
+    "binary_uniqueness": "OPEN",
+    "MIN1_exact": "OPEN",
+    "MIN5_exact": "OPEN"
+  }
+}

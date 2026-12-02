@@ -103,3 +103,7 @@ lean-records-check:
 .PHONY: strategy-audit-verify
 strategy-audit-verify:
 	$(PYTHON) research/rc33/strategy-audit-20261202/replay.py
+
+.PHONY: executed-offensive-verify
+executed-offensive-verify:
+	$(PYTHON) -B research/rc33/executed-offensive-20261202/verify.py

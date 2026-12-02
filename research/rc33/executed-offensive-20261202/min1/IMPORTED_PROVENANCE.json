@@ -1,0 +1,102 @@
+{
+  "imported_lower_prefix": {
+    "through_base": 206,
+    "replayed_in_this_export": false,
+    "claim": "No high finite closed strongly connected nonpermutational component exists for 2<=B<=206.",
+    "dependency_for_new_bound": "Combining the imported prefix with new complete enumerations for 207<=B<=260 gives MIN1>=261.",
+    "direct_source": {
+      "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+      "commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+      "path": "research/rc33_attack/minima/MIN1_20261202_B206/PROOF_ES.md",
+      "git_blob_sha": "2c8232c8d0a4f6771cd4482bcfa520d3a0ee6de0"
+    },
+    "preceding_prefix_as_recorded_by_B206": {
+      "through_base": 205,
+      "commit": "590a1fece2854e72fdbe257ff1f674a7260dcb54",
+      "proof_blob": "a92b544fe1336c5db05786a4be2c375b1702da16",
+      "receipt_blob": "b3f1966865d1468fb8d71bb1c87049c537471b88"
+    }
+  },
+  "omitted_imports": [
+    {
+      "omitted_local_copy": "B206_PROOF_ES.md",
+      "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+      "commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+      "path": "research/rc33_attack/minima/MIN1_20261202_B206/PROOF_ES.md",
+      "git_blob_sha": "2c8232c8d0a4f6771cd4482bcfa520d3a0ee6de0",
+      "local_copy_sha256": "b5615d26370797a33c2d494d6d9bcedbe7b8f2e0e5165b8d20866db938e8a2cc",
+      "role": "imported_lower_prefix",
+      "contents_in_export": false
+    },
+    {
+      "omitted_local_copy": "B206_scan.cpp",
+      "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+      "commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+      "path": "research/rc33_attack/minima/MIN1_20261202_B206/scan.cpp",
+      "git_blob_sha": "1829f01f717c8fd1e18e6162f438382ef2a4cb20",
+      "local_copy_sha256": "e825b7ae79c5c2347c1bf1f95b30683297183e4fb0068a7e5efc5834dec0529a",
+      "role": "enumerator_provenance",
+      "contents_in_export": false
+    },
+    {
+      "omitted_local_copy": "B206_verify.py",
+      "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+      "commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+      "path": "research/rc33_attack/minima/MIN1_20261202_B206/verify.py",
+      "git_blob_sha": "4c2cd7138fa0d7c1c95287b80ec10013c5bc254e",
+      "local_copy_sha256": "ca1ba0eae7d70b77cad7cfae7ba0d83826fddf4924a075a6557ff3ac3e9e458d",
+      "role": "verifier_provenance",
+      "contents_in_export": false
+    },
+    {
+      "omitted_local_copy": "NEW_THRESHOLD_ES.md",
+      "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+      "commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+      "path": "research/rc33_attack/minima/STRUCTURAL_20261201_NEW_THRESHOLD/PROOF_ES.md",
+      "git_blob_sha": "13f50d9ea87ba675751d91cb9d8034ce873501e1",
+      "local_copy_sha256": "cfb5edaa1269fc0f31c8bce44c5bb5f5613cf89e2cb2b8aa34ac31d5677a0e1d",
+      "role": "context_only",
+      "contents_in_export": false
+    },
+    {
+      "omitted_local_copy": "PRIME_NUMERATOR_RIGIDITY_ES.md",
+      "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+      "commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+      "path": "research/rc33_attack/minima/STRUCTURAL_20261130_PRIME_NUMERATOR_RIGIDITY/PROOF_ES.md",
+      "git_blob_sha": "b3f376b4efcb528290a997db7025562ef0d2fcca",
+      "local_copy_sha256": "327960a93aa01df10c180383126994561957fa053483a6a465597407c830bc7b",
+      "role": "context_only",
+      "contents_in_export": false
+    },
+    {
+      "omitted_local_copy": "interval_survivor_v2.py",
+      "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+      "commit": "356f755d7310ed822e23b2de73ad5aee6a602c0e",
+      "path": "research/rc33/minima/certificate/interval_survivor_v2.py",
+      "git_blob_sha": "1e6f7bef3291101a34a06afffca2324a7af020b5",
+      "local_copy_sha256": "a31a7738eb08539cbd248431d7874512d3dceddf4ba40d04cdf2408dd42c7dd5",
+      "role": "historical_helper_provenance",
+      "contents_in_export": false
+    },
+    {
+      "omitted_local_copy": "verify_intervals_v2.py",
+      "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+      "commit": "356f755d7310ed822e23b2de73ad5aee6a602c0e",
+      "path": "research/rc33/minima/certificate/verify_intervals_v2.py",
+      "git_blob_sha": "9016c94d513269a41ce9a0c1802d5fdfaa909263",
+      "local_copy_sha256": "5394cb298ed6561eab712bbaecfa1e73e434af287d2feabf07bdf52b14d379dc",
+      "role": "historical_helper_provenance",
+      "contents_in_export": false
+    }
+  ],
+  "public_adaptations": {
+    "mixed_scan_cpp": "New local adaptation of the B206 enumerator: arbitrary base argument, local branch selector, raised resource cap. The prior source copy is omitted.",
+    "exact_arithmetic_py": "Self-contained public Fraction primitives replace dependencies on both historical helper modules. Exported verifiers import this module; no private document is required to run them."
+  },
+  "frozen_source_bundle": {
+    "filename": "MIN1_EXACT_207_260_AND_FALSIFICATION.zip",
+    "sha256": "dd2ad21c73d20898ed2fd4980c39cff8092b2e5a4e630dfef3458d281a23095b",
+    "modified": false
+  },
+  "statement": "Identifiers and hashes establish provenance. Imported source contents are intentionally not reproduced. The fast verifier does not certify the imported prefix."
+}

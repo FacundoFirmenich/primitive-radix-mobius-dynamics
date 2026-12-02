@@ -1,0 +1,113 @@
+{
+  "inputs": [
+    "cierre_unicidad/box701_v2_candidates.jsonl",
+    "cierre_unicidad/annulus1501_701_candidates.jsonl",
+    "cierre_unicidad/fourchart501_v4_candidates.jsonl",
+    "cierre_unicidad/rectangle100001_101_u3_candidates.jsonl"
+  ],
+  "unique_candidates": 1,
+  "realizable_cores": 1,
+  "cores": [
+    {
+      "j": 1,
+      "b": 361,
+      "d": 277,
+      "u": 3,
+      "w": 88,
+      "s": 349,
+      "A": 1089859,
+      "C": 1627375,
+      "D": 3121631,
+      "Q": 2087631,
+      "E": 2105745,
+      "F": 5308845633,
+      "G": -55243503807,
+      "primitive_four_gate_candidate": true,
+      "CRT_realizable": true,
+      "B_residue": 2720751096305053288157586672376,
+      "B_modulus": 3245172386374697665101193455750,
+      "B_min_for_core": 2720751096305053288157586672376,
+      "base_congruences": [
+        {
+          "residue": 748713,
+          "modulus": 1089859
+        },
+        {
+          "residue": 1122126,
+          "modulus": 1627375
+        },
+        {
+          "residue": 342730,
+          "modulus": 3121631
+        },
+        {
+          "residue": 2021356,
+          "modulus": 2087631
+        },
+        {
+          "residue": 1,
+          "modulus": 2105745
+        },
+        {
+          "residue": 0,
+          "modulus": 2
+        }
+      ],
+      "all_six_congruences_verified": true,
+      "four_gate_quotients": [
+        69696,
+        3309856,
+        -673629,
+        699624
+      ],
+      "selected_complement_factors": {
+        "a": 3019,
+        "c": 5875
+      },
+      "canonical_factors": {
+        "A_minus": 3019,
+        "A_plus": 361,
+        "C_minus": 5875,
+        "C_plus": 277
+      },
+      "E_C_gcd": 5,
+      "E_Q_gcd": 3,
+      "states": [
+        "1089859/2087631",
+        "1627375/2087631",
+        "1627375/3121631",
+        "2179718/3121631",
+        "1089859/2105745"
+      ],
+      "T_targets": [
+        1,
+        0,
+        3,
+        2,
+        4
+      ],
+      "S_targets": [
+        4,
+        2,
+        1,
+        0,
+        0
+      ],
+      "T_images": [
+        "1627375/2087631",
+        "1089859/2087631",
+        "2179718/3121631",
+        "1627375/3121631",
+        "1089859/2105745"
+      ],
+      "S_images": [
+        "1089859/2105745",
+        "1627375/3121631",
+        "1627375/2087631",
+        "1089859/2087631",
+        "1089859/2087631"
+      ],
+      "all_ten_edges_verified": true
+    }
+  ]
+}

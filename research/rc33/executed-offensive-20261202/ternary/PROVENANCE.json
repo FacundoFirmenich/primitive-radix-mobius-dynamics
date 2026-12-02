@@ -1,0 +1,52 @@
+{
+  "binary_four_chart_proof_reference": {
+    "content_distributed": false,
+    "original_file": "cierre_unicidad/FOUR_CHARTS.md",
+    "sha256_observed_at_audit_start": "6a5dc0785b6ebfdeb1870a711508cd7e4a8a889b922741c5000a2ddf8cce9107",
+    "sha256_observed_when_audit_record_finalized": "312387aaea621afe4256ce0603a59267d80c421ad345a366012c5c22e7730e44"
+  },
+  "prior_sources": [
+    {
+      "content_distributed": false,
+      "git_blob_sha1": "68edc0ce059c435aebc78b6eba1739e51faf5650",
+      "original_bytes_verified_before_export": true,
+      "pinned_url": "https://github.com/FacundoFirmenich/primitive-radix-mobius-dynamics/blob/356f755d7310ed822e23b2de73ad5aee6a602c0e/research/rc33/minima/certificate/index_geometry.py",
+      "source_key": "research/rc33/minima/certificate/index_geometry.py"
+    },
+    {
+      "content_distributed": false,
+      "git_blob_sha1": "ed09065e4670d0f5c8ce607a14e7ef939d81f188",
+      "original_bytes_verified_before_export": true,
+      "pinned_url": "https://github.com/FacundoFirmenich/primitive-radix-mobius-dynamics/blob/356f755d7310ed822e23b2de73ad5aee6a602c0e/research/rc33/minima/certificate/INDEX_PREFIX_PROOF_ES.md",
+      "source_key": "research/rc33/minima/certificate/INDEX_PREFIX_PROOF_ES.md"
+    },
+    {
+      "content_distributed": false,
+      "git_blob_sha1": "c887e80b154427a09616aaf37508f8592ca96f2f",
+      "original_bytes_verified_before_export": true,
+      "pinned_url": "https://github.com/FacundoFirmenich/primitive-radix-mobius-dynamics/blob/356f755d7310ed822e23b2de73ad5aee6a602c0e/research/rc33/minima/certificate/fibre_arithmetic.py",
+      "source_key": "research/rc33/minima/certificate/fibre_arithmetic.py"
+    },
+    {
+      "content_distributed": false,
+      "git_blob_sha1": "79cede952f1d4a4738d0ea2ef4d75f72493edc8a",
+      "original_bytes_verified_before_export": true,
+      "pinned_url": "https://github.com/FacundoFirmenich/Kwantorithmics_mayab_iching/blob/da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02/research/rc33_attack/minima/TRANSVERSAL_20261129_QUOTIENT_FIRST/RECEIPT.json",
+      "source_key": "canonical:research/rc33_attack/minima/TRANSVERSAL_20261129_QUOTIENT_FIRST/RECEIPT.json"
+    },
+    {
+      "content_distributed": false,
+      "git_blob_sha1": "72987359ebc33235dffb92505d7c447b7667e11f",
+      "original_bytes_verified_before_export": true,
+      "pinned_url": "https://github.com/FacundoFirmenich/Kwantorithmics_mayab_iching/blob/da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02/research/rc33_attack/minima/TRANSVERSAL_20261128_SIGNED_BASE/PROOF_ES.md",
+      "source_key": "canonical:research/rc33_attack/minima/TRANSVERSAL_20261128_SIGNED_BASE/PROOF_ES.md"
+    },
+    {
+      "content_distributed": false,
+      "git_blob_sha1": "d1f80e844bc5e1fa167b36bd94c09a697ed966d7",
+      "original_bytes_verified_before_export": true,
+      "pinned_url": "https://github.com/FacundoFirmenich/Kwantorithmics_mayab_iching/blob/da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02/research/rc33_attack/minima/TRANSVERSAL_20261129_NORMAL_D41/PROOF_ES.md",
+      "source_key": "canonical:research/rc33_attack/minima/TRANSVERSAL_20261129_NORMAL_D41/PROOF_ES.md"
+    }
+  ]
+}

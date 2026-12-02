@@ -189,3 +189,13 @@ SAUD5,MIN2,depends_on
 SAUD6,C003,depends_on
 SAUD6,C006,depends_on
 SAUD6,C018,independently_replays_coverage
+EXE1,SAUD1,strengthens
+EXE2,EXE1,depends_on
+EXE2,TARA1,reproduces_witness
+EXE3,C014,depends_on
+EXE4,EXE3,depends_on
+EXE5,C001,depends_on
+EXE6,EXE5,depends_on
+EXE7,C001,depends_on
+EXE8,EXE6,depends_on
+EXE8,MIN2,extends_with_imported_prefix

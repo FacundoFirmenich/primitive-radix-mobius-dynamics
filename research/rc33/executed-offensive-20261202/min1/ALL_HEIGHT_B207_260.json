@@ -1,0 +1,2796 @@
+{
+  "conclusion": "MIN1 >= 261, importing the canonical all-height prefix B <= 206",
+  "method": "complete GMP open-interval enumeration with final Fraction core verification",
+  "full_enumerator_bases": [
+    207,
+    208,
+    209,
+    210,
+    211,
+    212,
+    213,
+    214,
+    215,
+    216,
+    217,
+    218,
+    219,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    234,
+    235,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    245,
+    246,
+    247,
+    248,
+    249,
+    250,
+    251,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260
+  ],
+  "independent_full_partition_control_bases": [
+    54
+  ],
+  "alternate_pruning_replay_bases": [
+    207
+  ],
+  "results": [
+    {
+      "B": 207,
+      "history": [
+        [
+          1,
+          193,
+          193,
+          193
+        ],
+        [
+          2,
+          20092,
+          19995,
+          19769
+        ],
+        [
+          3,
+          526576,
+          469455,
+          427328
+        ],
+        [
+          4,
+          773386,
+          8,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 8,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "68d381d643b2655d632aea21187f205ddd590257b3a5d746768f073733fcf78d",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++"
+    },
+    {
+      "B": 208,
+      "history": [
+        [
+          1,
+          206,
+          204,
+          203
+        ],
+        [
+          2,
+          21014,
+          20601,
+          20346
+        ],
+        [
+          3,
+          529131,
+          455825,
+          412253
+        ],
+        [
+          4,
+          714414,
+          25,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 25,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "6b0627ada95fa30ccd83fbaf6acb1b904359de14f5e8dd382a27ec7d98513c77",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 40.99376291000044
+    },
+    {
+      "B": 209,
+      "history": [
+        [
+          1,
+          198,
+          198,
+          198
+        ],
+        [
+          2,
+          20819,
+          20669,
+          20366
+        ],
+        [
+          3,
+          545764,
+          484026,
+          438764
+        ],
+        [
+          4,
+          797819,
+          28,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 28,
+      "selected_S": 0,
+      "rational_candidates": [
+        "13/16",
+        "133/208",
+        "7/13",
+        "7/8",
+        "8/13"
+      ],
+      "closed_points": [
+        "13/16",
+        "133/208",
+        "7/13",
+        "7/8",
+        "8/13"
+      ],
+      "components": [
+        {
+          "states": [
+            "13/16"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "7/13",
+            "7/8"
+          ],
+          "size": 2,
+          "permutational": true
+        },
+        {
+          "states": [
+            "8/13"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "163159aa685acff2a4ad52273198592cdcbcf098824c9a8aa82f9f512c033c36",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 72.5275749299999
+    },
+    {
+      "B": 210,
+      "history": [
+        [
+          1,
+          204,
+          204,
+          203
+        ],
+        [
+          2,
+          21041,
+          20675,
+          20449
+        ],
+        [
+          3,
+          531357,
+          457393,
+          412115
+        ],
+        [
+          4,
+          710412,
+          80,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 80,
+      "selected_S": 0,
+      "rational_candidates": [
+        "11/19"
+      ],
+      "closed_points": [
+        "11/19"
+      ],
+      "components": [
+        {
+          "states": [
+            "11/19"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "624188d6589d28541af0e9ae72e9b42c237f158b84f0409d5fad17d94831c87d",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 67.14171756799988
+    },
+    {
+      "B": 211,
+      "history": [
+        [
+          1,
+          209,
+          209,
+          207
+        ],
+        [
+          2,
+          22229,
+          21982,
+          21573
+        ],
+        [
+          3,
+          591331,
+          517817,
+          467368
+        ],
+        [
+          4,
+          878344,
+          14,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 14,
+      "selected_S": 0,
+      "rational_candidates": [
+        "14/15",
+        "2/3",
+        "3/5",
+        "4/5",
+        "4/7",
+        "5/6",
+        "5/7",
+        "5/8",
+        "6/7",
+        "7/10",
+        "7/8"
+      ],
+      "closed_points": [
+        "14/15",
+        "2/3",
+        "3/5",
+        "4/5",
+        "4/7",
+        "5/6",
+        "5/7",
+        "5/8",
+        "6/7",
+        "7/10",
+        "7/8"
+      ],
+      "components": [
+        {
+          "states": [
+            "14/15"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/5"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "4/5",
+            "4/7"
+          ],
+          "size": 2,
+          "permutational": true
+        },
+        {
+          "states": [
+            "5/6"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "5/7"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "5/8",
+            "7/8"
+          ],
+          "size": 2,
+          "permutational": true
+        },
+        {
+          "states": [
+            "6/7"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "7/10"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "18f05f592bfb25ef01a06661549a26739d0855b50a2039b52c3d30a55c38e194",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 39.10071411100034
+    },
+    {
+      "B": 212,
+      "history": [
+        [
+          1,
+          209,
+          209,
+          208
+        ],
+        [
+          2,
+          22036,
+          21638,
+          21376
+        ],
+        [
+          3,
+          571732,
+          494019,
+          447396
+        ],
+        [
+          4,
+          794611,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "f9160ba8f8801bb3745460a690d7756e88f1fe8cb0ecadb2750205f53071738c",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 72.0305616200003
+    },
+    {
+      "B": 213,
+      "history": [
+        [
+          1,
+          209,
+          209,
+          208
+        ],
+        [
+          2,
+          22448,
+          22277,
+          21948
+        ],
+        [
+          3,
+          607258,
+          535186,
+          485596
+        ],
+        [
+          4,
+          916563,
+          9,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 9,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "5c859fa3ddaca35991491e62f91d939287e71650941f3b64aebc70f4e5ab4cfb",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 82.00350754099964
+    },
+    {
+      "B": 214,
+      "history": [
+        [
+          1,
+          209,
+          209,
+          208
+        ],
+        [
+          2,
+          22187,
+          21726,
+          21469
+        ],
+        [
+          3,
+          576278,
+          499165,
+          452149
+        ],
+        [
+          4,
+          806964,
+          5,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 5,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "bd504a6c260d4642e078864c74a4d96603858e76ba25937a0c04446043ce34c5",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 36.96627687200089
+    },
+    {
+      "B": 215,
+      "history": [
+        [
+          1,
+          213,
+          213,
+          211
+        ],
+        [
+          2,
+          23129,
+          22863,
+          22527
+        ],
+        [
+          3,
+          627088,
+          553434,
+          502976
+        ],
+        [
+          4,
+          952996,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "dca8afd823574561bf7b0025c66a307f3c1dba626fdc837c7ce45652ac5956e9",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 71.78058781899927
+    },
+    {
+      "B": 216,
+      "history": [
+        [
+          1,
+          206,
+          206,
+          205
+        ],
+        [
+          2,
+          22033,
+          21654,
+          21413
+        ],
+        [
+          3,
+          582943,
+          509085,
+          462464
+        ],
+        [
+          4,
+          844277,
+          30,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 30,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "525931e2cc1d417a1211d861434bfd3d9b169db36a8951967feeb653ece0d75c",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 76.21573553999951
+    },
+    {
+      "B": 217,
+      "history": [
+        [
+          1,
+          214,
+          214,
+          213
+        ],
+        [
+          2,
+          23512,
+          23333,
+          22989
+        ],
+        [
+          3,
+          651897,
+          577572,
+          525041
+        ],
+        [
+          4,
+          1026267,
+          35,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 35,
+      "selected_S": 0,
+      "rational_candidates": [
+        "14/27",
+        "2/3",
+        "3/4",
+        "35/54",
+        "8/9"
+      ],
+      "closed_points": [
+        "14/27",
+        "2/3",
+        "3/4",
+        "8/9"
+      ],
+      "components": [
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/4"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "8/9"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "8edc62980ebac8986e470be314a82eb11f6e0bcf53920b7f41533d286eb58ef6",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 90.31338463199972
+    },
+    {
+      "B": 218,
+      "history": [
+        [
+          1,
+          209,
+          209,
+          208
+        ],
+        [
+          2,
+          22721,
+          22330,
+          22067
+        ],
+        [
+          3,
+          603893,
+          526930,
+          479290
+        ],
+        [
+          4,
+          866400,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "799f2eae0c82ed2d1f7dce2916aa8df62eac87ec7c21bba914f21f9ac04f278f",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 79.98630133199913
+    },
+    {
+      "B": 219,
+      "history": [
+        [
+          1,
+          216,
+          216,
+          216
+        ],
+        [
+          2,
+          23899,
+          23756,
+          23428
+        ],
+        [
+          3,
+          670457,
+          595792,
+          542070
+        ],
+        [
+          4,
+          1069051,
+          7,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 7,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "a72e627d7ea8850304b5dfa7aae1f5ad7d7b43a7782e561fa2ffc29052fa35be",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 94.08438937400024
+    },
+    {
+      "B": 220,
+      "history": [
+        [
+          1,
+          212,
+          212,
+          211
+        ],
+        [
+          2,
+          23334,
+          22996,
+          22727
+        ],
+        [
+          3,
+          632188,
+          553132,
+          504455
+        ],
+        [
+          4,
+          935366,
+          33,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 33,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "82759c0ab7d7956ff64c3c983fbbaf0c0d78b96d988f89847a54f509dbf77372",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 90.23192849400039
+    },
+    {
+      "B": 221,
+      "history": [
+        [
+          1,
+          221,
+          221,
+          221
+        ],
+        [
+          2,
+          24724,
+          24595,
+          24306
+        ],
+        [
+          3,
+          704913,
+          629680,
+          576518
+        ],
+        [
+          4,
+          1164552,
+          56,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 56,
+      "selected_S": 0,
+      "rational_candidates": [
+        "10/11",
+        "11/20",
+        "3/4",
+        "3/5",
+        "39/44",
+        "39/55",
+        "39/68",
+        "4/5",
+        "44/65",
+        "51/52",
+        "51/55",
+        "55/68"
+      ],
+      "closed_points": [
+        "10/11",
+        "11/20",
+        "3/4",
+        "3/5",
+        "39/44",
+        "39/55",
+        "39/68",
+        "4/5",
+        "44/65",
+        "51/52",
+        "51/55",
+        "55/68"
+      ],
+      "components": [
+        {
+          "states": [
+            "10/11"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "11/20"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/4",
+            "3/5"
+          ],
+          "size": 2,
+          "permutational": true
+        },
+        {
+          "states": [
+            "4/5"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "de8cc54bf4554484befbe8e800b73ec98d32d400f4ff19a15aca7b6da2c87654",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 81.12682060499901
+    },
+    {
+      "B": 222,
+      "history": [
+        [
+          1,
+          215,
+          215,
+          214
+        ],
+        [
+          2,
+          23753,
+          23355,
+          23114
+        ],
+        [
+          3,
+          640903,
+          560481,
+          508727
+        ],
+        [
+          4,
+          934943,
+          9,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 9,
+      "selected_S": 0,
+      "rational_candidates": [
+        "13/17"
+      ],
+      "closed_points": [
+        "13/17"
+      ],
+      "components": [
+        {
+          "states": [
+            "13/17"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "38033b8e8f4ec66a963a68534ae9988dc26b54ce264480a41e4e63813723144e",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 89.28007927500039
+    },
+    {
+      "B": 223,
+      "history": [
+        [
+          1,
+          222,
+          222,
+          220
+        ],
+        [
+          2,
+          24957,
+          24720,
+          24287
+        ],
+        [
+          3,
+          698040,
+          613108,
+          557087
+        ],
+        [
+          4,
+          1083424,
+          4,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 4,
+      "selected_S": 0,
+      "rational_candidates": [
+        "2/3"
+      ],
+      "closed_points": [
+        "2/3"
+      ],
+      "components": [
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "e50efbc3721e5e6d7dc27da2103c0ca1613cf8ddbb089d78620731e8283e438d",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 101.89553446199898
+    },
+    {
+      "B": 224,
+      "history": [
+        [
+          1,
+          220,
+          220,
+          219
+        ],
+        [
+          2,
+          24543,
+          24126,
+          23850
+        ],
+        [
+          3,
+          669247,
+          578111,
+          522887
+        ],
+        [
+          4,
+          973336,
+          7,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 7,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "581deb2129eb6a5dc335e73d2d18592eab256781d59518242ce9cd7955b08c8a",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 45.82630704700023
+    },
+    {
+      "B": 225,
+      "history": [
+        [
+          1,
+          216,
+          216,
+          216
+        ],
+        [
+          2,
+          24355,
+          24253,
+          23973
+        ],
+        [
+          3,
+          696980,
+          625595,
+          570916
+        ],
+        [
+          4,
+          1144095,
+          71,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 71,
+      "selected_S": 0,
+      "rational_candidates": [
+        "4/7",
+        "7/8"
+      ],
+      "closed_points": [
+        "4/7",
+        "7/8"
+      ],
+      "components": [
+        {
+          "states": [
+            "4/7"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "7/8"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "4c7a4f91f0259a62d55ab577bda062a42ade9968f65e0d8b929da217b55a6e2c",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 104.72305457599941
+    },
+    {
+      "B": 226,
+      "history": [
+        [
+          1,
+          218,
+          218,
+          217
+        ],
+        [
+          2,
+          24434,
+          24016,
+          23738
+        ],
+        [
+          3,
+          675749,
+          593325,
+          541316
+        ],
+        [
+          4,
+          1021952,
+          10,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 10,
+      "selected_S": 0,
+      "rational_candidates": [
+        "3/5",
+        "5/9"
+      ],
+      "closed_points": [
+        "3/5",
+        "5/9"
+      ],
+      "components": [
+        {
+          "states": [
+            "3/5"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "5/9"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "3c89abd00ab91660b03c3aae155739ecf39dcfbe55100e0896cb741b42dc66b1",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 101.57848825300061
+    },
+    {
+      "B": 227,
+      "history": [
+        [
+          1,
+          222,
+          222,
+          220
+        ],
+        [
+          2,
+          25426,
+          25188,
+          24781
+        ],
+        [
+          3,
+          730585,
+          649985,
+          595254
+        ],
+        [
+          4,
+          1187967,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "41be3a4ddc70ed7332660dca3b12121596363961cac033d96a27bebe9eb72878",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 112.00086774900046
+    },
+    {
+      "B": 228,
+      "history": [
+        [
+          1,
+          221,
+          220,
+          219
+        ],
+        [
+          2,
+          25052,
+          24599,
+          24274
+        ],
+        [
+          3,
+          710134,
+          620721,
+          567918
+        ],
+        [
+          4,
+          1110529,
+          9,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 9,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "133b26133f86a87ba59c5e8e32a139b1b93e48dff47fb9b0623f44aaef28889a",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 106.03689179299909
+    },
+    {
+      "B": 229,
+      "history": [
+        [
+          1,
+          223,
+          223,
+          223
+        ],
+        [
+          2,
+          25759,
+          25549,
+          25180
+        ],
+        [
+          3,
+          746241,
+          666307,
+          610383
+        ],
+        [
+          4,
+          1234179,
+          6,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 6,
+      "selected_S": 0,
+      "rational_candidates": [
+        "12/19",
+        "2/3",
+        "3/4"
+      ],
+      "closed_points": [
+        "12/19",
+        "2/3",
+        "3/4"
+      ],
+      "components": [
+        {
+          "states": [
+            "12/19"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/4"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "572988a0b01223ce1c4d7168eb2aa29a510fcbfe74342d4957d9a9a4a8b811ac",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 57.63179765300083
+    },
+    {
+      "B": 230,
+      "history": [
+        [
+          1,
+          228,
+          226,
+          225
+        ],
+        [
+          2,
+          25904,
+          25471,
+          25206
+        ],
+        [
+          3,
+          725028,
+          640258,
+          586090
+        ],
+        [
+          4,
+          1106653,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "52ff3cd4c534b93baab07e37dddf81ec7cfe73a8c9de30918e79a4b5a0f1a4cd",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 105.74231818499902
+    },
+    {
+      "B": 231,
+      "history": [
+        [
+          1,
+          221,
+          221,
+          221
+        ],
+        [
+          2,
+          25675,
+          25569,
+          25315
+        ],
+        [
+          3,
+          750433,
+          678516,
+          625338
+        ],
+        [
+          4,
+          1262039,
+          73,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 73,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "2da5e2e4c0c676f2422f518951ea9c27d44f888ff22b340cac5c56ef51ceabc5",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 57.214634451000165
+    },
+    {
+      "B": 232,
+      "history": [
+        [
+          1,
+          226,
+          226,
+          225
+        ],
+        [
+          2,
+          26245,
+          25778,
+          25550
+        ],
+        [
+          3,
+          750785,
+          667804,
+          615795
+        ],
+        [
+          4,
+          1210540,
+          21,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 21,
+      "selected_S": 0,
+      "rational_candidates": [
+        "11/21",
+        "7/11"
+      ],
+      "closed_points": [
+        "11/21",
+        "7/11"
+      ],
+      "components": [
+        {
+          "states": [
+            "11/21"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "7/11"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "674f4625cb6abfec4d5cb8ba4998f88a98e513285568c7bdaef31192e4844b24",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 111.00357346999954
+    },
+    {
+      "B": 233,
+      "history": [
+        [
+          1,
+          227,
+          227,
+          225
+        ],
+        [
+          2,
+          26688,
+          26470,
+          26057
+        ],
+        [
+          3,
+          784198,
+          698206,
+          639546
+        ],
+        [
+          4,
+          1304459,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "2250121a7991a1f6e87dcb792f028a58d6048c73d1648064723bd56a22f3bec7",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 117.81659430299987
+    },
+    {
+      "B": 234,
+      "history": [
+        [
+          1,
+          230,
+          230,
+          229
+        ],
+        [
+          2,
+          26888,
+          26439,
+          26136
+        ],
+        [
+          3,
+          769048,
+          675735,
+          618842
+        ],
+        [
+          4,
+          1201478,
+          13,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 13,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "4dab9fd6fd3f5f12fafda0876ef8541320485c67816888abf57f1eb0e3f96013",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 115.91697048899914
+    },
+    {
+      "B": 235,
+      "history": [
+        [
+          1,
+          225,
+          225,
+          225
+        ],
+        [
+          2,
+          26673,
+          26555,
+          26132
+        ],
+        [
+          3,
+          804630,
+          725345,
+          667808
+        ],
+        [
+          4,
+          1409496,
+          28,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 28,
+      "selected_S": 0,
+      "rational_candidates": [
+        "10/13",
+        "13/15",
+        "13/18",
+        "2/3",
+        "9/13",
+        "94/117"
+      ],
+      "closed_points": [
+        "10/13",
+        "13/15",
+        "13/18",
+        "2/3",
+        "9/13",
+        "94/117"
+      ],
+      "components": [
+        {
+          "states": [
+            "13/18"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "9/13"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "d32f85feb59ee5fd1544b1d04244d16b39600b1b2e374802b29f589a9994f2be",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 129.24338245999934
+    },
+    {
+      "B": 236,
+      "history": [
+        [
+          1,
+          233,
+          233,
+          232
+        ],
+        [
+          2,
+          27275,
+          26824,
+          26537
+        ],
+        [
+          3,
+          780157,
+          684071,
+          625557
+        ],
+        [
+          4,
+          1202756,
+          8,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 8,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "d3ce429fc357b0164bdeb65b36ae1c9038fb46bea2686186398723bf22d16d22",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 117.07503288599946
+    },
+    {
+      "B": 237,
+      "history": [
+        [
+          1,
+          229,
+          229,
+          227
+        ],
+        [
+          2,
+          27331,
+          27104,
+          26706
+        ],
+        [
+          3,
+          811715,
+          724599,
+          662642
+        ],
+        [
+          4,
+          1349380,
+          9,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 9,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "155fca2d3c5fde8cd535ec76d43471bf5e3980e0e6b8de1f9b587c46ad89574b",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 103.739648322
+    },
+    {
+      "B": 238,
+      "history": [
+        [
+          1,
+          230,
+          230,
+          229
+        ],
+        [
+          2,
+          27140,
+          26738,
+          26471
+        ],
+        [
+          3,
+          786704,
+          692726,
+          634615
+        ],
+        [
+          4,
+          1234740,
+          12,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 12,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "c1218807c6e9f5daed0307db513eab530858c079a19a930eaab397169b3998e5",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 114.61845339000138
+    },
+    {
+      "B": 239,
+      "history": [
+        [
+          1,
+          234,
+          234,
+          233
+        ],
+        [
+          2,
+          28104,
+          27874,
+          27416
+        ],
+        [
+          3,
+          847624,
+          756298,
+          692126
+        ],
+        [
+          4,
+          1446285,
+          4,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 4,
+      "selected_S": 0,
+      "rational_candidates": [
+        "14/17"
+      ],
+      "closed_points": [
+        "14/17"
+      ],
+      "components": [
+        {
+          "states": [
+            "14/17"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "2b1ceea9d3b00b26d4f2552256b9842793763c8af296eb61fdd1db8c3e88cb4d",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 166.58224145699933
+    },
+    {
+      "B": 240,
+      "history": [
+        [
+          1,
+          231,
+          231,
+          230
+        ],
+        [
+          2,
+          27498,
+          27107,
+          26815
+        ],
+        [
+          3,
+          798734,
+          707799,
+          650776
+        ],
+        [
+          4,
+          1265592,
+          26,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 26,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "1744eb36798762feb2dcbfe87281484de5d77d00ed1ee3ae871525151a316a09",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 65.56288643500011
+    },
+    {
+      "B": 241,
+      "history": [
+        [
+          1,
+          240,
+          240,
+          239
+        ],
+        [
+          2,
+          29184,
+          29009,
+          28649
+        ],
+        [
+          3,
+          891865,
+          800802,
+          736113
+        ],
+        [
+          4,
+          1555613,
+          11,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 11,
+      "selected_S": 0,
+      "rational_candidates": [
+        "15/16",
+        "2/3",
+        "3/4",
+        "3/5",
+        "4/5",
+        "5/6",
+        "5/8",
+        "8/15"
+      ],
+      "closed_points": [
+        "15/16",
+        "2/3",
+        "3/4",
+        "3/5",
+        "4/5",
+        "5/6",
+        "5/8",
+        "8/15"
+      ],
+      "components": [
+        {
+          "states": [
+            "15/16"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/4"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/5"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "4/5"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "5/6"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "5/8"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "8/15"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "4ce2d99cf00c1a235301b992b438510a614b6b7f1223ab37e9c57c206ca7d7ac",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 73.28640552300021
+    },
+    {
+      "B": 242,
+      "history": [
+        [
+          1,
+          239,
+          238,
+          237
+        ],
+        [
+          2,
+          28545,
+          28064,
+          27753
+        ],
+        [
+          3,
+          837882,
+          736044,
+          674415
+        ],
+        [
+          4,
+          1339870,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "78a527a37d4e35828c8ee3239dacea4b63e3c1f0a7f31080119bc7da3f29001b",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 124.74774394499946
+    },
+    {
+      "B": 243,
+      "history": [
+        [
+          1,
+          242,
+          242,
+          242
+        ],
+        [
+          2,
+          29862,
+          29711,
+          29328
+        ],
+        [
+          3,
+          930991,
+          832555,
+          763389
+        ],
+        [
+          4,
+          1660149,
+          15,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 15,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "548f608c798c98bd730a4c563480f005ffd7540e8cbef6edfbc19fdf77fedcdb",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 73.30619073799971
+    },
+    {
+      "B": 244,
+      "history": [
+        [
+          1,
+          233,
+          233,
+          232
+        ],
+        [
+          2,
+          28277,
+          27767,
+          27391
+        ],
+        [
+          3,
+          838356,
+          739673,
+          680604
+        ],
+        [
+          4,
+          1360370,
+          9,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 9,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "834d260dc588a3caef210210ceea24d7634ba8bc05005e8b560c86ffbf165e97",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 126.27946252400034
+    },
+    {
+      "B": 245,
+      "history": [
+        [
+          1,
+          243,
+          243,
+          243
+        ],
+        [
+          2,
+          29913,
+          29773,
+          29408
+        ],
+        [
+          3,
+          937040,
+          838411,
+          769207
+        ],
+        [
+          4,
+          1675567,
+          20,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 20,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "6586ea3c69203f0f209a29c68234ad52ecfd9d280c592a21baf332b7f695dd86",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 155.7831890589987
+    },
+    {
+      "B": 246,
+      "history": [
+        [
+          1,
+          239,
+          239,
+          238
+        ],
+        [
+          2,
+          29165,
+          28662,
+          28360
+        ],
+        [
+          3,
+          865498,
+          762797,
+          699066
+        ],
+        [
+          4,
+          1389439,
+          25,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 25,
+      "selected_S": 0,
+      "rational_candidates": [
+        "5/7"
+      ],
+      "closed_points": [
+        "5/7"
+      ],
+      "components": [
+        {
+          "states": [
+            "5/7"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "46754f7b28227530c748832ef8b15be097f492e04d10113ab242bda35cc64976",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 65.80076124799962
+    },
+    {
+      "B": 247,
+      "history": [
+        [
+          1,
+          239,
+          239,
+          239
+        ],
+        [
+          2,
+          29609,
+          29480,
+          29205
+        ],
+        [
+          3,
+          926804,
+          842711,
+          778248
+        ],
+        [
+          4,
+          1666403,
+          19,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 19,
+      "selected_S": 0,
+      "rational_candidates": [
+        "2/3",
+        "26/41",
+        "38/39",
+        "38/41",
+        "41/57"
+      ],
+      "closed_points": [
+        "2/3",
+        "26/41",
+        "38/39",
+        "38/41",
+        "41/57"
+      ],
+      "components": [
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "c9b214cca1ee988a87f9bfcb5efd473f4e5620832f2782a7f80209f8812c4197",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 162.57087932000104
+    },
+    {
+      "B": 248,
+      "history": [
+        [
+          1,
+          238,
+          238,
+          237
+        ],
+        [
+          2,
+          29363,
+          28872,
+          28535
+        ],
+        [
+          3,
+          898420,
+          796948,
+          734228
+        ],
+        [
+          4,
+          1534499,
+          6,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 6,
+      "selected_S": 0,
+      "rational_candidates": [
+        "13/19"
+      ],
+      "closed_points": [
+        "13/19"
+      ],
+      "components": [
+        {
+          "states": [
+            "13/19"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "c39b167268647c07e07a0fe992528799b9806767b4594f5287e32b084b430bf1",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 158.552019965
+    },
+    {
+      "B": 249,
+      "history": [
+        [
+          1,
+          246,
+          246,
+          246
+        ],
+        [
+          2,
+          31016,
+          30894,
+          30613
+        ],
+        [
+          3,
+          990858,
+          901084,
+          834114
+        ],
+        [
+          4,
+          1838021,
+          9,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 9,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "4f24f470f6f330121ad35fb4f77e00db86d96e4366febb34f8edd60e8dbe0135",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 256.02965452900025
+    },
+    {
+      "B": 250,
+      "history": [
+        [
+          1,
+          240,
+          240,
+          239
+        ],
+        [
+          2,
+          30032,
+          29583,
+          29328
+        ],
+        [
+          3,
+          927966,
+          831205,
+          770904
+        ],
+        [
+          4,
+          1609728,
+          10,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 10,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "602a6c790ba1108a92af46042216caf9111e6a4080c9b90a0f9699c93835409f",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 206.4915291949983
+    },
+    {
+      "B": 251,
+      "history": [
+        [
+          1,
+          245,
+          245,
+          244
+        ],
+        [
+          2,
+          31070,
+          30823,
+          30422
+        ],
+        [
+          3,
+          984846,
+          888557,
+          820283
+        ],
+        [
+          4,
+          1782626,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "26007233581c282f38c2b87cc8baacec5d00c19802afa6a4fa2cdd772558bd8d",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 165.30210442600037
+    },
+    {
+      "B": 252,
+      "history": [
+        [
+          1,
+          245,
+          245,
+          244
+        ],
+        [
+          2,
+          30807,
+          30358,
+          30092
+        ],
+        [
+          3,
+          962481,
+          858249,
+          792063
+        ],
+        [
+          4,
+          1689493,
+          27,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 27,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "2bf9f55be43ebe8ca373f2792a50dd36ef000d244299c3f8df6344ad68c8b454",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 158.6906906059994
+    },
+    {
+      "B": 253,
+      "history": [
+        [
+          1,
+          251,
+          251,
+          247
+        ],
+        [
+          2,
+          31961,
+          31613,
+          31112
+        ],
+        [
+          3,
+          1025171,
+          920780,
+          849125
+        ],
+        [
+          4,
+          1909727,
+          37,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 37,
+      "selected_S": 0,
+      "rational_candidates": [
+        "2/3",
+        "28/33",
+        "3/4",
+        "4/7",
+        "46/63",
+        "6/7",
+        "7/12",
+        "7/9",
+        "77/92",
+        "9/14"
+      ],
+      "closed_points": [
+        "2/3",
+        "28/33",
+        "3/4",
+        "4/7",
+        "46/63",
+        "6/7",
+        "7/12",
+        "7/9",
+        "77/92",
+        "9/14"
+      ],
+      "components": [
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/4"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "4/7"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "6/7"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "7/12"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "7/9"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "9/14"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "003b5fa4b8d30e1ebd602e765169b86f2eb1862c8b96a8be138d385433b5d599",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 171.67103334399872
+    },
+    {
+      "B": 254,
+      "history": [
+        [
+          1,
+          250,
+          249,
+          248
+        ],
+        [
+          2,
+          31427,
+          30867,
+          30506
+        ],
+        [
+          3,
+          982251,
+          872398,
+          803802
+        ],
+        [
+          4,
+          1717790,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "8f2a25ab23214dd13ce89480441c8f2a280bf740da7c64a35d88843f270131a4",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 191.8925895070006
+    },
+    {
+      "B": 255,
+      "history": [
+        [
+          1,
+          245,
+          245,
+          245
+        ],
+        [
+          2,
+          31663,
+          31564,
+          31252
+        ],
+        [
+          3,
+          1035695,
+          944607,
+          876832
+        ],
+        [
+          4,
+          1982111,
+          25,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 25,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "8eef78bf6d538834927657fee0de49f2f1b9f614de45f20b478a310ea1e61b26",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 106.60879680000107
+    },
+    {
+      "B": 256,
+      "history": [
+        [
+          1,
+          248,
+          248,
+          247
+        ],
+        [
+          2,
+          31825,
+          31369,
+          30975
+        ],
+        [
+          3,
+          1012992,
+          906948,
+          842201
+        ],
+        [
+          4,
+          1829446,
+          21,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 21,
+      "selected_S": 0,
+      "rational_candidates": [
+        "12/17",
+        "15/17",
+        "17/20",
+        "3/5"
+      ],
+      "closed_points": [
+        "12/17",
+        "15/17",
+        "17/20",
+        "3/5"
+      ],
+      "components": [
+        {
+          "states": [
+            "15/17"
+          ],
+          "size": 1,
+          "permutational": true
+        },
+        {
+          "states": [
+            "3/5"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "f9fe6d71f806d0a0dbe8bdea2d2354e805680c65f60b5b55afd229795bc16a7b",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 69.36155310899994
+    },
+    {
+      "B": 257,
+      "history": [
+        [
+          1,
+          249,
+          249,
+          249
+        ],
+        [
+          2,
+          32331,
+          32186,
+          31814
+        ],
+        [
+          3,
+          1059235,
+          959669,
+          887475
+        ],
+        [
+          4,
+          2008537,
+          3,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 3,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "3fd2652a2d192f504225392dea32c558cb27c603f974618b4a4fdf10596c636b",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 71.15303070199843
+    },
+    {
+      "B": 258,
+      "history": [
+        [
+          1,
+          258,
+          258,
+          257
+        ],
+        [
+          2,
+          33070,
+          32572,
+          32258
+        ],
+        [
+          3,
+          1024515,
+          907112,
+          836049
+        ],
+        [
+          4,
+          1708709,
+          5,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 5,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "8486eff274e2844b80a339f28e182ccb5734e7d43735fc30325944613cc948f7",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 66.82278467000106
+    },
+    {
+      "B": 259,
+      "history": [
+        [
+          1,
+          251,
+          251,
+          251
+        ],
+        [
+          2,
+          32859,
+          32710,
+          32326
+        ],
+        [
+          3,
+          1085870,
+          983860,
+          910118
+        ],
+        [
+          4,
+          2077539,
+          21,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 21,
+      "selected_S": 0,
+      "rational_candidates": [
+        "2/3",
+        "74/129",
+        "86/111"
+      ],
+      "closed_points": [
+        "2/3",
+        "74/129",
+        "86/111"
+      ],
+      "components": [
+        {
+          "states": [
+            "2/3"
+          ],
+          "size": 1,
+          "permutational": true
+        }
+      ],
+      "nonpermutational_components": 0,
+      "result_sha256": "c646ba7a73cdc55bc27f67d15b87683a9a17eb8d10083025a40ba1db064df8a9",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 76.93711349700061
+    },
+    {
+      "B": 260,
+      "history": [
+        [
+          1,
+          258,
+          256,
+          255
+        ],
+        [
+          2,
+          33070,
+          32547,
+          32247
+        ],
+        [
+          3,
+          1047199,
+          937027,
+          869567
+        ],
+        [
+          4,
+          1844781,
+          34,
+          0
+        ]
+      ],
+      "status": "PASS",
+      "core_count": 34,
+      "selected_S": 0,
+      "rational_candidates": [],
+      "closed_points": [],
+      "components": [],
+      "nonpermutational_components": 0,
+      "result_sha256": "4e634e289d5cf9add90452d093007b84667d634278174e13e4ded60a5a2ed5cd",
+      "scope": "all rational candidates in the terminal core; full enumeration supplied by C++",
+      "seconds": 73.38891804500054
+    }
+  ]
+}

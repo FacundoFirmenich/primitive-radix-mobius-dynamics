@@ -1,5 +1,34 @@
 # Research status · RC3.3
 
+## Executed offensive: factor atlases and base prefix — 2 December 2026
+
+[Eight scoped records](research/rc33/executed-offensive-20261202/RESULTS_ES.md)
+record completed computations and new proofs. The new exact all-height,
+all-cardinality exclusion covers bases 207..260. With the pinned canonical
+prefix through 206, **MIN1>=261**. That historical prefix was imported, not
+rerun. The imported MIN5 interval remains **208659198286..88011536665779**;
+the known upper witness was independently rechecked.
+
+The binary canonical factor box through 1501 exhausted 11,429,007,597 real
+cofactor cells; the four-orientation small-factor box 501 and the asymmetric
+cofactor strip also completed. Only the known binary core appeared. A new
+bound is A<min(b²d²,17bd²,34b²d). The ternary normal atlas exhausted 79,087
+distinct factor pairs and 698,627,179 cofactor cells, again yielding only the
+known core. These are exact factor domains, not global height censuses.
+
+A common logarithmic expansion proves a local-selector certificate for the
+finite rational common survivor. The complementary complete scan of all
+20,000 bases 261..20260 excludes components with every reduced denominator
+at most 2000; it does not exclude larger denominators. Source hashes, exact
+records, independent controls and explicit verification limits are packaged.
+Run `make executed-offensive-verify` for integrity and declared fast controls;
+it does not replay the large censuses or all discarded interval cells.
+
+Current register: **147 records**. The 40 oriented forms and 37/2/1 arithmetic
+frontier are unchanged. Global binary uniqueness and both exact minimum bases
+remain open. Full manuscripts stay private; the original DOI/tag is unchanged.
+Earlier sections below are historical checkpoints, including their weaker bounds.
+
 ## Strategy audit and exact factor atlas — 2 December 2026
 
 [Six scoped records](research/rc33/strategy-audit-20261202/RESULTS_ES.md) add a complete divisor enumeration for each pair of canonical binary factors, with derived bound A<4 b² d². A full replay finds only the known core at (361,277), and none in the complete factor box through 101. These are all-height statements within the specified factors, not full height censuses or global uniqueness.

@@ -1,0 +1,1 @@
+{"status": "PASS", "output": "/workspace/scratch/af8a134c327a/rc33_strategy_audit/research/rc33/executed-offensive-20261202/VERIFICATION.json", "archive_files_verified": 212, "runtime_seconds": 6.816881234000903}

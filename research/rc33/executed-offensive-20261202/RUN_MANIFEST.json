@@ -1,0 +1,382 @@
+{
+  "schema_version": 2,
+  "claim_id": "EXE1-EXE8-INTEGRATION-VERIFICATION",
+  "repository": {
+    "commit": "356f755d7310ed822e23b2de73ad5aee6a602c0e",
+    "dirty": true,
+    "note": "Parent revision plus new frozen source and evidence files; input hashes record the executed tree."
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "research/rc33/executed-offensive-20261202/verify.py",
+    "--output",
+    "research/rc33/executed-offensive-20261202/VERIFICATION.json"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+      },
+      {
+        "name": "C++ compiler",
+        "version": "g++ (Debian 14.2.0-19) 14.2.0"
+      }
+    ],
+    "hardware": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "mathematics": {
+    "assertion_tested": "The frozen new evidence package is intact and all declared exact verification controls reproduce its witnesses and final-core classifications.",
+    "coefficient_domain": "Z and Q, exact arithmetic; GMP C++ and Python Fraction",
+    "conventions": "Open high interval (1/2,1); two ordered maps T and S; primitive rational states; factor-domain coverage is distinct from full-height coverage.",
+    "inputs": [
+      "research/rc33/executed-offensive-20261202/EVIDENCE.zip",
+      "research/rc33/executed-offensive-20261202/IMPORTED_PROVENANCE.json",
+      "research/rc33/executed-offensive-20261202/PACKAGE_INDEX.json",
+      "research/rc33/executed-offensive-20261202/README.md",
+      "research/rc33/executed-offensive-20261202/RESULTS_ES.md",
+      "research/rc33/executed-offensive-20261202/ROOT_REVIEW_CLOSURE_ES.md",
+      "research/rc33/executed-offensive-20261202/ROUTE_LEDGER_ES.md",
+      "research/rc33/executed-offensive-20261202/binary/BILINEAR_CRT_REDUCTION.md",
+      "research/rc33/executed-offensive-20261202/binary/EXECUTION_MANIFEST.json",
+      "research/rc33/executed-offensive-20261202/binary/FOUR_CHARTS.md",
+      "research/rc33/executed-offensive-20261202/binary/MANIFEST.json",
+      "research/rc33/executed-offensive-20261202/binary/RESULTS.md",
+      "research/rc33/executed-offensive-20261202/binary/atlas_crt_search_v2.cpp",
+      "research/rc33/executed-offensive-20261202/binary/four_chart_search_v4.cpp",
+      "research/rc33/executed-offensive-20261202/binary/four_chart_search_v5_safe_offsets.cpp",
+      "research/rc33/executed-offensive-20261202/binary/rectangular_cofactor_search.cpp",
+      "research/rc33/executed-offensive-20261202/binary/verified_union.json",
+      "research/rc33/executed-offensive-20261202/binary/verify_candidates.py",
+      "research/rc33/executed-offensive-20261202/min1/ALL_HEIGHT_B207_260.json",
+      "research/rc33/executed-offensive-20261202/min1/IMPORTED_PROVENANCE.json",
+      "research/rc33/executed-offensive-20261202/min1/MANIFEST.json",
+      "research/rc33/executed-offensive-20261202/min1/PROOF_BOUNDED_SCC_ES.md",
+      "research/rc33/executed-offensive-20261202/min1/PROOF_MIXED_LOG_ES.md",
+      "research/rc33/executed-offensive-20261202/min1/RESULTS_MIN1_ES.md",
+      "research/rc33/executed-offensive-20261202/min1/SUMMARY.json",
+      "research/rc33/executed-offensive-20261202/min1/bounded_scc.cpp",
+      "research/rc33/executed-offensive-20261202/min1/exact_arithmetic.py",
+      "research/rc33/executed-offensive-20261202/min1/mixed_scan.cpp",
+      "research/rc33/executed-offensive-20261202/min1/verify_mixed_core.py",
+      "research/rc33/executed-offensive-20261202/ternary/AUDIT_FOUR_CHARTS_ES.md",
+      "research/rc33/executed-offensive-20261202/ternary/BINARY_PROVENANCE.json",
+      "research/rc33/executed-offensive-20261202/ternary/EXPORT_MANIFEST.json",
+      "research/rc33/executed-offensive-20261202/ternary/PROVENANCE.json",
+      "research/rc33/executed-offensive-20261202/ternary/README.md",
+      "research/rc33/executed-offensive-20261202/ternary/TERNARY_ATLAS_PROOF_ES.md",
+      "research/rc33/executed-offensive-20261202/ternary/ternary_atlas.cpp",
+      "research/rc33/executed-offensive-20261202/ternary/verify_ternary.py",
+      "research/rc33/executed-offensive-20261202/ternary/verify_window.py",
+      "research/rc33/executed-offensive-20261202/verify.py"
+    ],
+    "bounds": {
+      "new_all_height_bases": [
+        207,
+        260
+      ],
+      "final_cores_rechecked": 54,
+      "binary_canonical_factor_limit": 1501,
+      "binary_four_chart_factor_limit": 501,
+      "ternary_independent_control_factor_limit": 20,
+      "bounded_base_scan": [
+        261,
+        20260
+      ],
+      "bounded_denominator_cap": 2000,
+      "complete_large_scans_replayed_by_this_command": false
+    },
+    "non_claims": [
+      "Large binary and ternary factor censuses",
+      "Full initial interval enumeration for all 54 bases",
+      "All 20000 bounded-denominator base scans",
+      "Canonical imported all-height base prefix through 206",
+      "Canonical imported MIN5 lower-bound census",
+      "No global binary uniqueness",
+      "No exact MIN1 or MIN5",
+      "No full repository regression run",
+      "No Lean formalization of this new checkpoint"
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T06:08:22.971429+00:00",
+    "runtime_seconds": 6.868988627000363,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": null,
+      "max_threads": null
+    }
+  },
+  "outputs": [
+    {
+      "path": "research/rc33/executed-offensive-20261202/VERIFICATION.json",
+      "sha256": "486f0b502df03e7473ad25e2bc36759927fe78806a8f463c62e8894b07ca8521",
+      "kind": "result"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/VERIFY_STDOUT.txt",
+      "sha256": "8ce1dd1f4347847cb4404dfd432ce5f59c2d4758d30fa0ae37c9ed08b60e6e39",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "All packaged source and evidence hashes checked",
+    "Declared exact controls independently rerun by each export verifier",
+    "All 54 final interval cores reconstructed with exact arithmetic",
+    "Known binary and ternary witnesses checked against original maps"
+  ],
+  "result": "PASS: complete package integrity and declared exact controls. Original large-run evidence remains separately pinned; all three global goals remain open.",
+  "residual_risks": [
+    "No second independent complete enumeration of all 54 full interval domains; independent checks cover their final cores.",
+    "Historical canonical base and MIN5 prefixes are imported and not rerun.",
+    "The factor domains do not cover all possible factors or all heights.",
+    "C++ implementation coverage depends on the accompanying mathematical derivations and the stated controls; no new kernel-checked proof is asserted."
+  ],
+  "input_artifacts": [
+    {
+      "path": "research/rc33/executed-offensive-20261202/EVIDENCE.zip",
+      "sha256": "aff1204f7e52a8e9845d461d3d0ba1f4a109cbdee68326f91f83920a92e9021e",
+      "sha256_after": "aff1204f7e52a8e9845d461d3d0ba1f4a109cbdee68326f91f83920a92e9021e"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/IMPORTED_PROVENANCE.json",
+      "sha256": "003341c59ba7bc7f7c3c7eb9ef3dc7583f9fe8f0f5d5bc311fca2b3021be176c",
+      "sha256_after": "003341c59ba7bc7f7c3c7eb9ef3dc7583f9fe8f0f5d5bc311fca2b3021be176c"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/PACKAGE_INDEX.json",
+      "sha256": "0f1a7e2fbdaa1083928f94ec56db4ded361cdfec1c1d6a8727a2a2ba27b8dd97",
+      "sha256_after": "0f1a7e2fbdaa1083928f94ec56db4ded361cdfec1c1d6a8727a2a2ba27b8dd97"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/README.md",
+      "sha256": "4978955d69f090b88bd4bd1149aa51d738e1fbc1ab361055c8ac32b53d49f9ce",
+      "sha256_after": "4978955d69f090b88bd4bd1149aa51d738e1fbc1ab361055c8ac32b53d49f9ce"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/RESULTS_ES.md",
+      "sha256": "d5965ca77a8146ac25d177f91c1f9400ef3aa07acb7a04b6e4f829f8e599db2f",
+      "sha256_after": "d5965ca77a8146ac25d177f91c1f9400ef3aa07acb7a04b6e4f829f8e599db2f"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ROOT_REVIEW_CLOSURE_ES.md",
+      "sha256": "486a508668f4dd5b8bbf881afeabd1eef08c9dae90ef1511816094cbfa24e0b1",
+      "sha256_after": "486a508668f4dd5b8bbf881afeabd1eef08c9dae90ef1511816094cbfa24e0b1"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ROUTE_LEDGER_ES.md",
+      "sha256": "4022bfddb46caf739fef443f6972cb36e547b913efed7aca4d1eb2b304e056af",
+      "sha256_after": "4022bfddb46caf739fef443f6972cb36e547b913efed7aca4d1eb2b304e056af"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/BILINEAR_CRT_REDUCTION.md",
+      "sha256": "aefe72464e424c316d004769a119012d69763aded6062f8e2569cd13780282c1",
+      "sha256_after": "aefe72464e424c316d004769a119012d69763aded6062f8e2569cd13780282c1"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/EXECUTION_MANIFEST.json",
+      "sha256": "07cbcdd755f6f5be016b7e8db6acb746e76d6f89a7096c63c5c8e6bd68ad5bc3",
+      "sha256_after": "07cbcdd755f6f5be016b7e8db6acb746e76d6f89a7096c63c5c8e6bd68ad5bc3"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/FOUR_CHARTS.md",
+      "sha256": "312387aaea621afe4256ce0603a59267d80c421ad345a366012c5c22e7730e44",
+      "sha256_after": "312387aaea621afe4256ce0603a59267d80c421ad345a366012c5c22e7730e44"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/MANIFEST.json",
+      "sha256": "c20fadc07aac8a8c30a50c6e145d273c09a51fe0006fe771a9cc9b197d422123",
+      "sha256_after": "c20fadc07aac8a8c30a50c6e145d273c09a51fe0006fe771a9cc9b197d422123"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/RESULTS.md",
+      "sha256": "e9990e22dfd1d15a96ced587bac96b4fc31275618d1a15ddc0073f5cce289910",
+      "sha256_after": "e9990e22dfd1d15a96ced587bac96b4fc31275618d1a15ddc0073f5cce289910"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/atlas_crt_search_v2.cpp",
+      "sha256": "e7e6e3e91a5b9c9244a711c920c1dae811e495029fd7805f40bd285ec7a9845c",
+      "sha256_after": "e7e6e3e91a5b9c9244a711c920c1dae811e495029fd7805f40bd285ec7a9845c"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/four_chart_search_v4.cpp",
+      "sha256": "49ee942915ab9c4cec725a5ce1fc90d84e94b0a1b51091c932e3f5137656d57d",
+      "sha256_after": "49ee942915ab9c4cec725a5ce1fc90d84e94b0a1b51091c932e3f5137656d57d"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/four_chart_search_v5_safe_offsets.cpp",
+      "sha256": "f118311168dff98127dee23c7d38ef35bdb6e3221cd249333eb3ce6b4c487408",
+      "sha256_after": "f118311168dff98127dee23c7d38ef35bdb6e3221cd249333eb3ce6b4c487408"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/rectangular_cofactor_search.cpp",
+      "sha256": "7a24e5ed6debd860046b9207057431edf0cdea5f7384506c0f59baae09ef6e19",
+      "sha256_after": "7a24e5ed6debd860046b9207057431edf0cdea5f7384506c0f59baae09ef6e19"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/verified_union.json",
+      "sha256": "2bc03f145cfa66edb91485bc58d4b75c8e5baef464b9ae134edcbbcfd62d8341",
+      "sha256_after": "2bc03f145cfa66edb91485bc58d4b75c8e5baef464b9ae134edcbbcfd62d8341"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/verify_candidates.py",
+      "sha256": "d82f4d114b6d4fa1fbf6a5978518c23c6683ee9d0d47703a2a6bf34f8eb505df",
+      "sha256_after": "d82f4d114b6d4fa1fbf6a5978518c23c6683ee9d0d47703a2a6bf34f8eb505df"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/ALL_HEIGHT_B207_260.json",
+      "sha256": "0523c2f987318292dcac5c5e5f80f75e7ce33e9fb31f2989bc28aaa1a882b04f",
+      "sha256_after": "0523c2f987318292dcac5c5e5f80f75e7ce33e9fb31f2989bc28aaa1a882b04f"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/IMPORTED_PROVENANCE.json",
+      "sha256": "f15bcb29aee159622fd0b6facc73521420139e3d158ec484eb0fadda9c909eb5",
+      "sha256_after": "f15bcb29aee159622fd0b6facc73521420139e3d158ec484eb0fadda9c909eb5"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/MANIFEST.json",
+      "sha256": "003b71f1187eaf8e65cddc06d49e6aaca44daceed3ded4ef6741765f69dc3d79",
+      "sha256_after": "003b71f1187eaf8e65cddc06d49e6aaca44daceed3ded4ef6741765f69dc3d79"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/PROOF_BOUNDED_SCC_ES.md",
+      "sha256": "28df8d9163ae51cd3bd6f47dbe44ecb38030ef990a87b2b568a2c6aa06c09b17",
+      "sha256_after": "28df8d9163ae51cd3bd6f47dbe44ecb38030ef990a87b2b568a2c6aa06c09b17"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/PROOF_MIXED_LOG_ES.md",
+      "sha256": "035ed144edb14a47e1fc6a360827d2b916c28d802ae0a17f484797948d2069ac",
+      "sha256_after": "035ed144edb14a47e1fc6a360827d2b916c28d802ae0a17f484797948d2069ac"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/RESULTS_MIN1_ES.md",
+      "sha256": "1907f4c727a5d4775778315091d9479d872a3b7182ab10b3e51bba69334bcf34",
+      "sha256_after": "1907f4c727a5d4775778315091d9479d872a3b7182ab10b3e51bba69334bcf34"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/SUMMARY.json",
+      "sha256": "daff502a806093937b8b40d218de09322e8e2a2fa1d9125b8b5b3aefa07ae74b",
+      "sha256_after": "daff502a806093937b8b40d218de09322e8e2a2fa1d9125b8b5b3aefa07ae74b"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/bounded_scc.cpp",
+      "sha256": "70a5978500b02ec91a706d952563a0f683e0761a9fccbd2832060727c6eb5fe1",
+      "sha256_after": "70a5978500b02ec91a706d952563a0f683e0761a9fccbd2832060727c6eb5fe1"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/exact_arithmetic.py",
+      "sha256": "48197f97c36390347a7818046226058930ac8fae11374df568f5fc0776dfdc0e",
+      "sha256_after": "48197f97c36390347a7818046226058930ac8fae11374df568f5fc0776dfdc0e"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/mixed_scan.cpp",
+      "sha256": "39af74cf6fce47d7721cc1bdde06c89ac829a4ac20934e5cea16e3b5dfe868ef",
+      "sha256_after": "39af74cf6fce47d7721cc1bdde06c89ac829a4ac20934e5cea16e3b5dfe868ef"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/verify_mixed_core.py",
+      "sha256": "989effbcd23c63e9a7b6556943496f6fd390fd10f5be05dd32eb20adf2e1750a",
+      "sha256_after": "989effbcd23c63e9a7b6556943496f6fd390fd10f5be05dd32eb20adf2e1750a"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/AUDIT_FOUR_CHARTS_ES.md",
+      "sha256": "ee9fd21178373875abeaf439f1e52bec7c6c41dbf133c3dc14dd54ee12ccd7c3",
+      "sha256_after": "ee9fd21178373875abeaf439f1e52bec7c6c41dbf133c3dc14dd54ee12ccd7c3"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/BINARY_PROVENANCE.json",
+      "sha256": "2ed0228280f45b84dde4574b8808c4fc9b32f34530b42717c789b72570903eac",
+      "sha256_after": "2ed0228280f45b84dde4574b8808c4fc9b32f34530b42717c789b72570903eac"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/EXPORT_MANIFEST.json",
+      "sha256": "3769457436c95831642fc1b9f146e14bb651f3905a3e894cf10ae1ee0d4f5748",
+      "sha256_after": "3769457436c95831642fc1b9f146e14bb651f3905a3e894cf10ae1ee0d4f5748"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/PROVENANCE.json",
+      "sha256": "9ace62fc420655991a41dd5d676c1db07954a3781118ca601f3f58896583e953",
+      "sha256_after": "9ace62fc420655991a41dd5d676c1db07954a3781118ca601f3f58896583e953"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/README.md",
+      "sha256": "93e689359e2fca6f69fc0ecf2c18dd566e85be94c4dadcf3fc1e771bc4439f7b",
+      "sha256_after": "93e689359e2fca6f69fc0ecf2c18dd566e85be94c4dadcf3fc1e771bc4439f7b"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/TERNARY_ATLAS_PROOF_ES.md",
+      "sha256": "43ae9906f3f9769008e408da4d5491261fa5ac266db04b7242cbec09e065bf1b",
+      "sha256_after": "43ae9906f3f9769008e408da4d5491261fa5ac266db04b7242cbec09e065bf1b"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/ternary_atlas.cpp",
+      "sha256": "c9bc8848489afcc27d17733fc83dcf486ea4b82b3a6205053eccf0bd7febc0f8",
+      "sha256_after": "c9bc8848489afcc27d17733fc83dcf486ea4b82b3a6205053eccf0bd7febc0f8"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/verify_ternary.py",
+      "sha256": "e166fcf86192bf0e0b57244f48ce04a377df4f3f1342a94a9f89b47b3efa4532",
+      "sha256_after": "e166fcf86192bf0e0b57244f48ce04a377df4f3f1342a94a9f89b47b3efa4532"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/ternary/verify_window.py",
+      "sha256": "91f2c9ea37e4ac24e1e2f0eaedb6cb24cd44d6ffe6c9646878f9bad73bf95392",
+      "sha256_after": "91f2c9ea37e4ac24e1e2f0eaedb6cb24cd44d6ffe6c9646878f9bad73bf95392"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/verify.py",
+      "sha256": "03f7bb1282a15f73f1ea78dcf354b030f850d829a17b0c43434d7c99a074413b",
+      "sha256_after": "03f7bb1282a15f73f1ea78dcf354b030f850d829a17b0c43434d7c99a074413b"
+    }
+  ],
+  "declared_results": [
+    "research/rc33/executed-offensive-20261202/VERIFICATION.json"
+  ],
+  "subcommands": [
+    {
+      "domain": "binary",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-executed-offensive-281pibjt/binary/verify_export.py",
+        "--output",
+        "/tmp/rc33-executed-offensive-281pibjt/binary_verification_receipt.json"
+      ],
+      "exit_status": 0,
+      "seconds": 2.6899170060023607
+    },
+    {
+      "domain": "ternary",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-executed-offensive-281pibjt/ternary/verify_export.py",
+        "--output",
+        "/tmp/rc33-executed-offensive-281pibjt/ternary_verification_receipt.json"
+      ],
+      "exit_status": 0,
+      "seconds": 3.696020712999598
+    },
+    {
+      "domain": "min1",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-executed-offensive-281pibjt/min1/verify_export.py",
+        "--output",
+        "/tmp/rc33-executed-offensive-281pibjt/min1_verification_receipt.json"
+      ],
+      "exit_status": 0,
+      "seconds": 0.3566642630030401
+    }
+  ]
+}

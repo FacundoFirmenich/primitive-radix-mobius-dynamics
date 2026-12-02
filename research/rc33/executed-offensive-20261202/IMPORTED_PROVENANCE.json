@@ -1,0 +1,39 @@
+{
+  "imported_not_replayed": true,
+  "canonical_repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+  "canonical_branch": "research/rc33-continuous-census",
+  "canonical_commit": "da69d439d5b1ebf21ca6fbd7bb06c5db0dc36f02",
+  "prefix_through_206": {
+    "claim": "All integer bases from 2 through 206 exclude a finite high closed strongly connected nonpermutation rational component, with no cardinality or height cutoff.",
+    "last_checkpoint": "research/rc33_attack/minima/MIN1_20261202_B206",
+    "proof_blob": "2c8232c8d0a4f6771cd4482bcfa520d3a0ee6de0",
+    "enumerator_blob": "1829f01f717c8fd1e18e6162f438382ef2a4cb20",
+    "receipt_blob": "ff20a474464847d752d033c5e4a8677a457674ed",
+    "status": "IMPORTED_CANONICAL_PREFIX_NOT_REEXECUTED"
+  },
+  "MIN5_lower_bound": {
+    "bound": 208659198286,
+    "receipt_path": "research/rc33_attack/minima/TRANSVERSAL_20261129_QUOTIENT_FIRST/RECEIPT.json",
+    "receipt_blob": "79cede952f1d4a4738d0ea2ef4d75f72493edc8a",
+    "status": "IMPORTED_CANONICAL_BOUND_NOT_REEXECUTED"
+  },
+  "known_upper_witness": {
+    "base": 88011536665779,
+    "period": 223336848698040,
+    "A": 406,
+    "C": 712,
+    "D": 1265,
+    "Q": 731,
+    "E": 557,
+    "r": 3,
+    "j": 1,
+    "status": "IMPORTED_WITNESS_REVERIFIED_IN_THIS_CHECKPOINT"
+  },
+  "public_parent": {
+    "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+    "commit": "356f755d7310ed822e23b2de73ad5aee6a602c0e",
+    "tree": "8181c3785f031399d2e06b64531381daa8e8bf56"
+  },
+  "publication_boundary": "No previous private manuscript or historical proof source is copied into this checkpoint. Exact provenance is retained; new code and proofs are accompanied by their own scope.",
+  "conditional_combination": "The newly computed all-height exclusions are 207 through 260. MIN1 >= 261 combines these with the imported prefix. The new bounded scan through base 20260 does not exclude larger denominators."
+}
