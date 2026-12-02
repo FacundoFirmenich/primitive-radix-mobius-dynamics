@@ -1,0 +1,34 @@
+{
+  "contract": {
+    "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+    "commit": "4a69467b59f0ced21097d84400a8b12b9feeaca2",
+    "path": "research/rc33/executed-offensive-20261202/binary/BILINEAR_CRT_REDUCTION.md",
+    "blob": "e5cd82e3e2067f681e827b08c4114ad6db13d97f",
+    "role": "Authoritative binary contract, canonical splits and full CRT"
+  },
+  "external_theorem": {
+    "url": "https://dlmf.nist.gov/27.9",
+    "title": "NIST DLMF 27.9 Quadratic Characters",
+    "equations": ["27.9.1", "27.9.2", "27.9.3"],
+    "accessed": "2026-12-02",
+    "role": "Jacobi reciprocity for positive odd coprime integers and supplementary signs for -1 and 2",
+    "web_refs": ["turn873536859search0", "turn873536859view0"]
+  },
+  "external_primary_proof": {
+    "author": "Stephen McAdam",
+    "title": "Quadratic reciprocity and the Jacobi symbol",
+    "institution": "University of Texas at Austin",
+    "url": "https://web.ma.utexas.edu/users/mcadam/monographs/QuadRec.pdf",
+    "statements_checked": ["Theorem 10", "Theorem 15", "Lemma 2", "Lemma 11"],
+    "accessed": "2026-12-02",
+    "web_refs": ["turn395200969view0", "turn839224147view0"],
+    "scope": "Positive odd coprime integers for reciprocity; supplementary signs for -1 and 2."
+  },
+  "novel_arguments_in_this_packet": [
+    "Full odd-prime Haar density including E CRT overlap",
+    "Crossed aggregate Jacobi law and rank-three compatibility system",
+    "Explicit primitive unbounded rays passing arbitrary fixed finite prime filters",
+    "Exact weighted archimedean volumes for both j chambers"
+  ],
+  "review_provenance": "Self-derivation and finite exact independent residual enumeration; no external peer review or formal kernel proof asserted."
+}

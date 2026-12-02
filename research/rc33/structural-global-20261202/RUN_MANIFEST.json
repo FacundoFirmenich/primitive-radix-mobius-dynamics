@@ -1,0 +1,449 @@
+{
+  "schema_version": 2,
+  "claim_id": "RC33-STRUCTURAL-GLOBAL-20261202",
+  "repository": {
+    "commit": "4a69467b59f0ced21097d84400a8b12b9feeaca2",
+    "dirty": true
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/verify.py",
+    "--output",
+    "VERIFICATION.json",
+    "--manifest",
+    "RUN_MANIFEST.json",
+    "--log",
+    "VERIFY_LOG.txt"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+      },
+      {
+        "name": "C++ compiler",
+        "version": "g++ (Debian 14.2.0-19) 14.2.0"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      },
+      {
+        "name": "mpmath",
+        "version": "1.3.0"
+      }
+    ],
+    "hardware": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "mathematics": {
+    "assertion_tested": "Frozen source integrity and complete replay of the declared new D,Q factor domains, local residue domains, inverse-branch domains, and finite mutation elimination.",
+    "coefficient_domain": "Z and Q exact; high-precision real quadrature only for separately labeled volume/model controls.",
+    "conventions": "Open interval (1/2,1); original primitive chamber contracts; fixed-factor domains have no extra height cutoff.",
+    "inputs": [
+      "INPUT_MANIFEST.json",
+      "MUTATION_OBSTRUCTION_ES.md",
+      "MUTATION_VERIFICATION.json",
+      "README.md",
+      "RESULTS_ES.md",
+      "RETURN_SISTER_BRANCHES_ES.md",
+      "SOURCE_PROVENANCE.json",
+      "density/AUDIT_STDOUT.txt",
+      "density/DENSITY_AND_RECIPROCITY_ES.md",
+      "density/EXPORT_MANIFEST.json",
+      "density/LOCAL_COUNTS.jsonl",
+      "density/README_EXPORT_ES.md",
+      "density/REFERENCES.json",
+      "density/RUN_MANIFEST.json",
+      "density/VERIFICATION.json",
+      "density/VOLUME_CHECKS.json",
+      "density/local_counts.cpp",
+      "density/run_audit.py",
+      "density/verify_density.py",
+      "density/verify_export.py",
+      "density/verify_volumes.py",
+      "dynamics/CROSS_REVIEW_GEOMETRY_ES.md",
+      "dynamics/KNOWN_FIBERS_POWER_OBSTRUCTION_ES.md",
+      "dynamics/PRIME_POWER_GRAPH_ES.md",
+      "dynamics/RUN_MANIFEST.json",
+      "dynamics/SOURCE_PROVENANCE.json",
+      "dynamics/VERIFICATION.json",
+      "dynamics/verify_prime_power.py",
+      "geometry/README_ES.md",
+      "geometry/RUN_MANIFEST.json",
+      "geometry/SYMMETRIC_GEOMETRY_AND_DUAL_ATLAS_ES.md",
+      "geometry/VERIFY_LOG.txt",
+      "geometry/box_151.jsonl",
+      "geometry/box_151_summary.json",
+      "geometry/box_21.jsonl",
+      "geometry/box_21_summary.json",
+      "geometry/control_337_63.jsonl",
+      "geometry/control_337_63_summary.json",
+      "geometry/dual_dq_atlas.cpp",
+      "geometry/final_verification.json",
+      "geometry/independent_verification.json",
+      "geometry/run_geometry_checks.py",
+      "geometry/structural_checks.json",
+      "geometry/structural_checks.py",
+      "geometry/verify_dual_dq.py",
+      "verify.py",
+      "verify_mutation.py"
+    ],
+    "bounds": {
+      "new_DQ_factor_box": 151,
+      "independent_oracle_factor_box": 21,
+      "authentic_DQ_fiber": [
+        337,
+        63
+      ],
+      "local_residue_cases": 22,
+      "local_residues": 13907158,
+      "prime_power_bases": [
+        4,
+        8,
+        9,
+        25
+      ],
+      "inverse_branch_target_numerator_max": 40,
+      "mutation_D_divides": 255,
+      "global_height_census": false
+    },
+    "non_claims": [
+      "No global uniqueness or full census up to a common height.",
+      "No exact MIN1 or MIN5, and no new minimum-base bound from these executions.",
+      "MIN1>=283 is an imported certificate, not a local replay.",
+      "Finite arithmetic controls support separately written universal proofs."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T16:06:53.460018+00:00",
+    "runtime_seconds": 6.095146158999796,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "d41c2b5f33feb11a9d630930a5fc9614cde466c8d65317b208cc1e4b8eb80df9",
+      "kind": "result"
+    },
+    {
+      "path": "VERIFY_LOG.txt",
+      "sha256": "0587af28d828249e31789d6f299c7169accfd1b38657ff72233bbac198f901a2",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "All frozen hashes equal before and after the replay.",
+    "All new atlas counts equal their recorded exact counts.",
+    "The small atlas equals an independent all-divisor-pairs oracle.",
+    "All direct local residue and inverse-branch domains replay.",
+    "The mutation exceptional domain is completely empty."
+  ],
+  "result": "PASS for the stated computations and source integrity; no global closure inferred.",
+  "residual_risks": [
+    "Written universal proofs are not a new Lean formalization.",
+    "The full factor box151 uses one enumerator plus a separate small-box oracle.",
+    "Imported minimum-base certificates were not rerun."
+  ],
+  "input_artifacts": [
+    {
+      "path": "INPUT_MANIFEST.json",
+      "sha256": "99386dd4e532962b2a5928482c6403c65e3ef22676fb96c991b9966f71e7cb33",
+      "sha256_after": "99386dd4e532962b2a5928482c6403c65e3ef22676fb96c991b9966f71e7cb33"
+    },
+    {
+      "path": "MUTATION_OBSTRUCTION_ES.md",
+      "sha256": "fe6e379e1b994de57c9a5f80a0b8f640ee47ec2b35b558116a5d40eec6594872",
+      "sha256_after": "fe6e379e1b994de57c9a5f80a0b8f640ee47ec2b35b558116a5d40eec6594872"
+    },
+    {
+      "path": "MUTATION_VERIFICATION.json",
+      "sha256": "ab819d620586324bb451b3bc0cca6b0b40082d7b39bc38b7e23115db9af12aa3",
+      "sha256_after": "ab819d620586324bb451b3bc0cca6b0b40082d7b39bc38b7e23115db9af12aa3"
+    },
+    {
+      "path": "README.md",
+      "sha256": "cf6b3ebeee9be06b8d88903d2c73df2053c3f46517e4b78b05b3e6d625d785a8",
+      "sha256_after": "cf6b3ebeee9be06b8d88903d2c73df2053c3f46517e4b78b05b3e6d625d785a8"
+    },
+    {
+      "path": "RESULTS_ES.md",
+      "sha256": "602f8ebff13994286f2213cfe445d6407b5297a5f0a44e17340006289230842a",
+      "sha256_after": "602f8ebff13994286f2213cfe445d6407b5297a5f0a44e17340006289230842a"
+    },
+    {
+      "path": "RETURN_SISTER_BRANCHES_ES.md",
+      "sha256": "cc601955dd059780baac3b6b6a669d6b3fbab62a26db0d7f588b68da6b70992f",
+      "sha256_after": "cc601955dd059780baac3b6b6a669d6b3fbab62a26db0d7f588b68da6b70992f"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "sha256": "54788c61cf28bbcbb4ac4c7373394ed12b4db18c831740267731b5e6220140f7",
+      "sha256_after": "54788c61cf28bbcbb4ac4c7373394ed12b4db18c831740267731b5e6220140f7"
+    },
+    {
+      "path": "density/AUDIT_STDOUT.txt",
+      "sha256": "f847ef194ca480b7d77f86a3f0e91b99a5df382318053c9fef868daf83c68265",
+      "sha256_after": "f847ef194ca480b7d77f86a3f0e91b99a5df382318053c9fef868daf83c68265"
+    },
+    {
+      "path": "density/DENSITY_AND_RECIPROCITY_ES.md",
+      "sha256": "99caa7dfd299983cd3f8afa3972eb2beaeb5e0f97ca88500dfe6fde82ddd2ef6",
+      "sha256_after": "99caa7dfd299983cd3f8afa3972eb2beaeb5e0f97ca88500dfe6fde82ddd2ef6"
+    },
+    {
+      "path": "density/EXPORT_MANIFEST.json",
+      "sha256": "194676030e294ed76cb62bd859a6669f8d4120151c6551e3c1a4424d0dd11202",
+      "sha256_after": "194676030e294ed76cb62bd859a6669f8d4120151c6551e3c1a4424d0dd11202"
+    },
+    {
+      "path": "density/LOCAL_COUNTS.jsonl",
+      "sha256": "9e578cf6f2f8cb6503a681dc4c092700e475771d3e2b2487b2aa206d61589959",
+      "sha256_after": "9e578cf6f2f8cb6503a681dc4c092700e475771d3e2b2487b2aa206d61589959"
+    },
+    {
+      "path": "density/README_EXPORT_ES.md",
+      "sha256": "fb03b13cae1daa74f2c5f7f228a0163bdf753749edf2fb01dc69a0805e3da374",
+      "sha256_after": "fb03b13cae1daa74f2c5f7f228a0163bdf753749edf2fb01dc69a0805e3da374"
+    },
+    {
+      "path": "density/REFERENCES.json",
+      "sha256": "6f8ab6b50be61aee5e3b21a5b4d60a9c86bb60450caea8341ac5c56d0c250f14",
+      "sha256_after": "6f8ab6b50be61aee5e3b21a5b4d60a9c86bb60450caea8341ac5c56d0c250f14"
+    },
+    {
+      "path": "density/RUN_MANIFEST.json",
+      "sha256": "44d2b3e95823f7869f823bb3d06462b9fa76a9a15687ff624093e1c4dff9c83d",
+      "sha256_after": "44d2b3e95823f7869f823bb3d06462b9fa76a9a15687ff624093e1c4dff9c83d"
+    },
+    {
+      "path": "density/VERIFICATION.json",
+      "sha256": "3debc6b74d0baebaf708364e72aa8426497a47e308a4cf9aea25182d74af0e13",
+      "sha256_after": "3debc6b74d0baebaf708364e72aa8426497a47e308a4cf9aea25182d74af0e13"
+    },
+    {
+      "path": "density/VOLUME_CHECKS.json",
+      "sha256": "745f91177d541b8c460995111cb4679e7421f0568a4f2d7dfa2507f07932ad70",
+      "sha256_after": "745f91177d541b8c460995111cb4679e7421f0568a4f2d7dfa2507f07932ad70"
+    },
+    {
+      "path": "density/local_counts.cpp",
+      "sha256": "0a675c3b6bef99810df8f9da2b4f445ee6214745a76ee21ff7988c375a384d08",
+      "sha256_after": "0a675c3b6bef99810df8f9da2b4f445ee6214745a76ee21ff7988c375a384d08"
+    },
+    {
+      "path": "density/run_audit.py",
+      "sha256": "94a2692fe41dcd27d716e2c82c4e72bd2fe3ee33c516f8abbccd60c4f9028313",
+      "sha256_after": "94a2692fe41dcd27d716e2c82c4e72bd2fe3ee33c516f8abbccd60c4f9028313"
+    },
+    {
+      "path": "density/verify_density.py",
+      "sha256": "cb299620da5a7e3d8a7746b4357e99c79aba8c47ae07e24d53ba21d5fb15a168",
+      "sha256_after": "cb299620da5a7e3d8a7746b4357e99c79aba8c47ae07e24d53ba21d5fb15a168"
+    },
+    {
+      "path": "density/verify_export.py",
+      "sha256": "f68c57e2c16c1407f68fcbb6d7e913f0631d6e44571c1735f8a771d55f914378",
+      "sha256_after": "f68c57e2c16c1407f68fcbb6d7e913f0631d6e44571c1735f8a771d55f914378"
+    },
+    {
+      "path": "density/verify_volumes.py",
+      "sha256": "3bd2308ed48167ea5c67958aaeb295bb12054fee4aa4d4e9fa41ce92e61f9cef",
+      "sha256_after": "3bd2308ed48167ea5c67958aaeb295bb12054fee4aa4d4e9fa41ce92e61f9cef"
+    },
+    {
+      "path": "dynamics/CROSS_REVIEW_GEOMETRY_ES.md",
+      "sha256": "85b881b2646ee2001b3fc2f1c5d854f5341552916d8bbce37ac45dc48d38eb1e",
+      "sha256_after": "85b881b2646ee2001b3fc2f1c5d854f5341552916d8bbce37ac45dc48d38eb1e"
+    },
+    {
+      "path": "dynamics/KNOWN_FIBERS_POWER_OBSTRUCTION_ES.md",
+      "sha256": "2fd791a529b1e73996eac9b9736b16e596b0347bcc3e05d725aa5fa84ed1291d",
+      "sha256_after": "2fd791a529b1e73996eac9b9736b16e596b0347bcc3e05d725aa5fa84ed1291d"
+    },
+    {
+      "path": "dynamics/PRIME_POWER_GRAPH_ES.md",
+      "sha256": "852b08cd497a6c2d278f6a1d56e96cb7807736e2776871907ad53b94dcde9c71",
+      "sha256_after": "852b08cd497a6c2d278f6a1d56e96cb7807736e2776871907ad53b94dcde9c71"
+    },
+    {
+      "path": "dynamics/RUN_MANIFEST.json",
+      "sha256": "050b466d461bb09f6d80e1ca3e98f8e1775b3aeedf4778f5cfa2a0d3e9050603",
+      "sha256_after": "050b466d461bb09f6d80e1ca3e98f8e1775b3aeedf4778f5cfa2a0d3e9050603"
+    },
+    {
+      "path": "dynamics/SOURCE_PROVENANCE.json",
+      "sha256": "1152d43543852bd950b2ecc95d3a39189ce207d9542b8c8c7f9bff7cf19b0440",
+      "sha256_after": "1152d43543852bd950b2ecc95d3a39189ce207d9542b8c8c7f9bff7cf19b0440"
+    },
+    {
+      "path": "dynamics/VERIFICATION.json",
+      "sha256": "66a95efb50c10a3989bda976b5b02c8827f8ac854d2fd90cad8ffe0b8dc55eba",
+      "sha256_after": "66a95efb50c10a3989bda976b5b02c8827f8ac854d2fd90cad8ffe0b8dc55eba"
+    },
+    {
+      "path": "dynamics/verify_prime_power.py",
+      "sha256": "da2480385a3ff0ff3c08b60656295eda665ce5605436bd502831aedbe43d8a8f",
+      "sha256_after": "da2480385a3ff0ff3c08b60656295eda665ce5605436bd502831aedbe43d8a8f"
+    },
+    {
+      "path": "geometry/README_ES.md",
+      "sha256": "f2ebf15a731607994486836048ef07e40c0f86e8273c3765c2e216721673aea2",
+      "sha256_after": "f2ebf15a731607994486836048ef07e40c0f86e8273c3765c2e216721673aea2"
+    },
+    {
+      "path": "geometry/RUN_MANIFEST.json",
+      "sha256": "400c54833b8c0aabab484c30b931f18c4b99f822d6c0222c7f4993ebf62f2bbb",
+      "sha256_after": "400c54833b8c0aabab484c30b931f18c4b99f822d6c0222c7f4993ebf62f2bbb"
+    },
+    {
+      "path": "geometry/SYMMETRIC_GEOMETRY_AND_DUAL_ATLAS_ES.md",
+      "sha256": "bc71b6926e11a30cf1b85b6bc9cb238d88114b435e701fb6686ebf196260e77a",
+      "sha256_after": "bc71b6926e11a30cf1b85b6bc9cb238d88114b435e701fb6686ebf196260e77a"
+    },
+    {
+      "path": "geometry/VERIFY_LOG.txt",
+      "sha256": "db4086bcbafc834ca20f488bc6338fdecf3e4a638eb45642d42c831a7091a1c2",
+      "sha256_after": "db4086bcbafc834ca20f488bc6338fdecf3e4a638eb45642d42c831a7091a1c2"
+    },
+    {
+      "path": "geometry/box_151.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "geometry/box_151_summary.json",
+      "sha256": "909c6c6420642d4e98ef20f9a6b212dd3dfd9efaac1d17afe7c20cc7ae109e62",
+      "sha256_after": "909c6c6420642d4e98ef20f9a6b212dd3dfd9efaac1d17afe7c20cc7ae109e62"
+    },
+    {
+      "path": "geometry/box_21.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "geometry/box_21_summary.json",
+      "sha256": "6c122972d1edfb646a85b77f3b54020b25e14f83c2f08657139892e079955da6",
+      "sha256_after": "6c122972d1edfb646a85b77f3b54020b25e14f83c2f08657139892e079955da6"
+    },
+    {
+      "path": "geometry/control_337_63.jsonl",
+      "sha256": "142c731cfb3f88adf9a71a577e988827094c858c5317e85cc72a4f288eee2885",
+      "sha256_after": "142c731cfb3f88adf9a71a577e988827094c858c5317e85cc72a4f288eee2885"
+    },
+    {
+      "path": "geometry/control_337_63_summary.json",
+      "sha256": "fe636137874f99a3a034ca8fcf74e3ede5067f5a0a3a37f3c5e71afd30d68176",
+      "sha256_after": "fe636137874f99a3a034ca8fcf74e3ede5067f5a0a3a37f3c5e71afd30d68176"
+    },
+    {
+      "path": "geometry/dual_dq_atlas.cpp",
+      "sha256": "93cc047aace2861a8ac671bcf3d13ab26ff782d06d4401b21d613603bf154370",
+      "sha256_after": "93cc047aace2861a8ac671bcf3d13ab26ff782d06d4401b21d613603bf154370"
+    },
+    {
+      "path": "geometry/final_verification.json",
+      "sha256": "d2c9bb292f9d0dd3478e90ecc04b47699550725e81204515d77dc5fe4b3b1653",
+      "sha256_after": "d2c9bb292f9d0dd3478e90ecc04b47699550725e81204515d77dc5fe4b3b1653"
+    },
+    {
+      "path": "geometry/independent_verification.json",
+      "sha256": "8d9a28368506aaa320b56c08007435bb6e7fe1e38aab0e5c42fb1f5c39dd3668",
+      "sha256_after": "8d9a28368506aaa320b56c08007435bb6e7fe1e38aab0e5c42fb1f5c39dd3668"
+    },
+    {
+      "path": "geometry/run_geometry_checks.py",
+      "sha256": "aa0ac42fcb942bd27e961feccb01e434c4e78d6a530fa1fc6455303983045cd2",
+      "sha256_after": "aa0ac42fcb942bd27e961feccb01e434c4e78d6a530fa1fc6455303983045cd2"
+    },
+    {
+      "path": "geometry/structural_checks.json",
+      "sha256": "62bca3c2dfc993bb22cb7f459aba8b46a621c0d8f7436f2f6309241458b8b4e0",
+      "sha256_after": "62bca3c2dfc993bb22cb7f459aba8b46a621c0d8f7436f2f6309241458b8b4e0"
+    },
+    {
+      "path": "geometry/structural_checks.py",
+      "sha256": "9ba03eac6c3566cf574f1920a37da0cc94828098c5a3485f325bf600a60d8d3c",
+      "sha256_after": "9ba03eac6c3566cf574f1920a37da0cc94828098c5a3485f325bf600a60d8d3c"
+    },
+    {
+      "path": "geometry/verify_dual_dq.py",
+      "sha256": "1818e330f1c8bb938626f0c379069a381e967c49e16c8fad1ea4e54d68370bfd",
+      "sha256_after": "1818e330f1c8bb938626f0c379069a381e967c49e16c8fad1ea4e54d68370bfd"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "fcfd03ca4196b11e9634f70d535cec9bc08bdfd03285a4f4d4c8e62834617952",
+      "sha256_after": "fcfd03ca4196b11e9634f70d535cec9bc08bdfd03285a4f4d4c8e62834617952"
+    },
+    {
+      "path": "verify_mutation.py",
+      "sha256": "9e57fda3c3853790acad8360e855c1e3b9c7691d104a8202df71855e1ce2733e",
+      "sha256_after": "9e57fda3c3853790acad8360e855c1e3b9c7691d104a8202df71855e1ce2733e"
+    }
+  ],
+  "declared_results": [
+    "VERIFICATION.json"
+  ],
+  "subcommands": [
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/density/verify_export.py",
+        "--output",
+        "/tmp/rc33-structural-global-7mh9lg23/density_result.json"
+      ],
+      "cwd": "/tmp/rc33-structural-global-7mh9lg23",
+      "exit_status": 0,
+      "runtime_seconds": 1.3378134609997687
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/tmp/rc33-structural-global-7mh9lg23/geometry/run_geometry_checks.py"
+      ],
+      "cwd": "/tmp/rc33-structural-global-7mh9lg23/geometry",
+      "exit_status": 0,
+      "runtime_seconds": 4.580032987999857
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/dynamics/verify_prime_power.py",
+        "--output",
+        "/tmp/rc33-structural-global-7mh9lg23/dynamics_result.json"
+      ],
+      "cwd": "/tmp/rc33-structural-global-7mh9lg23",
+      "exit_status": 0,
+      "runtime_seconds": 0.14398231499990288
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/verify_mutation.py",
+        "--output",
+        "/tmp/rc33-structural-global-7mh9lg23/mutation_result.json"
+      ],
+      "cwd": "/tmp/rc33-structural-global-7mh9lg23",
+      "exit_status": 0,
+      "runtime_seconds": 0.025550885000029666
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "schema_version": 2,
+  "claim_id": "RC33-DENSITY-RECIPROCITY-20261202",
+  "repository": {
+    "commit": "4a69467b59f0ced21097d84400a8b12b9feeaca2",
+    "dirty": true,
+    "note": "Pinned public source plus new analytical and finite-check files"
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "run_audit.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+      },
+      {
+        "name": "C++ compiler",
+        "version": "g++ (Debian 14.2.0-19) 14.2.0"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      },
+      {
+        "name": "mpmath",
+        "version": "1.3.0"
+      }
+    ],
+    "hardware": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "mathematics": {
+    "assertion_tested": "The exact local residue formulas agree with direct original-contract enumeration; crossed Jacobi law holds on the known core and the complete specified small domain; six finite-prime ray controls pass; the two volume integration orders agree.",
+    "coefficient_domain": "Z and Q for finite assertions; symbolic real logarithms and 60-digit quadrature for the volume control",
+    "conventions": "Odd primes; both j signs; residues A,C,Q,E modulo p^n; all-power local ray proof is separate from finite controls; heuristic products are model quantities only.",
+    "inputs": [
+      "local_counts.cpp",
+      "verify_density.py",
+      "verify_volumes.py",
+      "run_audit.py",
+      "DENSITY_AND_RECIPROCITY_ES.md",
+      "REFERENCES.json"
+    ],
+    "bounds": {
+      "local_cases": 22,
+      "residues_examined": 13907158,
+      "jacobi_positive_odd_coordinate_bound": 61,
+      "finite_prime_ray_control_bound": 101,
+      "formal_product_prime_bound": 10000,
+      "quadrature_decimal_precision": 60
+    },
+    "non_claims": [
+      "No asymptotic for actual realizable cores",
+      "No probability of global uniqueness",
+      "No full global counterexample",
+      "No global minimum base result",
+      "No classification of all reciprocity constraints"
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T15:45:48.545640+00:00",
+    "runtime_seconds": 1.3027886599998055,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "LOCAL_COUNTS.jsonl",
+      "sha256": "9e578cf6f2f8cb6503a681dc4c092700e475771d3e2b2487b2aa206d61589959",
+      "kind": "result"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "3debc6b74d0baebaf708364e72aa8426497a47e308a4cf9aea25182d74af0e13",
+      "kind": "result"
+    },
+    {
+      "path": "VOLUME_CHECKS.json",
+      "sha256": "745f91177d541b8c460995111cb4679e7421f0568a4f2d7dfa2507f07932ad70",
+      "kind": "result"
+    },
+    {
+      "path": "AUDIT_STDOUT.txt",
+      "sha256": "f847ef194ca480b7d77f86a3f0e91b99a5df382318053c9fef868daf83c68265",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "Direct exhaustive residue enumeration tests existence of B without the derived density formula",
+    "Jacobi law checked on the authentic binary core and every tuple in its stated small arithmetic domain",
+    "Primitive rays tested for six large exact parameters and all primes through101; universal proof is written separately",
+    "Exact symbolic primitive checked; independent integration orders evaluated at60 decimal digits",
+    "All input hashes stable before and after"
+  ],
+  "result": "PASS in the stated finite domains. Universal claims rely on the supplied proofs; the core-counting heuristic remains unproved.",
+  "residual_risks": [
+    "No global equidistribution theorem links the independent-root model to actual cores",
+    "No classification of all factor-level reciprocity constraints",
+    "No formal kernel verification of the universal proofs",
+    "Quadrature is a finite numerical control; exact volume proof is symbolic and written"
+  ],
+  "input_artifacts": [
+    {
+      "path": "local_counts.cpp",
+      "sha256": "0a675c3b6bef99810df8f9da2b4f445ee6214745a76ee21ff7988c375a384d08",
+      "sha256_after": "0a675c3b6bef99810df8f9da2b4f445ee6214745a76ee21ff7988c375a384d08"
+    },
+    {
+      "path": "verify_density.py",
+      "sha256": "cb299620da5a7e3d8a7746b4357e99c79aba8c47ae07e24d53ba21d5fb15a168",
+      "sha256_after": "cb299620da5a7e3d8a7746b4357e99c79aba8c47ae07e24d53ba21d5fb15a168"
+    },
+    {
+      "path": "verify_volumes.py",
+      "sha256": "3bd2308ed48167ea5c67958aaeb295bb12054fee4aa4d4e9fa41ce92e61f9cef",
+      "sha256_after": "3bd2308ed48167ea5c67958aaeb295bb12054fee4aa4d4e9fa41ce92e61f9cef"
+    },
+    {
+      "path": "run_audit.py",
+      "sha256": "94a2692fe41dcd27d716e2c82c4e72bd2fe3ee33c516f8abbccd60c4f9028313",
+      "sha256_after": "94a2692fe41dcd27d716e2c82c4e72bd2fe3ee33c516f8abbccd60c4f9028313"
+    },
+    {
+      "path": "DENSITY_AND_RECIPROCITY_ES.md",
+      "sha256": "99caa7dfd299983cd3f8afa3972eb2beaeb5e0f97ca88500dfe6fde82ddd2ef6",
+      "sha256_after": "99caa7dfd299983cd3f8afa3972eb2beaeb5e0f97ca88500dfe6fde82ddd2ef6"
+    },
+    {
+      "path": "REFERENCES.json",
+      "sha256": "6f8ab6b50be61aee5e3b21a5b4d60a9c86bb60450caea8341ac5c56d0c250f14",
+      "sha256_after": "6f8ab6b50be61aee5e3b21a5b4d60a9c86bb60450caea8341ac5c56d0c250f14"
+    }
+  ],
+  "declared_results": [
+    "LOCAL_COUNTS.jsonl",
+    "VERIFICATION.json",
+    "VOLUME_CHECKS.json"
+  ],
+  "subcommands": [
+    {
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "local_counts.cpp",
+        "-o",
+        "/tmp/rc33-density-5jw0t5o8/local_counts"
+      ],
+      "exit_status": 0,
+      "seconds": 0.5342705600000954
+    },
+    {
+      "argv": [
+        "/tmp/rc33-density-5jw0t5o8/local_counts"
+      ],
+      "exit_status": 0,
+      "seconds": 0.1499130760000753
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "verify_density.py",
+        "--counts",
+        "LOCAL_COUNTS.jsonl",
+        "--output",
+        "VERIFICATION.json"
+      ],
+      "exit_status": 0,
+      "seconds": 0.23135014499985118
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "verify_volumes.py"
+      ],
+      "exit_status": 0,
+      "seconds": 0.3863014619998921
+    }
+  ],
+  "compiled_binary_sha256": "9439ea5dbed03a96967c3efc3ec205e74d12f50548bac9122d17d577e07d691f",
+  "compiled_binary_distributed": false
+}

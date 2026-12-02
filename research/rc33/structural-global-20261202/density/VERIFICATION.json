@@ -1,0 +1,491 @@
+{
+  "status": "PASS",
+  "local_residue_cases": [
+    {
+      "p": 3,
+      "n": 1,
+      "modulus": 3,
+      "j": 1,
+      "residues_examined": 81,
+      "accepted": 44,
+      "by_active_modulus": [
+        16,
+        8,
+        6,
+        8,
+        6
+      ]
+    },
+    {
+      "p": 3,
+      "n": 1,
+      "modulus": 3,
+      "j": -1,
+      "residues_examined": 81,
+      "accepted": 44,
+      "by_active_modulus": [
+        16,
+        8,
+        6,
+        8,
+        6
+      ]
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "modulus": 5,
+      "j": 1,
+      "residues_examined": 625,
+      "accepted": 376,
+      "by_active_modulus": [
+        256,
+        32,
+        28,
+        32,
+        28
+      ]
+    },
+    {
+      "p": 5,
+      "n": 1,
+      "modulus": 5,
+      "j": -1,
+      "residues_examined": 625,
+      "accepted": 376,
+      "by_active_modulus": [
+        256,
+        32,
+        28,
+        32,
+        28
+      ]
+    },
+    {
+      "p": 7,
+      "n": 1,
+      "modulus": 7,
+      "j": 1,
+      "residues_examined": 2401,
+      "accepted": 1572,
+      "by_active_modulus": [
+        1296,
+        72,
+        66,
+        72,
+        66
+      ]
+    },
+    {
+      "p": 7,
+      "n": 1,
+      "modulus": 7,
+      "j": -1,
+      "residues_examined": 2401,
+      "accepted": 1572,
+      "by_active_modulus": [
+        1296,
+        72,
+        66,
+        72,
+        66
+      ]
+    },
+    {
+      "p": 11,
+      "n": 1,
+      "modulus": 11,
+      "j": 1,
+      "residues_examined": 14641,
+      "accepted": 10780,
+      "by_active_modulus": [
+        10000,
+        200,
+        190,
+        200,
+        190
+      ]
+    },
+    {
+      "p": 11,
+      "n": 1,
+      "modulus": 11,
+      "j": -1,
+      "residues_examined": 14641,
+      "accepted": 10780,
+      "by_active_modulus": [
+        10000,
+        200,
+        190,
+        200,
+        190
+      ]
+    },
+    {
+      "p": 13,
+      "n": 1,
+      "modulus": 13,
+      "j": 1,
+      "residues_examined": 28561,
+      "accepted": 21864,
+      "by_active_modulus": [
+        20736,
+        288,
+        276,
+        288,
+        276
+      ]
+    },
+    {
+      "p": 13,
+      "n": 1,
+      "modulus": 13,
+      "j": -1,
+      "residues_examined": 28561,
+      "accepted": 21864,
+      "by_active_modulus": [
+        20736,
+        288,
+        276,
+        288,
+        276
+      ]
+    },
+    {
+      "p": 17,
+      "n": 1,
+      "modulus": 17,
+      "j": 1,
+      "residues_examined": 83521,
+      "accepted": 67552,
+      "by_active_modulus": [
+        65536,
+        512,
+        496,
+        512,
+        496
+      ]
+    },
+    {
+      "p": 17,
+      "n": 1,
+      "modulus": 17,
+      "j": -1,
+      "residues_examined": 83521,
+      "accepted": 67552,
+      "by_active_modulus": [
+        65536,
+        512,
+        496,
+        512,
+        496
+      ]
+    },
+    {
+      "p": 19,
+      "n": 1,
+      "modulus": 19,
+      "j": 1,
+      "residues_examined": 130321,
+      "accepted": 107532,
+      "by_active_modulus": [
+        104976,
+        648,
+        630,
+        648,
+        630
+      ]
+    },
+    {
+      "p": 19,
+      "n": 1,
+      "modulus": 19,
+      "j": -1,
+      "residues_examined": 130321,
+      "accepted": 107532,
+      "by_active_modulus": [
+        104976,
+        648,
+        630,
+        648,
+        630
+      ]
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "modulus": 9,
+      "j": 1,
+      "residues_examined": 6561,
+      "accepted": 3060,
+      "by_active_modulus": [
+        1296,
+        504,
+        378,
+        504,
+        378
+      ]
+    },
+    {
+      "p": 3,
+      "n": 2,
+      "modulus": 9,
+      "j": -1,
+      "residues_examined": 6561,
+      "accepted": 3060,
+      "by_active_modulus": [
+        1296,
+        504,
+        378,
+        504,
+        378
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "modulus": 27,
+      "j": 1,
+      "residues_examined": 531441,
+      "accepted": 243324,
+      "by_active_modulus": [
+        104976,
+        39528,
+        29646,
+        39528,
+        29646
+      ]
+    },
+    {
+      "p": 3,
+      "n": 3,
+      "modulus": 27,
+      "j": -1,
+      "residues_examined": 531441,
+      "accepted": 243324,
+      "by_active_modulus": [
+        104976,
+        39528,
+        29646,
+        39528,
+        29646
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "modulus": 25,
+      "j": 1,
+      "residues_examined": 390625,
+      "accepted": 223000,
+      "by_active_modulus": [
+        160000,
+        16800,
+        14700,
+        16800,
+        14700
+      ]
+    },
+    {
+      "p": 5,
+      "n": 2,
+      "modulus": 25,
+      "j": -1,
+      "residues_examined": 390625,
+      "accepted": 223000,
+      "by_active_modulus": [
+        160000,
+        16800,
+        14700,
+        16800,
+        14700
+      ]
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "modulus": 49,
+      "j": 1,
+      "residues_examined": 5764801,
+      "accepted": 3693228,
+      "by_active_modulus": [
+        3111696,
+        151704,
+        139062,
+        151704,
+        139062
+      ]
+    },
+    {
+      "p": 7,
+      "n": 2,
+      "modulus": 49,
+      "j": -1,
+      "residues_examined": 5764801,
+      "accepted": 3693228,
+      "by_active_modulus": [
+        3111696,
+        151704,
+        139062,
+        151704,
+        139062
+      ]
+    }
+  ],
+  "local_residues_examined": 13907158,
+  "known_core_reciprocity": {
+    "plus": [
+      361,
+      277,
+      9263,
+      33137
+    ],
+    "minus": [
+      3019,
+      5875,
+      337,
+      63
+    ],
+    "left": 1,
+    "right": 1
+  },
+  "small_four_gate_tuples_checked": 287,
+  "small_four_gate_scope": "All positive odd A,C,D,Q <=61, pairwise coprime, satisfying the four homogeneous quadratic gates; no geometric claim.",
+  "small_four_gate_examples": [
+    [
+      1,
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      3
+    ],
+    [
+      1,
+      1,
+      1,
+      5
+    ],
+    [
+      1,
+      1,
+      1,
+      7
+    ],
+    [
+      1,
+      1,
+      1,
+      9
+    ],
+    [
+      1,
+      1,
+      1,
+      11
+    ],
+    [
+      1,
+      1,
+      1,
+      13
+    ],
+    [
+      1,
+      1,
+      1,
+      15
+    ]
+  ],
+  "finite_prime_rays": [
+    {
+      "j": 1,
+      "scale": 1,
+      "t": "48901096515284445789013296544906546244700",
+      "A": "978021930305688915780265930898130924894001",
+      "finite_prime_bound": 101,
+      "first_gate_fails": true
+    },
+    {
+      "j": 1,
+      "scale": 2,
+      "t": "97802193030568891578026593089813092489400",
+      "A": "1956043860611377831560531861796261849788001",
+      "finite_prime_bound": 101,
+      "first_gate_fails": true
+    },
+    {
+      "j": 1,
+      "scale": 7,
+      "t": "342307675606991120523093075814345823712900",
+      "A": "6846153512139822410461861516286916474258001",
+      "finite_prime_bound": 101,
+      "first_gate_fails": true
+    },
+    {
+      "j": -1,
+      "scale": 1,
+      "t": "9780219303056889157802659308981309248940",
+      "A": "195604386061137783156053186179626184978801",
+      "finite_prime_bound": 101,
+      "first_gate_fails": true
+    },
+    {
+      "j": -1,
+      "scale": 2,
+      "t": "19560438606113778315605318617962618497880",
+      "A": "391208772122275566312106372359252369957601",
+      "finite_prime_bound": 101,
+      "first_gate_fails": true
+    },
+    {
+      "j": -1,
+      "scale": 7,
+      "t": "68461535121398224104618615162869164742580",
+      "A": "1369230702427964482092372303257383294851601",
+      "finite_prime_bound": 101,
+      "first_gate_fails": true
+    }
+  ],
+  "formal_model_only": {
+    "prime_prefix_bound": 10000,
+    "unit_and_CRT_correction_prefix_approx": 0.12934670761890554,
+    "unit_and_CRT_correction_lower_bound_approx": 0.12911388354519152,
+    "unit_and_CRT_bound_formula": "P_N*(1-18/N) <= P_infinity <= P_N",
+    "coprimality_correction_prefix_approx": 0.07582059170165965,
+    "coprimality_correction_lower_bound_approx": 0.07563862228157567,
+    "coprimality_bound_formula": "P_N*(1-24/N) <= P_infinity <= P_N",
+    "I_plus_formula": "(log(2)^3-log(4/3)^3)/12",
+    "I_minus_formula": "log(4/3)^3/12",
+    "I_plus_approx": 0.02576798360311795,
+    "I_minus_approx": 0.001984070729292839
+  },
+  "floating_model_control_only": {
+    "coprimality_prime_prefix_bound": 1000000,
+    "coprimality_prefix_approx": 0.07580285987589368,
+    "leading_term_evaluations": [
+      {
+        "H": 1000000,
+        "raw_leading_term_approx": 4.373872586602476,
+        "with_only_coprimality_weight_approx": 0.33155205079724015
+      },
+      {
+        "H": 1000000000,
+        "raw_leading_term_approx": 33.214094954512554,
+        "with_only_coprimality_weight_approx": 2.5177233857415424
+      }
+    ],
+    "not_an_actual_core_count": true
+  },
+  "non_claims": [
+    "No asymptotic for actual realizable cores",
+    "No probability of global uniqueness",
+    "No full global counterexample",
+    "No global minimum base result",
+    "No classification of all reciprocity constraints"
+  ]
+}

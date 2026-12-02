@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "symbolic_primitive_verified": true,
+  "mpmath_decimal_precision": 60,
+  "sympy_version": "1.14.0",
+  "mpmath_version": "1.3.0",
+  "j_plus": {
+    "first_order": "0.025767983603117949434471389846540919597276481471254505900909",
+    "second_order": "0.025767983603117949434471389846540919597276481471254505900909",
+    "closed": "0.025767983603117949434471389846540919597276481471254505900909"
+  },
+  "j_minus": {
+    "first_order": "0.00198407072929284054209974203776995908240072564112938179835865",
+    "second_order": "0.00198407072929284054209974203776995908240072564112938179835865",
+    "closed": "0.00198407072929284054209974203776995908240072564112938179835865"
+  },
+  "scope": "Exact primitive identity plus two numerical integration orders; the universal exact volume derivations are in the written proof."
+}

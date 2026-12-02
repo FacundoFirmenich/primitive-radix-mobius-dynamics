@@ -1,5 +1,37 @@
 # Research status · RC3.3
 
+## Structural global audit — 2 December 2026
+
+[Thirteen scoped records](research/rc33/structural-global-20261202/RESULTS_ES.md)
+add uniform geometric and dynamical theorems, local-density and reciprocity
+proofs, and a complete new D,Q factor domain. Every fixed rational projective
+line contains only finitely many primitive normal factor2 or factor3 cores,
+under the original coprimality and bilaterally comparable cage. For binary
+cores any two chosen split factors x,y give A<5120x²y²; no nonconstant
+primitive affine family exists. No global factor or line bound follows.
+
+The D,Q box151 exhausts4,550 factor pairs and21,737,580 cofactor cells with
+no candidate; the complete fixed factor fiber337,63 gives only the known
+core. The box21 independent divisor-pair oracle, the whole box151, all22
+local residue cases, inverse branches, power obstructions and mutation
+exceptional domains are replayed by `make structural-global-verify`.
+These are factor domains, not a census through a common height.
+
+For every prime-power base, S²(X)=S(X) and X=Per(T)∪Per(S) on a finite
+high closed set. Both known full CRT base fibers contain no prime powers.
+The local density and aggregated Jacobi law are exact; a fixed finite set
+of prime filters cannot bound candidate height. The global log⁵ counting
+asymptotic and all-variable independence remain unproved.
+
+The latest pinned canonical import is **MIN1>=283**, from B281–282 and its
+inherited prefix (scientific commit5cb7bfe84cbbf7d406b8c996e3cf2b334a99abb6).
+Those base certificates were read, not rerun here. The imported MIN5 interval
+stays **208659198286..88011536665779**. Current register: **160 records**.
+Global uniqueness, exact minimum bases and the37/2/1 arithmetic frontier
+remain open or unchanged as specified. No new Lean or remote CI run is
+claimed. Manuscripts, original DOI and release tag are unchanged.
+Earlier sections are historical checkpoints with their original bounds.
+
 ## Executed offensive: factor atlases and base prefix — 2 December 2026
 
 [Eight scoped records](research/rc33/executed-offensive-20261202/RESULTS_ES.md)
@@ -157,3 +189,4 @@ The immutable archive DOI [10.5281/zenodo.24270311](https://doi.org/10.5281/zeno
 ### FST14 terminal-inverse continuation
 
 Four scoped records and a reproducible declared-adapter audit extend FST12/13: exact terminal periods, bounded lifting/CRT inversion and logarithmic suffix resolution. Run `make fst14-verify`. The missing historical baselines and browser suites are not represented as replayed. That dated FST14 checkpoint had49 continuation cards and103 public records; the current integration has56 and110 respectively. Full manuscripts remain private; original DOI/tag unchanged.
+

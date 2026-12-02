@@ -1,0 +1,305 @@
+{
+  "schema_version": 2,
+  "claim_id": "RC33-DUAL-DQ-ATLAS-AND-PLUCKER-STRUCTURE",
+  "repository": {
+    "commit": "4a69467b59f0ced21097d84400a8b12b9feeaca2",
+    "dirty": true,
+    "canonical_continuation_observed": "6d94f2150110329d4bd7aed7be34d8bc236fa7fe"
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "run_geometry_checks.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+      },
+      {
+        "name": "C++ compiler",
+        "version": "g++ (Debian 14.2.0-19) 14.2.0"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      }
+    ],
+    "hardware": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "mathematics": {
+    "assertion_tested": "The exact binary D,Q-factor enumerator recovers the authentic full fixed-factor control; agrees with an unfiltered divisor-pair oracle in box21; exhausts box151 with no four-gate candidate; symbolic Plucker identities, 96 authentic binary pair/orientation controls and the weighted normal-factor-three control pass.",
+    "coefficient_domain": "Z and Q; exact C++ signed128 arithmetic and Python Fraction/SymPy",
+    "conventions": "Odd pairwise-coprime binary normal core; j,theta,zeta each\u00b11; open archimedean inequalities; all e,f in each declared factor domain, not only smaller factors.",
+    "inputs": [
+      "dual_dq_atlas.cpp",
+      "verify_dual_dq.py",
+      "structural_checks.py",
+      "SYMMETRIC_GEOMETRY_AND_DUAL_ATLAS_ES.md",
+      "run_geometry_checks.py"
+    ],
+    "bounds": {
+      "fixed_factor_control": [
+        337,
+        63
+      ],
+      "independent_divisor_pair_box": 21,
+      "complete_new_factor_box": 151,
+      "new_factor_pairs": 4550,
+      "new_cofactor_cells": 21737580,
+      "height_cap": null,
+      "binary_core_height_is_bounded_by_fixed_factors": true
+    },
+    "non_claims": [
+      "No global uniqueness",
+      "No full census up to a common height",
+      "No new MIN1 or MIN5 bound",
+      "No exclusion of higher-degree polynomial families",
+      "No classification of arbitrary fixed-cofactor algebraic fibres",
+      "The binary bound5120, cofactor rows, parameter ranges and D,Q enumerator are not transferred to factor3"
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T16:05:32.763754+00:00",
+    "runtime_seconds": 4.721600183999726,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "control_337_63.jsonl",
+      "sha256": "142c731cfb3f88adf9a71a577e988827094c858c5317e85cc72a4f288eee2885",
+      "kind": "result"
+    },
+    {
+      "path": "control_337_63_summary.json",
+      "sha256": "fe636137874f99a3a034ca8fcf74e3ede5067f5a0a3a37f3c5e71afd30d68176",
+      "kind": "result"
+    },
+    {
+      "path": "box_21.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "result"
+    },
+    {
+      "path": "box_21_summary.json",
+      "sha256": "6c122972d1edfb646a85b77f3b54020b25e14f83c2f08657139892e079955da6",
+      "kind": "result"
+    },
+    {
+      "path": "box_151.jsonl",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "result"
+    },
+    {
+      "path": "box_151_summary.json",
+      "sha256": "909c6c6420642d4e98ef20f9a6b212dd3dfd9efaac1d17afe7c20cc7ae109e62",
+      "kind": "result"
+    },
+    {
+      "path": "independent_verification.json",
+      "sha256": "8d9a28368506aaa320b56c08007435bb6e7fe1e38aab0e5c42fb1f5c39dd3668",
+      "kind": "result"
+    },
+    {
+      "path": "final_verification.json",
+      "sha256": "d2c9bb292f9d0dd3478e90ecc04b47699550725e81204515d77dc5fe4b3b1653",
+      "kind": "result"
+    },
+    {
+      "path": "structural_checks.json",
+      "sha256": "62bca3c2dfc993bb22cb7f459aba8b46a621c0d8f7436f2f6309241458b8b4e0",
+      "kind": "result"
+    },
+    {
+      "path": "VERIFY_LOG.txt",
+      "sha256": "db4086bcbafc834ca20f488bc6338fdecf3e4a638eb45642d42c831a7091a1c2",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "Original four divisibilities, full six-modulus base CRT, and ten rational map edges for the authentic core",
+    "Independent all divisor-pairs oracle for box21, without the C++ CRT or window filters",
+    "All16 sign assignments in rank-two nondegeneracy and all96 authentic factor-pair orientations",
+    "Generic symbolic Plucker identities and the explicit eight-parameter incidence inverse",
+    "Normal-factor-three exact control uses a coprime partner for each coordinate, without requiring gcd(A,C)=1"
+  ],
+  "result": "PASS: exact stated finite domains and symbolic controls; universal statements have separate written proofs.",
+  "residual_risks": [
+    "No independently reimplemented complete box151 enumeration; its geometric/CRT reduction has a written proof and a separate small-box oracle.",
+    "Polynomial-family obstruction applies only under equal positive degree and polynomial coprimality hypotheses; it is not global uniqueness."
+  ],
+  "input_artifacts": [
+    {
+      "path": "dual_dq_atlas.cpp",
+      "sha256": "93cc047aace2861a8ac671bcf3d13ab26ff782d06d4401b21d613603bf154370",
+      "sha256_after": "93cc047aace2861a8ac671bcf3d13ab26ff782d06d4401b21d613603bf154370"
+    },
+    {
+      "path": "verify_dual_dq.py",
+      "sha256": "1818e330f1c8bb938626f0c379069a381e967c49e16c8fad1ea4e54d68370bfd",
+      "sha256_after": "1818e330f1c8bb938626f0c379069a381e967c49e16c8fad1ea4e54d68370bfd"
+    },
+    {
+      "path": "structural_checks.py",
+      "sha256": "9ba03eac6c3566cf574f1920a37da0cc94828098c5a3485f325bf600a60d8d3c",
+      "sha256_after": "9ba03eac6c3566cf574f1920a37da0cc94828098c5a3485f325bf600a60d8d3c"
+    },
+    {
+      "path": "SYMMETRIC_GEOMETRY_AND_DUAL_ATLAS_ES.md",
+      "sha256": "bc71b6926e11a30cf1b85b6bc9cb238d88114b435e701fb6686ebf196260e77a",
+      "sha256_after": "bc71b6926e11a30cf1b85b6bc9cb238d88114b435e701fb6686ebf196260e77a"
+    },
+    {
+      "path": "run_geometry_checks.py",
+      "sha256": "aa0ac42fcb942bd27e961feccb01e434c4e78d6a530fa1fc6455303983045cd2",
+      "sha256_after": "aa0ac42fcb942bd27e961feccb01e434c4e78d6a530fa1fc6455303983045cd2"
+    }
+  ],
+  "declared_results": [
+    "control_337_63.jsonl",
+    "control_337_63_summary.json",
+    "box_21.jsonl",
+    "box_21_summary.json",
+    "box_151.jsonl",
+    "box_151_summary.json",
+    "independent_verification.json",
+    "final_verification.json",
+    "structural_checks.json"
+  ],
+  "subcommands": [
+    {
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry/dual_dq_atlas.cpp",
+        "-o",
+        "/tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 1.039317545999893
+    },
+    {
+      "argv": [
+        "/tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas",
+        "337",
+        "63",
+        "control_337_63",
+        "337",
+        "63"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 0.004042545000174869
+    },
+    {
+      "argv": [
+        "/tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas",
+        "21",
+        "21",
+        "box_21"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 0.0026682430002438196
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry/verify_dual_dq.py",
+        "control_337_63.jsonl",
+        "--oracle",
+        "21",
+        "--compare",
+        "box_21.jsonl",
+        "--output",
+        "independent_verification.json"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 0.2462031280001611
+    },
+    {
+      "argv": [
+        "/tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas",
+        "151",
+        "151",
+        "box_151"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 2.920881761000146
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry/verify_dual_dq.py",
+        "box_151.jsonl",
+        "control_337_63.jsonl",
+        "--output",
+        "final_verification.json"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 0.028213991000029637
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry/structural_checks.py",
+        "--output",
+        "structural_checks.json"
+      ],
+      "cwd": "/workspace/scratch/af8a134c327a/structural_global_20261202/geometry",
+      "exit_status": 0,
+      "seconds": 0.4780139730000883
+    }
+  ],
+  "compiled_binary": {
+    "sha256": "3ebf8421dc965f4f6a5c03ac154a742fea77e36da306157d8e91ff1c13f5db80",
+    "distributed": false
+  },
+  "large_box_result": {
+    "completed": true,
+    "e_min": 3,
+    "e_max": 151,
+    "f_min": 3,
+    "f_max": 151,
+    "pairs": 4550,
+    "cofactor_cells": 21737580,
+    "real_windows": 5837737,
+    "CRT_cells": 4153255,
+    "A_divisors": 67239988,
+    "C_positions": 429619,
+    "C_divisibility_pass": 0,
+    "primitive_four_gates": 0,
+    "seconds": 2.91551
+  },
+  "prior_sources": [
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/BILINEAR_CRT_REDUCTION.md",
+      "git_blob_sha1": "e5cd82e3e2067f681e827b08c4114ad6db13d97f"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/binary/FOUR_CHARTS.md",
+      "git_blob_sha1": "99aa2e1af7d84012eb56f65562ebd199ca4b77d5"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+$ g++ -O3 -std=c++17 /workspace/scratch/af8a134c327a/structural_global_20261202/geometry/dual_dq_atlas.cpp -o /tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas
+
+$ /tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas 337 63 control_337_63 337 63
+control_337_63 completed in 0.00220605 seconds; candidates=1
+
+$ /tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas 21 21 box_21
+box_21 completed in 0.000905205 seconds; candidates=0
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/structural_global_20261202/geometry/verify_dual_dq.py control_337_63.jsonl --oracle 21 --compare box_21.jsonl --output independent_verification.json
+
+$ /tmp/rc33-dual-dq-sybz2xuv/dual_dq_atlas 151 151 box_151
+box_151 completed in 2.91551 seconds; candidates=0
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/structural_global_20261202/geometry/verify_dual_dq.py box_151.jsonl control_337_63.jsonl --output final_verification.json
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/structural_global_20261202/geometry/structural_checks.py --output structural_checks.json

@@ -107,3 +107,8 @@ strategy-audit-verify:
 .PHONY: executed-offensive-verify
 executed-offensive-verify:
 	$(PYTHON) -B research/rc33/executed-offensive-20261202/verify.py
+
+
+.PHONY: structural-global-verify
+structural-global-verify:
+	$(PYTHON) -B research/rc33/structural-global-20261202/verify.py --output outputs/reports/structural-global-20261202/VERIFICATION.json

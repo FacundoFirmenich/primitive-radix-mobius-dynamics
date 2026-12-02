@@ -1,0 +1,26 @@
+{
+  "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+  "commit": "4a69467b59f0ced21097d84400a8b12b9feeaca2",
+  "sources": [
+    {
+      "path": "research/rc33/strategy-audit-20261202/prime/DINAMICA_BASES_PRIMAS_AUDITORIA_2026-12-02.md",
+      "blob_sha": "c51546a84760edf276433e348b2a1c8705abfb19",
+      "role": "B does not divide the numerator of a rational T-survivor; exact contractions and monochromatic dynamics.",
+      "url": "https://github.com/FacundoFirmenich/primitive-radix-mobius-dynamics/blob/4a69467b59f0ced21097d84400a8b12b9feeaca2/research/rc33/strategy-audit-20261202/prime/DINAMICA_BASES_PRIMAS_AUDITORIA_2026-12-02.md"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/PROOF_MIXED_LOG_ES.md",
+      "blob_sha": "a14cb7ff6b09e4ba72c38d6e31d5bc1d589b8371",
+      "role": "Prior general logarithmic expansion; no new use of interval scans here.",
+      "url": "https://github.com/FacundoFirmenich/primitive-radix-mobius-dynamics/blob/4a69467b59f0ced21097d84400a8b12b9feeaca2/research/rc33/executed-offensive-20261202/min1/PROOF_MIXED_LOG_ES.md"
+    },
+    {
+      "path": "research/rc33/executed-offensive-20261202/min1/RESULTS_MIN1_ES.md",
+      "blob_sha": "b190ddb7a84ef754a9673348f3fb9579396de689",
+      "role": "Known five-state upper witness and previous execution scope. This historical base frontier is not asserted as current.",
+      "url": "https://github.com/FacundoFirmenich/primitive-radix-mobius-dynamics/blob/4a69467b59f0ced21097d84400a8b12b9feeaca2/research/rc33/executed-offensive-20261202/min1/RESULTS_MIN1_ES.md"
+    }
+  ],
+  "review": "Self-derived elementary proofs with exact arithmetic controls; no claim of external peer review or exhaustive bibliographic priority.",
+  "frontier_note": "The coordinator reports a later imported canonical MIN1>=281; none of this package depends on a minimum-base prefix and none changes it."
+}

@@ -1,0 +1,89 @@
+{
+  "schema": "RC33_DENSITY_EXPORT_V1",
+  "date": "2026-12-02",
+  "files": [
+    {
+      "path": "AUDIT_STDOUT.txt",
+      "bytes": 2947,
+      "sha256": "f847ef194ca480b7d77f86a3f0e91b99a5df382318053c9fef868daf83c68265"
+    },
+    {
+      "path": "DENSITY_AND_RECIPROCITY_ES.md",
+      "bytes": 16713,
+      "sha256": "99caa7dfd299983cd3f8afa3972eb2beaeb5e0f97ca88500dfe6fde82ddd2ef6"
+    },
+    {
+      "path": "LOCAL_COUNTS.jsonl",
+      "bytes": 2663,
+      "sha256": "9e578cf6f2f8cb6503a681dc4c092700e475771d3e2b2487b2aa206d61589959"
+    },
+    {
+      "path": "README_EXPORT_ES.md",
+      "bytes": 2032,
+      "sha256": "fb03b13cae1daa74f2c5f7f228a0163bdf753749edf2fb01dc69a0805e3da374"
+    },
+    {
+      "path": "REFERENCES.json",
+      "bytes": 1735,
+      "sha256": "6f8ab6b50be61aee5e3b21a5b4d60a9c86bb60450caea8341ac5c56d0c250f14"
+    },
+    {
+      "path": "RUN_MANIFEST.json",
+      "bytes": 6719,
+      "sha256": "44d2b3e95823f7869f823bb3d06462b9fa76a9a15687ff624093e1c4dff9c83d"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 8965,
+      "sha256": "3debc6b74d0baebaf708364e72aa8426497a47e308a4cf9aea25182d74af0e13"
+    },
+    {
+      "path": "VOLUME_CHECKS.json",
+      "bytes": 842,
+      "sha256": "745f91177d541b8c460995111cb4679e7421f0568a4f2d7dfa2507f07932ad70"
+    },
+    {
+      "path": "local_counts.cpp",
+      "bytes": 2481,
+      "sha256": "0a675c3b6bef99810df8f9da2b4f445ee6214745a76ee21ff7988c375a384d08"
+    },
+    {
+      "path": "run_audit.py",
+      "bytes": 5546,
+      "sha256": "94a2692fe41dcd27d716e2c82c4e72bd2fe3ee33c516f8abbccd60c4f9028313"
+    },
+    {
+      "path": "verify_density.py",
+      "bytes": 6779,
+      "sha256": "cb299620da5a7e3d8a7746b4357e99c79aba8c47ae07e24d53ba21d5fb15a168"
+    },
+    {
+      "path": "verify_export.py",
+      "bytes": 4448,
+      "sha256": "f68c57e2c16c1407f68fcbb6d7e913f0631d6e44571c1735f8a771d55f914378"
+    },
+    {
+      "path": "verify_volumes.py",
+      "bytes": 1701,
+      "sha256": "3bd2308ed48167ea5c67958aaeb295bb12054fee4aa4d4e9fa41ce92e61f9cef"
+    }
+  ],
+  "file_count": 13,
+  "source_whitelist": [
+    "AUDIT_STDOUT.txt",
+    "DENSITY_AND_RECIPROCITY_ES.md",
+    "LOCAL_COUNTS.jsonl",
+    "REFERENCES.json",
+    "RUN_MANIFEST.json",
+    "VERIFICATION.json",
+    "VOLUME_CHECKS.json",
+    "local_counts.cpp",
+    "run_audit.py",
+    "verify_density.py",
+    "verify_volumes.py"
+  ],
+  "copied_private_source_contents": false,
+  "compiled_binaries_distributed": false,
+  "mathematical_scope": "Four stated proofs plus exact finite controls; no global core-counting asymptotic, uniqueness or minimum base",
+  "verification_command": "python3 -B verify_export.py --output /tmp/density-verification.json"
+}

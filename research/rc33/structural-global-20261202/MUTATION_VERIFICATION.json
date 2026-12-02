@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "D_divisors": [
+    1,
+    3,
+    5,
+    15,
+    17,
+    51,
+    85,
+    255
+  ],
+  "A_geometry_cases": 16,
+  "Q_geometric_positions": 94,
+  "rows": [
+    {
+      "D": 15,
+      "A": 7,
+      "C": 11,
+      "j": 1,
+      "E": 11,
+      "odd_part": 9,
+      "divisors_in_interval": [],
+      "primitive_Q_survivors": []
+    },
+    {
+      "D": 51,
+      "A": 23,
+      "C": 29,
+      "j": 1,
+      "E": 37,
+      "odd_part": 39,
+      "divisors_in_interval": [
+        39
+      ],
+      "primitive_Q_survivors": []
+    },
+    {
+      "D": 85,
+      "A": 33,
+      "C": 49,
+      "j": 1,
+      "E": 59,
+      "odd_part": 41,
+      "divisors_in_interval": [],
+      "primitive_Q_survivors": []
+    },
+    {
+      "D": 255,
+      "A": 103,
+      "C": 151,
+      "j": 1,
+      "E": 179,
+      "odd_part": 381,
+      "divisors_in_interval": [],
+      "primitive_Q_survivors": []
+    },
+    {
+      "D": 255,
+      "A": 107,
+      "C": 211,
+      "j": 1,
+      "E": 181,
+      "odd_part": 2067,
+      "divisors_in_interval": [],
+      "primitive_Q_survivors": []
+    },
+    {
+      "D": 255,
+      "A": 127,
+      "C": 169,
+      "j": 1,
+      "E": 191,
+      "odd_part": 777,
+      "divisors_in_interval": [],
+      "primitive_Q_survivors": []
+    },
+    {
+      "D": 255,
+      "A": 127,
+      "C": 239,
+      "j": 1,
+      "E": 191,
+      "odd_part": 1281,
+      "divisors_in_interval": [],
+      "primitive_Q_survivors": []
+    }
+  ],
+  "surviving_four_gate_tuples": 0,
+  "second_mutation_pairs": [
+    [
+      3,
+      5
+    ]
+  ],
+  "known_core_residue_identities_checked": 4,
+  "scope": "Only the two specified simultaneous cofactor substitutions; arbitrary birational descents remain unclassified."
+}

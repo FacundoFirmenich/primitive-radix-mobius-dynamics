@@ -1,0 +1,10 @@
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/density/verify_export.py --output /tmp/rc33-structural-global-7mh9lg23/density_result.json
+{"status": "PASS", "output": "/tmp/rc33-structural-global-7mh9lg23/density_result.json", "files_verified": 13, "seconds": 1.298347800999636}
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /tmp/rc33-structural-global-7mh9lg23/geometry/run_geometry_checks.py
+{"status": "PASS", "seconds": 4.5469016560000455, "factor_pairs": 4550, "cofactor_cells": 21737580, "new_candidates": 0, "known_controls": 1}
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/dynamics/verify_prime_power.py --output /tmp/rc33-structural-global-7mh9lg23/dynamics_result.json
+{"status": "PASS", "output": "/tmp/rc33-structural-global-7mh9lg23/dynamics_result.json", "fractions": 1388, "inverse_branches": 16948, "known_edges": 20}
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/structural_global_20261202/repo/research/rc33/structural-global-20261202/verify_mutation.py --output /tmp/rc33-structural-global-7mh9lg23/mutation_result.json

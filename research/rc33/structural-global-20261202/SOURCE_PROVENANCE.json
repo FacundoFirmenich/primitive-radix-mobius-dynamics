@@ -1,0 +1,70 @@
+{
+  "schema": "RC33_STRUCTURAL_GLOBAL_SOURCES_V1",
+  "date": "2026-12-02",
+  "public_base": {
+    "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+    "branch": "main",
+    "commit": "4a69467b59f0ced21097d84400a8b12b9feeaca2"
+  },
+  "private_source_observation": {
+    "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+    "canonical_branch": "research/rc33-continuous-census",
+    "canonical_head": "d7bc7d2b723bb24d1bf31f9b80bf1a3e2c82b037",
+    "sister_branch": "research/rc33-hyperaccess-holonomy",
+    "sister_head": "bc102ee2d4ed69ae67e2f337920d9c97a8e00012",
+    "source_contents_not_republished": true
+  },
+  "imported_MIN1": {
+    "lower_bound": 283,
+    "scope": "Every rational height and finite cardinality for the high closed strongly connected nonpermutational contract.",
+    "locally_reexecuted": false,
+    "latest_scientific_commit": "5cb7bfe84cbbf7d406b8c996e3cf2b334a99abb6",
+    "receipt_path": "research/rc33_attack/minima/MIN1_20261202_NATIVE_B281_282/RECEIPT.json",
+    "receipt_git_blob_sha1": "f29932a4c976798a3f9da507d22b00759c43217e",
+    "proof_git_blob_sha1": "c3da00398d485b5a52f99405325a806412b3336e",
+    "prior_279_280_receipt_blob": "b17a915288a06cbebebd56e366be84dc08d4ccd9",
+    "prior_279_280_proof_blob": "a11f713945cf3e05f59d611fc1bdcb2fe2ff2e85",
+    "latest_base_results": [
+      {
+        "B": 281,
+        "level4_cells": 2834705,
+        "live_cells": 11,
+        "T_cycles": 10,
+        "closed_points": 8,
+        "permutational_components": 7,
+        "nonpermutational_components": 0
+      },
+      {
+        "B": 282,
+        "level4_cells": 2678752,
+        "live_cells": 5,
+        "T_cycles": 3,
+        "closed_points": 0,
+        "nonpermutational_components": 0
+      }
+    ],
+    "review": "Read both latest proofs and receipts. Both prunings report exit0 and identical bytes per base; final Fraction audits are separate but the interval generator is shared. The inherited prefix is not independently rerun here."
+  },
+  "imported_MIN5": {
+    "lower_bound": 208659198286,
+    "upper_bound": 88011536665779,
+    "lower_receipt_path": "research/rc33_attack/minima/TRANSVERSAL_20261129_QUOTIENT_FIRST/RECEIPT.json",
+    "lower_receipt_git_blob_sha1": "79cede952f1d4a4738d0ea2ef4d75f72493edc8a",
+    "lower_prefix_locally_reexecuted": false,
+    "upper_witness_ten_edges_rechecked": true
+  },
+  "new_geometry_review": {
+    "proof_sha256": "bc71b6926e11a30cf1b85b6bc9cb238d88114b435e701fb6686ebf196260e77a",
+    "review_sha256": "85b881b2646ee2001b3fc2f1c5d854f5341552916d8bbce37ac45dc48d38eb1e",
+    "bilateral_cage_required": true,
+    "binary_5120_bound_transferred_to_factor3": false
+  },
+  "preserved_open_questions": [
+    "Global binary uniqueness",
+    "Global count asymptotic",
+    "Exact MIN1",
+    "Exact MIN5",
+    "Arithmetic existence in the remaining reflected chamber"
+  ],
+  "publication_scope": "New exact proof/certificate companion only; no manuscript source or PDF, DOI, release tag, or remote CI claim."
+}
