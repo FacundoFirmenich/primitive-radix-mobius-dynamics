@@ -1,5 +1,15 @@
 # Research status · RC3.3
 
+## Strategy audit and exact factor atlas — 2 December 2026
+
+[Six scoped records](research/rc33/strategy-audit-20261202/RESULTS_ES.md) add a complete divisor enumeration for each pair of canonical binary factors, with derived bound A<4 b² d². A full replay finds only the known core at (361,277), and none in the complete factor box through 101. These are all-height statements within the specified factors, not full height censuses or global uniqueness.
+
+A symbolic branch-ratio bound excludes every prime base for a five-state nonpermutation component. Together with the archived MIN2 certificate, it requires at least fourteen states at any prime base. The old base certificates were not rerun here.
+
+A fresh census starts from all 5^10 functional pairs, finds 21,194 strongly connected nonpermutation graph classes, and confirms that the forty oriented forms cover all admissible five-state cases. The new replay also checks exact rational filters, both fixed-factor domains, CRT witnesses and ten map edges. Run `make strategy-audit-verify`.
+
+The 37 excluded / 2 realized-containing / 1 existence-open arithmetic frontier and both global minimum-base questions remain unchanged. The logarithmic counting heuristic is not promoted to an asymptotic or probability estimate. Complete manuscripts remain private.
+
 ## Lean kernel verification — 20 November 2026
 
 The [formal library](formal/lean/README.md) checks 144 declarations in 17 modules:

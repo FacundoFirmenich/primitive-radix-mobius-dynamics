@@ -1,0 +1,3 @@
+{"completed_j": 1, "elapsed_seconds": 1.172405035000338, "stats": {"CRT_realizable": 1, "Q_lt_D_lt_2Q_pairs": 813267, "all_divisor_pairs_represented": 48388104, "canonical_cofactor_cells": 23736, "canonical_core": 1, "cells_in_geometric_cofactor_box": 24840, "four_divisibilities": 1, "full_geometry_and_odd_E": 1, "integral_a": 11024, "pairs_after_necessary_gcd_filters": 24806391, "primitive_geometry": 1}}
+{"completed_j": -1, "elapsed_seconds": 1.7022205749999557, "stats": {"Q_lt_D_lt_2Q_pairs": 373161, "all_divisor_pairs_represented": 22170816, "canonical_cofactor_cells": 11730, "cells_in_geometric_cofactor_box": 12420, "integral_a": 4883, "pairs_after_necessary_gcd_filters": 11234814}}
+{"saved": "fresh_fixed.json", "cores": 1, "elapsed_seconds": 1.702451002000089}

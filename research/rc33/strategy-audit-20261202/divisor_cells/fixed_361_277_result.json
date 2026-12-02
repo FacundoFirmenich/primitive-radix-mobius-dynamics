@@ -1,0 +1,104 @@
+{
+  "fixed_factors": {
+    "A_plus": 361,
+    "C_plus": 277
+  },
+  "scope": "All primitive realizable cores at these canonical factors, both j signs; no height bound",
+  "total_counters": {
+    "cells_in_geometric_cofactor_box": 37260,
+    "canonical_cofactor_cells": 35466,
+    "all_divisor_pairs_represented": 70558920,
+    "pairs_after_necessary_gcd_filters": 36041205,
+    "Q_lt_D_lt_2Q_pairs": 1186428,
+    "integral_a": 15907,
+    "full_geometry_and_odd_E": 1,
+    "primitive_geometry": 1,
+    "four_divisibilities": 1,
+    "canonical_core": 1,
+    "CRT_realizable": 1
+  },
+  "by_j": {
+    "1": {
+      "cells_in_geometric_cofactor_box": 24840,
+      "canonical_cofactor_cells": 23736,
+      "all_divisor_pairs_represented": 48388104,
+      "pairs_after_necessary_gcd_filters": 24806391,
+      "Q_lt_D_lt_2Q_pairs": 813267,
+      "integral_a": 11024,
+      "full_geometry_and_odd_E": 1,
+      "primitive_geometry": 1,
+      "four_divisibilities": 1,
+      "canonical_core": 1,
+      "CRT_realizable": 1
+    },
+    "-1": {
+      "cells_in_geometric_cofactor_box": 12420,
+      "canonical_cofactor_cells": 11730,
+      "all_divisor_pairs_represented": 22170816,
+      "pairs_after_necessary_gcd_filters": 11234814,
+      "Q_lt_D_lt_2Q_pairs": 373161,
+      "integral_a": 4883
+    }
+  },
+  "cores": [
+    {
+      "j": 1,
+      "b": 361,
+      "d": 277,
+      "u": 3,
+      "w": 88,
+      "A": 1089859,
+      "C": 1627375,
+      "D": 3121631,
+      "Q": 2087631,
+      "E": 2105745,
+      "F": 5308845633,
+      "G": -55243503807,
+      "s": 349,
+      "B_residue": 2720751096305053288157586672376,
+      "B_min_for_core": 2720751096305053288157586672376,
+      "B_modulus": 3245172386374697665101193455750,
+      "g": 5,
+      "h": 3,
+      "maps": {
+        "states": [
+          "1089859/2087631",
+          "1627375/2087631",
+          "1627375/3121631",
+          "2179718/3121631",
+          "1089859/2105745"
+        ],
+        "T_destinations": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "S_destinations": [
+          4,
+          2,
+          1,
+          0,
+          0
+        ],
+        "T_pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "S_pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "elapsed_seconds": 1.572432265000316,
+  "linear_factor_cache_entries": 124388
+}

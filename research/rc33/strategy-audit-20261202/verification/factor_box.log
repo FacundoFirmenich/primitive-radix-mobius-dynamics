@@ -1,0 +1,22 @@
+{"complete_pairs": 100, "total_pairs": 2006, "last_pair": [7, 65], "cofactor_cells": 5712, "cores": 0, "elapsed_seconds": 0.09882932900109154}
+{"complete_pairs": 200, "total_pairs": 2006, "last_pair": [13, 15], "cofactor_cells": 21646, "cores": 0, "elapsed_seconds": 0.33343767000042135}
+{"complete_pairs": 300, "total_pairs": 2006, "last_pair": [17, 73], "cofactor_cells": 46311, "cores": 0, "elapsed_seconds": 0.6764781800011406}
+{"complete_pairs": 400, "total_pairs": 2006, "last_pair": [23, 27], "cofactor_cells": 80723, "cores": 0, "elapsed_seconds": 1.1901619220006978}
+{"complete_pairs": 500, "total_pairs": 2006, "last_pair": [27, 73], "cofactor_cells": 126327, "cores": 0, "elapsed_seconds": 1.866757323999991}
+{"complete_pairs": 600, "total_pairs": 2006, "last_pair": [31, 89], "cofactor_cells": 180841, "cores": 0, "elapsed_seconds": 2.8761806649999926}
+{"complete_pairs": 700, "total_pairs": 2006, "last_pair": [37, 65], "cofactor_cells": 240564, "cores": 0, "elapsed_seconds": 3.795855955000661}
+{"complete_pairs": 800, "total_pairs": 2006, "last_pair": [43, 7], "cofactor_cells": 320045, "cores": 0, "elapsed_seconds": 5.230959456001074}
+{"complete_pairs": 900, "total_pairs": 2006, "last_pair": [47, 59], "cofactor_cells": 394884, "cores": 0, "elapsed_seconds": 6.473780603000705}
+{"complete_pairs": 1000, "total_pairs": 2006, "last_pair": [53, 11], "cofactor_cells": 493481, "cores": 0, "elapsed_seconds": 8.219172631001129}
+{"complete_pairs": 1100, "total_pairs": 2006, "last_pair": [57, 65], "cofactor_cells": 592893, "cores": 0, "elapsed_seconds": 9.935953805999816}
+{"complete_pairs": 1200, "total_pairs": 2006, "last_pair": [61, 83], "cofactor_cells": 702808, "cores": 0, "elapsed_seconds": 12.256646898000326}
+{"complete_pairs": 1300, "total_pairs": 2006, "last_pair": [67, 53], "cofactor_cells": 817975, "cores": 0, "elapsed_seconds": 14.061578860000736}
+{"complete_pairs": 1400, "total_pairs": 2006, "last_pair": [71, 93], "cofactor_cells": 958815, "cores": 0, "elapsed_seconds": 16.550751697001033}
+{"complete_pairs": 1500, "total_pairs": 2006, "last_pair": [77, 57], "cofactor_cells": 1090042, "cores": 0, "elapsed_seconds": 18.65698016799979}
+{"complete_pairs": 1600, "total_pairs": 2006, "last_pair": [81, 101], "cofactor_cells": 1252972, "cores": 0, "elapsed_seconds": 21.483222266000666}
+{"complete_pairs": 1700, "total_pairs": 2006, "last_pair": [87, 43], "cofactor_cells": 1400465, "cores": 0, "elapsed_seconds": 24.29841050200048}
+{"complete_pairs": 1800, "total_pairs": 2006, "last_pair": [91, 83], "cofactor_cells": 1571434, "cores": 0, "elapsed_seconds": 27.447814672001186}
+{"complete_pairs": 1900, "total_pairs": 2006, "last_pair": [97, 45], "cofactor_cells": 1741498, "cores": 0, "elapsed_seconds": 30.02385728000081}
+{"complete_pairs": 2000, "total_pairs": 2006, "last_pair": [101, 87], "cofactor_cells": 1939516, "cores": 0, "elapsed_seconds": 33.801213128999734}
+{"complete_pairs": 2006, "total_pairs": 2006, "last_pair": [101, 99], "cofactor_cells": 1960441, "cores": 0, "elapsed_seconds": 34.318706647}
+{"complete": true, "saved": "fresh_box.json", "cores": 0, "elapsed_seconds": 34.31875243600007}

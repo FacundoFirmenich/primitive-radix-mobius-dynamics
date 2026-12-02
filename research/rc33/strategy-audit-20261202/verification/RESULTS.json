@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "graph_count_output": "class_index,class_size,commuting_functions,all_fixed_pairs,sc_fixed_pairs,sc_nonperm_fixed_pairs,sc_bothperm_fixed_pairs,sc_bothnonperm_fixed_pairs\n0,1,3125,9765625,2554344,2543280,11064,2194800\n1,10,135,18225,0,0,0,0\n2,15,25,625,0,0,0,0\n3,20,20,400,0,0,0,0\n4,20,6,36,0,0,0,0\n5,30,5,25,0,0,0,0\n6,24,5,25,24,0,24,0\norbits_all=83061 orbits_sc=21291 orbits_sc_at_least_one_nonperm=21194 orbits_sc_bothperm=97 orbits_sc_bothnonperm=18290\nburnside_remainders=0,0,0,0,0\n",
+  "graph_counts": {
+    "1_content_inconsistent": 84,
+    "1_high_cone_empty": 52,
+    "1_state_collision": 24,
+    "1_survives": 32,
+    "2_content_inconsistent": 72,
+    "2_high_cone_empty": 24,
+    "2_state_collision": 4,
+    "2_survives": 4
+  },
+  "fixed_factor_counters": {
+    "cells_in_geometric_cofactor_box": 37260,
+    "canonical_cofactor_cells": 35466,
+    "all_divisor_pairs_represented": 70558920,
+    "pairs_after_necessary_gcd_filters": 36041205,
+    "Q_lt_D_lt_2Q_pairs": 1186428,
+    "integral_a": 15907,
+    "full_geometry_and_odd_E": 1,
+    "primitive_geometry": 1,
+    "four_divisibilities": 1,
+    "canonical_core": 1,
+    "CRT_realizable": 1
+  },
+  "factor_box_counters": {
+    "cells_in_geometric_cofactor_box": 1960441,
+    "canonical_cofactor_cells": 1437346,
+    "all_divisor_pairs_represented": 594916284,
+    "pairs_after_necessary_gcd_filters": 330465599,
+    "Q_lt_D_lt_2Q_pairs": 14257907,
+    "integral_a": 979112,
+    "full_geometry_and_odd_E": 104,
+    "primitive_geometry": 30
+  },
+  "factor_box_pairs": 2006,
+  "binary_cores_found": [
+    {
+      "j": 1,
+      "b": 361,
+      "d": 277,
+      "u": 3,
+      "w": 88,
+      "A": 1089859,
+      "C": 1627375,
+      "D": 3121631,
+      "Q": 2087631,
+      "E": 2105745,
+      "F": 5308845633,
+      "G": -55243503807,
+      "s": 349,
+      "B_residue": 2720751096305053288157586672376,
+      "B_min_for_core": 2720751096305053288157586672376,
+      "B_modulus": 3245172386374697665101193455750,
+      "g": 5,
+      "h": 3,
+      "maps": {
+        "states": [
+          "1089859/2087631",
+          "1627375/2087631",
+          "1627375/3121631",
+          "2179718/3121631",
+          "1089859/2105745"
+        ],
+        "T_destinations": [
+          1,
+          0,
+          3,
+          2,
+          4
+        ],
+        "S_destinations": [
+          4,
+          2,
+          1,
+          0,
+          0
+        ],
+        "T_pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "S_pass": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    }
+  ],
+  "new_binary_core_found": false,
+  "global_uniqueness_proved": false,
+  "minimum_bases_determined": false
+}

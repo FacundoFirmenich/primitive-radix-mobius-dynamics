@@ -1,0 +1,366 @@
+{
+  "schema_version": 2,
+  "claim_id": "SAUD1-SAUD6",
+  "repository": {
+    "commit": "f74ccaebc1840c4d9d0393e467f3fbfb6fec28a0",
+    "dirty": true
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "research/rc33/strategy-audit-20261202/replay.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      },
+      {
+        "name": "g++",
+        "version": "g++ (Debian 14.2.0-19) 14.2.0"
+      }
+    ],
+    "hardware": "x86_64; 9 visible logical CPUs; sequential processes; hosted execution environment"
+  },
+  "mathematics": {
+    "assertion_tested": "Complete stated graph and canonical-factor domains reproduce the archived exact counters and witnesses",
+    "coefficient_domain": "Z and Q; exact arithmetic",
+    "conventions": "Ordered colors T/S; open interval (1/2,1); canonical signed eigenspace factors; both j signs",
+    "inputs": [
+      "research/rc33/strategy-audit-20261202/RESULTS_ES.md",
+      "research/rc33/strategy-audit-20261202/divisor_cells/MATHEMATICAL_AUDIT.md",
+      "research/rc33/strategy-audit-20261202/divisor_cells/cell_enumerator.py",
+      "research/rc33/strategy-audit-20261202/divisor_cells/factor_box_101_result.json",
+      "research/rc33/strategy-audit-20261202/divisor_cells/fixed_361_277_result.json",
+      "research/rc33/strategy-audit-20261202/divisor_cells/sweep_factor_box.py",
+      "research/rc33/strategy-audit-20261202/divisor_cells/sweep_fixed_factors.py",
+      "research/rc33/strategy-audit-20261202/graphs/ARITHMETIC_EXCLUSIONS_6.csv",
+      "research/rc33/strategy-audit-20261202/graphs/AUDIT_FIVE_STATE_COMPLETENESS.md",
+      "research/rc33/strategy-audit-20261202/graphs/ROUND015_CLASS_TO_NORMAL_FORM.csv",
+      "research/rc33/strategy-audit-20261202/graphs/canonical_cycle_injective.txt",
+      "research/rc33/strategy-audit-20261202/graphs/count_graphs.cpp",
+      "research/rc33/strategy-audit-20261202/graphs/count_graphs_output.txt",
+      "research/rc33/strategy-audit-20261202/graphs/crosswalk.py",
+      "research/rc33/strategy-audit-20261202/graphs/filter_cones.py",
+      "research/rc33/strategy-audit-20261202/graphs/filter_graphs.cpp",
+      "research/rc33/strategy-audit-20261202/graphs/filter_graphs_output.txt",
+      "research/rc33/strategy-audit-20261202/graphs/high_cone_counts.json",
+      "research/rc33/strategy-audit-20261202/graphs/high_cone_survivors.json",
+      "research/rc33/strategy-audit-20261202/graphs/independent_catalogue_crosswalk.json",
+      "research/rc33/strategy-audit-20261202/prime/DINAMICA_BASES_PRIMAS_AUDITORIA_2026-12-02.md",
+      "research/rc33/strategy-audit-20261202/prime/verify_dinamica_b_adica.py",
+      "research/rc33/strategy-audit-20261202/replay.py"
+    ],
+    "bounds": {
+      "vertices": 5,
+      "function_pairs": 9765625,
+      "fixed_factors": [
+        361,
+        277
+      ],
+      "factor_box": [
+        3,
+        101
+      ],
+      "factor_box_pairs": 2006,
+      "external_height_cutoff": null
+    },
+    "non_claims": [
+      "No global binary uniqueness",
+      "No exact MIN_1 or MIN_5",
+      "No complete census by height",
+      "No replay of old bases 2 through 53",
+      "No full repository regression run"
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T04:49:08.855710+00:00",
+    "runtime_seconds": 39.18292837199988,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/RESULTS.json",
+      "sha256": "ee89047551399fcf9ded7faec4e9677f1b107b294a995b3e6971564b8d68ddaf",
+      "kind": "result"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/compile_count.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/compile_filter.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/factor_box.log",
+      "sha256": "e1c7c6a1dd5424fd17a5afc9f63a12e7f92a9cfc6365abfa1f37f9292e7d2945",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/fixed_factors.log",
+      "sha256": "f5a092e362abe04507261d530a8524cf4892e28f923a50116e296f2fd6d66d99",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/graph_cones.log",
+      "sha256": "9474976f42119a87011a3b6beafd5713bc95a826e9b07a64bd762b0194d42c77",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/graph_count.log",
+      "sha256": "facbbd1498c1eb29171f652f19241b985d1ef6b807df0e8a439c28426cef2712",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/graph_crosswalk.log",
+      "sha256": "dea21fa608892119b25435fd427ebe2fdd8b888680234048b58e5ab55d775298",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/graph_filters.log",
+      "sha256": "8cbf93cbdf4594712fd979a126e90b7de8e70ccec403fba160521fc76226be7d",
+      "kind": "log"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/verification/prime_checks.log",
+      "sha256": "db4daf8fdb5e1f44c80f07463817c7b6ef54e9d9f649d3ec0af07828fa36f17e",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "Complete graph enumeration, exact rational filters and catalogue crosswalk reproduced",
+    "All cofactor cells at factors 361 and 277 reproduced, including exact CRT and ten edges",
+    "Full canonical-factor box through 101 reproduced, with no height cutoff",
+    "Exact rational examples and algebraic prime-bound checks reproduced; universal claims rely on written proofs"
+  ],
+  "result": "All declared new finite domains reproduced",
+  "residual_risks": [
+    "Written mathematical arguments are not newly Lean-formalized",
+    "Separate implementations and agent review are not external third-party peer review"
+  ],
+  "input_artifacts": [
+    {
+      "path": "research/rc33/strategy-audit-20261202/RESULTS_ES.md",
+      "sha256": "6f10273bbb92c85145396f7a9bc44605bd41a90177da7a6e743cb0ec8fe7cb6c",
+      "sha256_after": "6f10273bbb92c85145396f7a9bc44605bd41a90177da7a6e743cb0ec8fe7cb6c"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/divisor_cells/MATHEMATICAL_AUDIT.md",
+      "sha256": "a28548d80e41337da9c7ba17f54c78f013727d9e509b91467b127dac48162460",
+      "sha256_after": "a28548d80e41337da9c7ba17f54c78f013727d9e509b91467b127dac48162460"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/divisor_cells/cell_enumerator.py",
+      "sha256": "f481265b34ef1959fc9a77cb591e9f9eb70f651886ea29000a14dbd87bb9cf29",
+      "sha256_after": "f481265b34ef1959fc9a77cb591e9f9eb70f651886ea29000a14dbd87bb9cf29"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/divisor_cells/factor_box_101_result.json",
+      "sha256": "a35435df8214c3d72c774c4847d8eceeeb749c6cde32f45fa47269bc32c17616",
+      "sha256_after": "a35435df8214c3d72c774c4847d8eceeeb749c6cde32f45fa47269bc32c17616"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/divisor_cells/fixed_361_277_result.json",
+      "sha256": "97c903515a0a31dc6dfe0fb5f2fdeb04def916be759b031cdef3a77b06c08ca2",
+      "sha256_after": "97c903515a0a31dc6dfe0fb5f2fdeb04def916be759b031cdef3a77b06c08ca2"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/divisor_cells/sweep_factor_box.py",
+      "sha256": "5caace4886a735fa82467de01cd03d3c48251cc80b6b6c7262aaac98505924ea",
+      "sha256_after": "5caace4886a735fa82467de01cd03d3c48251cc80b6b6c7262aaac98505924ea"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/divisor_cells/sweep_fixed_factors.py",
+      "sha256": "8d8d805fef283c7e7c9c3ae65c1c3b493335ac4f0deb5e9755b3d195d3150044",
+      "sha256_after": "8d8d805fef283c7e7c9c3ae65c1c3b493335ac4f0deb5e9755b3d195d3150044"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/ARITHMETIC_EXCLUSIONS_6.csv",
+      "sha256": "831adb26aba6dd846dd92b9c405e883d1dd2abdac6146ee3d64f0fa264341618",
+      "sha256_after": "831adb26aba6dd846dd92b9c405e883d1dd2abdac6146ee3d64f0fa264341618"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/AUDIT_FIVE_STATE_COMPLETENESS.md",
+      "sha256": "b205d86018a26a61eff36021025beb352216bbc1ed02a8f5c715cbb4ed81fd20",
+      "sha256_after": "b205d86018a26a61eff36021025beb352216bbc1ed02a8f5c715cbb4ed81fd20"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/ROUND015_CLASS_TO_NORMAL_FORM.csv",
+      "sha256": "8fe6a95825ee6d06ac59f0335e5604ccbbe77a440e1ff77218cc8f7d4c313ac4",
+      "sha256_after": "8fe6a95825ee6d06ac59f0335e5604ccbbe77a440e1ff77218cc8f7d4c313ac4"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/canonical_cycle_injective.txt",
+      "sha256": "f015d7dbaa622ef57c46002de8cf54e89ab23a298ad959280b4283cd1783780f",
+      "sha256_after": "f015d7dbaa622ef57c46002de8cf54e89ab23a298ad959280b4283cd1783780f"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/count_graphs.cpp",
+      "sha256": "5aa368e61f608539d65f80c24c0a47e88299f6f5f10ae1d1d41ca1a9ec81bcb1",
+      "sha256_after": "5aa368e61f608539d65f80c24c0a47e88299f6f5f10ae1d1d41ca1a9ec81bcb1"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/count_graphs_output.txt",
+      "sha256": "facbbd1498c1eb29171f652f19241b985d1ef6b807df0e8a439c28426cef2712",
+      "sha256_after": "facbbd1498c1eb29171f652f19241b985d1ef6b807df0e8a439c28426cef2712"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/crosswalk.py",
+      "sha256": "e0a98e1cd49eee887328c562222eaa62cfbed83d52e1092b85b8c8883488b7c5",
+      "sha256_after": "e0a98e1cd49eee887328c562222eaa62cfbed83d52e1092b85b8c8883488b7c5"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/filter_cones.py",
+      "sha256": "fa66931c12dffd48f77774074b4378027b22b59c762e3d57d4eb2f233c5107d5",
+      "sha256_after": "fa66931c12dffd48f77774074b4378027b22b59c762e3d57d4eb2f233c5107d5"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/filter_graphs.cpp",
+      "sha256": "7364f5047e2fdbaf33be77c6fa88748301252c173e7cf869ad446b8d58742692",
+      "sha256_after": "7364f5047e2fdbaf33be77c6fa88748301252c173e7cf869ad446b8d58742692"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/filter_graphs_output.txt",
+      "sha256": "8cbf93cbdf4594712fd979a126e90b7de8e70ccec403fba160521fc76226be7d",
+      "sha256_after": "8cbf93cbdf4594712fd979a126e90b7de8e70ccec403fba160521fc76226be7d"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/high_cone_counts.json",
+      "sha256": "03bea1ebbe390e4e0015988ec941cb5633db0771ef730762d88cc884edff0195",
+      "sha256_after": "03bea1ebbe390e4e0015988ec941cb5633db0771ef730762d88cc884edff0195"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/high_cone_survivors.json",
+      "sha256": "66a35ac90ea298db3271dca281336d07ab8a70af993d2c9e8d496731f7fc5479",
+      "sha256_after": "66a35ac90ea298db3271dca281336d07ab8a70af993d2c9e8d496731f7fc5479"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/graphs/independent_catalogue_crosswalk.json",
+      "sha256": "b09628206369c6d909f3681c7b65b4f25fe27a771437574f0f6b5f68f6edb4d7",
+      "sha256_after": "b09628206369c6d909f3681c7b65b4f25fe27a771437574f0f6b5f68f6edb4d7"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/prime/DINAMICA_BASES_PRIMAS_AUDITORIA_2026-12-02.md",
+      "sha256": "aedd0b60b1ca4b25185836e5263cd4282b6a0a7e5f9ca0908bac1171918bbb9e",
+      "sha256_after": "aedd0b60b1ca4b25185836e5263cd4282b6a0a7e5f9ca0908bac1171918bbb9e"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/prime/verify_dinamica_b_adica.py",
+      "sha256": "910048ae31fae7f6728bbaa3f8edef8d9b0f28d928b34b39ba30640fd892b9d8",
+      "sha256_after": "910048ae31fae7f6728bbaa3f8edef8d9b0f28d928b34b39ba30640fd892b9d8"
+    },
+    {
+      "path": "research/rc33/strategy-audit-20261202/replay.py",
+      "sha256": "7c1db8bb38721efaadf8b0ce1f7208317c52c26fd9428849a2f0f0127c940508",
+      "sha256_after": "7c1db8bb38721efaadf8b0ce1f7208317c52c26fd9428849a2f0f0127c940508"
+    }
+  ],
+  "declared_results": [
+    "research/rc33/strategy-audit-20261202/verification/RESULTS.json"
+  ],
+  "subcommands": [
+    {
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "count_graphs.cpp",
+        "-o",
+        "count_graphs"
+      ],
+      "cwd": "graphs"
+    },
+    {
+      "argv": [
+        "./count_graphs"
+      ],
+      "cwd": "graphs"
+    },
+    {
+      "argv": [
+        "g++",
+        "-O3",
+        "-std=c++17",
+        "filter_graphs.cpp",
+        "-o",
+        "filter_graphs"
+      ],
+      "cwd": "graphs"
+    },
+    {
+      "argv": [
+        "./filter_graphs"
+      ],
+      "cwd": "graphs"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "filter_cones.py"
+      ],
+      "cwd": "graphs"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "crosswalk.py"
+      ],
+      "cwd": "graphs"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "sweep_fixed_factors.py",
+        "--b",
+        "361",
+        "--d",
+        "277",
+        "--output",
+        "fresh_fixed.json"
+      ],
+      "cwd": "divisor_cells"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "sweep_factor_box.py",
+        "--limit",
+        "101",
+        "--output",
+        "fresh_box.json"
+      ],
+      "cwd": "divisor_cells"
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "verify_dinamica_b_adica.py"
+      ],
+      "cwd": "prime"
+    }
+  ]
+}

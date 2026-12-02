@@ -1,0 +1,12 @@
+raw_labelled=2543280 cycle_eligible_labelled=105360 cycle_eligible_orbits=878
+allowed_edges=0 graph_count=1805520 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=1 graph_count=492480 compatible_strict_subsets=84000 subset_orbits=700 injective_labelled=11520 injective_orbits=96
+allowed_edges=2 graph_count=154920 compatible_strict_subsets=48960 subset_orbits=408 injective_labelled=3120 injective_orbits=26
+allowed_edges=3 graph_count=60960 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=4 graph_count=21000 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=5 graph_count=6720 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=6 graph_count=1680 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=7 graph_count=0 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=8 graph_count=0 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=9 graph_count=0 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0
+allowed_edges=10 graph_count=0 compatible_strict_subsets=0 subset_orbits=0 injective_labelled=0 injective_orbits=0

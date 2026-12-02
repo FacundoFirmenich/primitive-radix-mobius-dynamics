@@ -1,0 +1,10 @@
+class_index,class_size,commuting_functions,all_fixed_pairs,sc_fixed_pairs,sc_nonperm_fixed_pairs,sc_bothperm_fixed_pairs,sc_bothnonperm_fixed_pairs
+0,1,3125,9765625,2554344,2543280,11064,2194800
+1,10,135,18225,0,0,0,0
+2,15,25,625,0,0,0,0
+3,20,20,400,0,0,0,0
+4,20,6,36,0,0,0,0
+5,30,5,25,0,0,0,0
+6,24,5,25,24,0,24,0
+orbits_all=83061 orbits_sc=21291 orbits_sc_at_least_one_nonperm=21194 orbits_sc_bothperm=97 orbits_sc_bothnonperm=18290
+burnside_remainders=0,0,0,0,0

@@ -177,3 +177,15 @@ LEAN4,C011,formalizes
 LEAN4,TARA1,formalizes
 LEAN5,LEAN4,depends_on
 LEAN6,LCF,formalizes_filter_only
+SAUD1,C003,depends_on
+SAUD1,C014,depends_on
+SAUD2,SAUD1,depends_on
+SAUD2,TARA1,reproduces_witness
+SAUD3,SAUD1,depends_on
+SAUD4,C003,depends_on
+SAUD4,C016,depends_on
+SAUD5,SAUD4,depends_on
+SAUD5,MIN2,depends_on
+SAUD6,C003,depends_on
+SAUD6,C006,depends_on
+SAUD6,C018,independently_replays_coverage

@@ -99,3 +99,7 @@ lean-verify:
 	cd formal/lean && $(PYTHON) scripts/audit.py
 lean-records-check:
 	$(PYTHON) src/integrity/check_lean_records.py
+
+.PHONY: strategy-audit-verify
+strategy-audit-verify:
+	$(PYTHON) research/rc33/strategy-audit-20261202/replay.py
