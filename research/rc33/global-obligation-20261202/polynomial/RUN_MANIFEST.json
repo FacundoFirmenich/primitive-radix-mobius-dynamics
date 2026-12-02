@@ -1,0 +1,123 @@
+{
+  "schema_version": 2,
+  "claim_id": "RC33-ALL-FIXED-CURVE-FINITENESS-CONTROLS",
+  "repository": {
+    "commit": "cd42c032967ca5558283b4a281111bbc4d128d07",
+    "dirty": true
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "run_curve_controls.py"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      }
+    ],
+    "hardware": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "mathematics": {
+    "assertion_tested": "The two authentic cores satisfy the new exact gcd and height-ratio controls; two exact symbolic families establish the necessity of the non-root-unity weight and bilateral cage hypotheses.",
+    "coefficient_domain": "Z, Q, and Q[t]; exact Python integers, Fraction and SymPy polynomial arithmetic.",
+    "conventions": "Coordinates [A:C:D:Q], primitive positive representatives; r is fixed; standard logarithmic projective height and eta=1/4.",
+    "inputs": [
+      "CURVE_FINITENESS_ES.md",
+      "REFERENCES.json",
+      "verify_curve_controls.py",
+      "run_curve_controls.py"
+    ],
+    "bounds": {
+      "authentic_cores": 2,
+      "symbolic_hypothesis_control_families": 2,
+      "new_core_scan": false,
+      "height_cap": null
+    },
+    "non_claims": [
+      "No scan of new core domains.",
+      "The universal curve theorem has a written proof using classical height theory and Weil reciprocity.",
+      "These finite checks do not replace that proof or constitute Lean certification.",
+      "No global uniqueness or uniform numerical height bound."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T17:28:39.579471+00:00",
+    "runtime_seconds": 0.34266592800031503,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "8c73aef30f9895bd14b7d170e2a3334e03b202c104d1fcd7f66baa87fc45f8a9",
+      "kind": "result"
+    },
+    {
+      "path": "VERIFY_LOG.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "Four original homogeneous divisibilities and crossed gcd1 on both authentic cores.",
+    "Within-side gcds divide r²−1; all six pair-height ratios obey the derived interval.",
+    "Both augmented eight-coordinate integer vectors are primitive and meet the height-ratio bound.",
+    "Both symbolic hypothesis-control families satisfy all four polynomial divisibilities exactly.",
+    "Pairwise polynomial resultants and parity certify primitiveness for every positive integer parameter in the controls."
+  ],
+  "result": "PASS for the exact stated arithmetic and symbolic controls. The theorem for every algebraic curve is established in the written proof using classical height theory and Weil reciprocity, not by these checks.",
+  "residual_risks": [
+    "No independent Lean formalization of the curve theorem.",
+    "The height-machine constants depend on the fixed curve; no global or uniform numerical height bound is produced.",
+    "No global uniqueness or finiteness across all curves follows."
+  ],
+  "input_artifacts": [
+    {
+      "path": "CURVE_FINITENESS_ES.md",
+      "sha256": "e6127cb3ab88d37694d9f4d7f6d8d173e07634b926148dae86a468230925b105",
+      "sha256_after": "e6127cb3ab88d37694d9f4d7f6d8d173e07634b926148dae86a468230925b105"
+    },
+    {
+      "path": "REFERENCES.json",
+      "sha256": "6e898758547e3e023cf606a930d50e86c27eabef68372c74972e24f2d53ff929",
+      "sha256_after": "6e898758547e3e023cf606a930d50e86c27eabef68372c74972e24f2d53ff929"
+    },
+    {
+      "path": "verify_curve_controls.py",
+      "sha256": "27b1a786030ba395adf57c78d9e79ab75c5e393f8147053d22eb5145063fceb2",
+      "sha256_after": "27b1a786030ba395adf57c78d9e79ab75c5e393f8147053d22eb5145063fceb2"
+    },
+    {
+      "path": "run_curve_controls.py",
+      "sha256": "8a81b47173075c2da48ef373994100aa3d2dc853c4a83ea921d837e72b251c0b",
+      "sha256_after": "8a81b47173075c2da48ef373994100aa3d2dc853c4a83ea921d837e72b251c0b"
+    }
+  ],
+  "declared_results": [
+    "VERIFICATION.json"
+  ],
+  "subcommand": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/af8a134c327a/global_obligation_20261202/polynomial/verify_curve_controls.py",
+    "--output",
+    "/workspace/scratch/af8a134c327a/global_obligation_20261202/polynomial/VERIFICATION.json"
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema": "RC33_GLOBAL_OBLIGATION_REPLAY_V1",
+  "status": "PASS",
+  "started_at": "2026-12-02T17:55:12.258306+00:00",
+  "runtime_seconds": 3.284426936001182,
+  "frozen_inputs_verified_before_and_after": 41,
+  "routes": {
+    "curves": {
+      "claim_id": "RC33-ALL-FIXED-CURVE-FINITENESS-CONTROLS",
+      "frozen_manifest_sha256": "359ce0888b3ffbd4feba91aaefcbceeaee88de6420511b06e679b67930c790fe",
+      "status": "PASS_EXACT_CONTROLS",
+      "result_matches_frozen_record": true,
+      "result_sha256": "8c73aef30f9895bd14b7d170e2a3334e03b202c104d1fcd7f66baa87fc45f8a9"
+    },
+    "resultants": {
+      "claim_id": "RC33-GLOBAL-RESULTANT-POLYNOMIAL-OBSTRUCTION",
+      "frozen_manifest_sha256": "eb5f4a89af94c8d904a2358937ced08801c6546de9bd56e31fba77cdc159210d",
+      "status": "PASS",
+      "result_matches_frozen_record": true,
+      "result_sha256": "d61c47abb928487f56afa2c850ac28078ec41be53fc7d4937af140dfd5b0eb6d"
+    },
+    "critical_ideals": {
+      "claim_id": "RC33-ALL-MULTIPLICITY-CONIC-IDEAL-RIGIDITY",
+      "frozen_manifest_sha256": "62d992bf84d67cf5060f08f035554d9e593dd805bbb13bd91454ad9cd79728fb",
+      "status": "PASS",
+      "result_matches_frozen_record": true,
+      "result_sha256": "7c10bf1b7dd66f1f8b9f94b7a615fac477c1b39974595956a9f079ad365ab993"
+    },
+    "simultaneous_matrix": {
+      "claim_id": "RC33-SIMULTANEOUS-SMITH-AND-TERNARY-GROWTH",
+      "frozen_manifest_sha256": "5d273a022683775a986a8f8a5490519022721d551d90d4641e9c015d7cd948e7",
+      "status": "PASS",
+      "result_matches_frozen_record": true,
+      "result_sha256": "eb404129f9b268a2dbf89acb6744c8940b6c86e926e77c8316707568d9091c97"
+    }
+  },
+  "ledger": {
+    "scope": "repository ledgers",
+    "total_records": 167,
+    "total_dependencies": 233,
+    "new_records": 7,
+    "new_dependencies": 14
+  },
+  "source_files_modified": false,
+  "historical_censuses_rerun": false,
+  "non_claims": [
+    "No global finiteness, global uniqueness, uniform all-curve height bound or exact minimum.",
+    "No new core or new census over a global height, factor or base domain.",
+    "The universal statements follow from written proofs, not from these finite controls.",
+    "Imported MIN1>=284 and the MIN5 interval were not recomputed.",
+    "No new Lean formalization or remote CI execution."
+  ]
+}

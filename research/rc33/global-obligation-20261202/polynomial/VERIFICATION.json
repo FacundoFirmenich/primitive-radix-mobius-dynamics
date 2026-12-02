@@ -1,0 +1,206 @@
+{
+  "status": "PASS_EXACT_CONTROLS",
+  "known_witnesses": [
+    {
+      "r": 2,
+      "core": [
+        1089859,
+        1627375,
+        3121631,
+        2087631
+      ],
+      "cross_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_side_gcds": [
+        1,
+        1
+      ],
+      "quotients": [
+        -7054337,
+        3309856,
+        -673629,
+        699624
+      ],
+      "extended_height_ratio": "7054337/3121631",
+      "pair_height_ratios": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "ratio": "1627375/3121631"
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "ratio": "1"
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "ratio": "2087631/3121631"
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "ratio": "1"
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "ratio": "2087631/3121631"
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "ratio": "1"
+        }
+      ],
+      "extended_vector_primitive": true
+    },
+    {
+      "r": 3,
+      "core": [
+        406,
+        712,
+        1265,
+        731
+      ],
+      "cross_gcds": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "same_side_gcds": [
+        2,
+        1
+      ],
+      "quotients": [
+        -7904,
+        1497,
+        -772,
+        468
+      ],
+      "extended_height_ratio": "7904/1265",
+      "pair_height_ratios": [
+        {
+          "pair": [
+            0,
+            1
+          ],
+          "ratio": "356/1265"
+        },
+        {
+          "pair": [
+            0,
+            2
+          ],
+          "ratio": "1"
+        },
+        {
+          "pair": [
+            0,
+            3
+          ],
+          "ratio": "731/1265"
+        },
+        {
+          "pair": [
+            1,
+            2
+          ],
+          "ratio": "1"
+        },
+        {
+          "pair": [
+            1,
+            3
+          ],
+          "ratio": "731/1265"
+        },
+        {
+          "pair": [
+            2,
+            3
+          ],
+          "ratio": "1"
+        }
+      ],
+      "extended_vector_primitive": true
+    }
+  ],
+  "symbolic_hypothesis_controls": [
+    {
+      "control": "r_equals_one_is_essential",
+      "r": 1,
+      "coordinates": [
+        "2*t",
+        "4*t + 1",
+        "2*t + 1",
+        "6*t + 1"
+      ],
+      "quotients": [
+        "-16*t - 4",
+        "-8*t",
+        "6*t + 1",
+        "2*t + 1"
+      ],
+      "pairwise_resultants": [
+        "2",
+        "2",
+        "2",
+        "2",
+        "-2",
+        "-4"
+      ],
+      "meaning": "Explicit symbolic hypothesis control, not a new binary or ternary core."
+    },
+    {
+      "control": "bilateral_cage_is_essential",
+      "r": 2,
+      "coordinates": [
+        "4*t + 1",
+        "1",
+        "8*t + 3",
+        "2*t + 1"
+      ],
+      "quotients": [
+        "12*t + 5",
+        "60*t**2 + 44*t + 8",
+        "-8*t - 1",
+        "-8*t"
+      ],
+      "pairwise_resultants": [
+        "1",
+        "4",
+        "2",
+        "1",
+        "1",
+        "2"
+      ],
+      "meaning": "Explicit symbolic hypothesis control, not a new binary or ternary core."
+    }
+  ],
+  "sympy_version": "1.14.0",
+  "non_claims": [
+    "No scan of new core domains.",
+    "The universal curve theorem has a written proof using classical height theory and Weil reciprocity.",
+    "These finite checks do not replace that proof or constitute Lean certification.",
+    "No global uniqueness or uniform numerical height bound."
+  ]
+}

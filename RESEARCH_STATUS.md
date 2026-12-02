@@ -1,5 +1,47 @@
 # Research status · RC3.3
 
+## Global obligation: all fixed curves and simultaneous arithmetic — 2 December 2026
+
+[Seven new scoped records](research/rc33/global-obligation-20261202/RESULTS_ES.md)
+extend fixed-line finiteness to **every fixed projective algebraic curve**,
+of any degree and genus, under the original crossed coprimalities, four
+normal divisibilities and bilateral cage. The proof uses exact height
+comparisons, Northcott and Weil reciprocity. It covers normal factors2
+and3 before the additional E/CRT realization filters. An independent
+resultant proof excludes equal-positive-degree polynomial families in
+all degrees. Any infinite global core set must therefore have Zariski
+closure of dimension at least two; global finiteness is not established.
+
+The full critical-polynomial route is settled for **every multiplicity
+vector**: the degree-sum intersection of the four gate-ideal powers is
+spanned only by the coordinate monomial, and lower degrees vanish.
+Consequently all bounded auxiliary quotients of this specified class
+are constant. This does not exclude other arithmetic invariants or
+all global height arguments.
+
+The complete four-splitting matrix has Smith invariants1,1,delta,0 with
+delta dividing3 or5, and exact complementary prime-support laws for its
+primitive left kernel. Every three rows are independent in the binary
+cage. Two of the four minor split factors exceed(A/11)^(1/3), and their
+full product has the stated lower growth of order A^(4/3). These
+constraints do not bound height above. All64 declared adjugate-dual
+repairs fail on the authentic binary control.
+
+Run `make global-obligation-verify` to replay the four new exact control
+suites and check frozen source hashes. The suite does **not** rerun a
+historical base prefix, factor atlas or global height census. Universal
+proofs and cross-reviews are separate from the finite checks. No new
+core, Lean formalization or remote CI execution is claimed.
+
+The pinned canonical import is now **MIN1>=284**, from the B283 receipt
+at scientific commit a10dad7fbba7b10214a469fd70c92c8c14ae7568 and its
+inherited prefix. Its proof and receipt were read, not rerun here.
+The MIN5 interval stays **208659198286..88011536665779**. Register:
+**167 records**. Global uniqueness, global finiteness, exact minima and
+the37/2/1 arithmetic frontier remain open or unchanged as specified.
+Manuscripts, original DOI and release tag are unchanged. Earlier
+sections are historical checkpoints with their original bounds.
+
 ## Structural global audit — 2 December 2026
 
 [Thirteen scoped records](research/rc33/structural-global-20261202/RESULTS_ES.md)

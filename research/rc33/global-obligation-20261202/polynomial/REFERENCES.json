@@ -1,0 +1,42 @@
+{
+  "schema": "RC33_CURVE_FINITENESS_PRIMARY_REFERENCES_V1",
+  "checked_date": "2026-12-02",
+  "sources": [
+    {
+      "id": "SILVERMAN_AWS_2024_HEIGHTS",
+      "author": "Joseph H. Silverman",
+      "title": "Canonical Heights on Abelian Varieties, Lecture 1: Construction and Properties of Canonical Heights",
+      "year": 2024,
+      "url": "https://swc-math.github.io/aws/2024/2024SilvermanLecture1Slides.pdf",
+      "locator": "First PDF page, Weil Height Machine Overview (a)-(e)",
+      "supports": "Normalization, functoriality, additivity, and Northcott finiteness for ample divisors.",
+      "source_type": "Author lecture slides hosted by the Arizona Winter School",
+      "web_ref": "turn644441916view0",
+      "source_read": true
+    },
+    {
+      "id": "STACKS_0B5X",
+      "author": "The Stacks Project Authors",
+      "title": "Lemma 33.44.14, Degrees on curves",
+      "url": "https://stacks.math.columbia.edu/tag/0B5X",
+      "locator": "Tag 0B5X",
+      "supports": "An invertible sheaf on a proper integral curve is ample exactly when its degree is positive.",
+      "source_type": "Official mathematical reference",
+      "web_ref": "turn892552070view1",
+      "source_read": true
+    },
+    {
+      "id": "EKM_WEIL_RECIPROCITY",
+      "authors": ["Richard Elman", "Nikita Karpenko", "Alexander Merkurjev"],
+      "title": "Algebraic and Geometric Theory of Quadratic Forms",
+      "version": "Author version of 6 February 2007",
+      "url": "https://www.math.ucla.edu/~rse/old_book/Kniga.pdf",
+      "locator": "Theorem 48.8, printed page212, PDF page222",
+      "supports": "Weil reciprocity for a complete integral curve; K2 specialization gives equality of evaluations on disjoint principal divisors.",
+      "source_type": "Author manuscript hosted by UCLA",
+      "web_ref": "turn987738573view1",
+      "source_read": true
+    }
+  ],
+  "attribution": "The application to the four-gate contract and the resulting curve-finiteness theorem are proved in CURVE_FINITENESS_ES.md. Standard dependencies are not claimed as new. Bibliographic priority for the contract theorem has not been established by an exhaustive literature review."
+}

@@ -1,0 +1,25 @@
+{
+  "schema": "RC33_COUPLED_SOURCE_PROVENANCE_V1",
+  "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+  "base_commit": "cd42c032967ca5558283b4a281111bbc4d128d07",
+  "prior_proof": {
+    "path": "research/rc33/structural-global-20261202/geometry/SYMMETRIC_GEOMETRY_AND_DUAL_ATLAS_ES.md",
+    "sha256": "bc71b6926e11a30cf1b85b6bc9cb238d88114b435e701fb6686ebf196260e77a"
+  },
+  "inherited_results": [
+    "Complete binary homogeneous four-gate contract and canonical odd splitting conventions.",
+    "Fixed-plane Plucker nondegeneracy; the new triple proof also establishes rank3 independently."
+  ],
+  "new_results": [
+    "Exact simultaneous Smith defect dividing3 or5.",
+    "Integral adjugate with primitive left kernel, parity, gcd laws and complementary prime support.",
+    "All four triple rows independent in the normal binary cage and explicit simultaneous factor-product bounds."
+  ],
+  "authentic_core": [
+    1089859,
+    1627375,
+    3121631,
+    2087631
+  ],
+  "computation_scope": "Fresh exact matrix and dual-map controls only; no previous atlas or base-prefix rerun."
+}

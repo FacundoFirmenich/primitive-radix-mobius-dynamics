@@ -1,0 +1,373 @@
+{
+  "status": "PASS",
+  "arithmetic": "Exact rational and polynomial coefficient matrices; no floating linear algebra",
+  "sympy_version": "1.14.0",
+  "uniform_symbolic_cases": [
+    {
+      "uniform_multiplicity": 1,
+      "degree": 4,
+      "matrix_shape": [
+        36,
+        35
+      ],
+      "rank_for_all_r_at_least_2": 34,
+      "kernel_dimension": 1,
+      "kernel_monomial_exponents": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "minors": [
+        {
+          "parity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 10,
+          "determinant": "r**4*(r - 1)**2*(r + 1)**2*(r**2 + 1)"
+        },
+        {
+          "parity": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "size": 4,
+          "determinant": "(r - 1)*(r + 1)"
+        },
+        {
+          "parity": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "size": 4,
+          "determinant": "r**2"
+        },
+        {
+          "parity": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "size": 4,
+          "determinant": "-1"
+        },
+        {
+          "parity": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "size": 4,
+          "determinant": "-r**2"
+        },
+        {
+          "parity": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "size": 4,
+          "determinant": "1"
+        },
+        {
+          "parity": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "size": 4,
+          "determinant": "-(r - 1)*(r + 1)"
+        }
+      ]
+    },
+    {
+      "uniform_multiplicity": 2,
+      "degree": 8,
+      "matrix_shape": [
+        180,
+        165
+      ],
+      "rank_for_all_r_at_least_2": 164,
+      "kernel_dimension": 1,
+      "kernel_monomial_exponents": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "minors": [
+        {
+          "parity": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "size": 34,
+          "determinant": "-r**16*(r - 1)**6*(r + 1)**6*(r**2 - 3)*(r**2 + 1)*(r**4 + 1)"
+        },
+        {
+          "parity": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "size": 20,
+          "determinant": "r**4*(r - 1)**6*(r + 1)**6*(r**2 - r + 1)*(r**2 + r + 1)"
+        },
+        {
+          "parity": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "size": 20,
+          "determinant": "r**12*(r - 1)**2*(r + 1)**2"
+        },
+        {
+          "parity": [
+            0,
+            1,
+            1,
+            0
+          ],
+          "size": 20,
+          "determinant": "-r**8*(r - 1)**2*(r + 1)**2*(r**2 - 2)"
+        },
+        {
+          "parity": [
+            1,
+            0,
+            0,
+            1
+          ],
+          "size": 20,
+          "determinant": "r**14*(r - 1)**2*(r + 1)**2"
+        },
+        {
+          "parity": [
+            1,
+            0,
+            1,
+            0
+          ],
+          "size": 20,
+          "determinant": "-r**10*(r - 1)**2*(r + 1)**2*(r**2 - 2)"
+        },
+        {
+          "parity": [
+            1,
+            1,
+            0,
+            0
+          ],
+          "size": 20,
+          "determinant": "-r**8*(r - 1)**2*(r + 1)**2*(r**2 - r + 1)*(r**2 + r + 1)"
+        },
+        {
+          "parity": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "size": 10,
+          "determinant": "r**4*(r - 1)**2*(r + 1)**2*(r**2 + 1)"
+        }
+      ]
+    }
+  ],
+  "nonvanishing_domain": "Every listed minor factor has no real root on [2,infinity), checked exactly by real-root counting.",
+  "weighted_finite_controls": [
+    {
+      "multiplicities": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 0,
+      "critical_dimension": 1,
+      "degree_below_dimension": null
+    },
+    {
+      "multiplicities": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 1,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        0,
+        1,
+        0,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 1,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 1,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "r": 2,
+      "critical_degree": 1,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        1,
+        1,
+        0,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 2,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "r": 2,
+      "critical_degree": 2,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        2,
+        0,
+        1,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 3,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        0,
+        2,
+        0,
+        1
+      ],
+      "r": 2,
+      "critical_degree": 3,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        2,
+        1,
+        1,
+        0
+      ],
+      "r": 2,
+      "critical_degree": 4,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        1,
+        2,
+        0,
+        1
+      ],
+      "r": 2,
+      "critical_degree": 4,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "r": 2,
+      "critical_degree": 6,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    },
+    {
+      "multiplicities": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "r": 2,
+      "critical_degree": 6,
+      "critical_dimension": 1,
+      "degree_below_dimension": 0
+    }
+  ],
+  "unit_weight_boundary_controls": [
+    {
+      "r": 1,
+      "multiplicity": 1,
+      "degree": 4,
+      "dimension": 4,
+      "within_theorem_hypotheses": false
+    },
+    {
+      "r": 1,
+      "multiplicity": 2,
+      "degree": 8,
+      "dimension": 9,
+      "within_theorem_hypotheses": false
+    }
+  ],
+  "generic_corner_residual": "alpha*beta*c_A - c_A*u*v",
+  "universal_theorem": "For every nonnegative four-entry multiplicity vector m and r>=2, the degree sum(m) intersection is spanned by the corresponding coordinate monomial; lower degrees are zero.",
+  "scope": "The all-multiplicity conclusion is proved by the written induction, not inferred from the finite controls.",
+  "core_search_executed": false,
+  "global_uniqueness_claimed": false
+}

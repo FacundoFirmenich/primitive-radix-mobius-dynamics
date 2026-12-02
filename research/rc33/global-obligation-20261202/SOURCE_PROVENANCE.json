@@ -1,0 +1,74 @@
+{
+  "schema": "RC33_GLOBAL_OBLIGATION_SOURCE_PROVENANCE_V1",
+  "date": "2026-12-02",
+  "base_public": {
+    "repository": "FacundoFirmenich/primitive-radix-mobius-dynamics",
+    "branch": "main",
+    "commit": "cd42c032967ca5558283b4a281111bbc4d128d07",
+    "tree": "0f8e7f76cab1a019409bd7f0031f5716387c5a2f"
+  },
+  "observed_private": {
+    "repository": "FacundoFirmenich/Kwantorithmics_mayab_iching",
+    "canonical_branch": "research/rc33-continuous-census",
+    "canonical_commit": "5a66161a97d21dc7e5a21a44a9bc6a1a78ae4731",
+    "sister_branch": "research/rc33-hyperaccess-holonomy",
+    "sister_commit": "0c7ed62e890d3d576c3f81673a8ced8a2bb1498b",
+    "current_json_blob": "3159bed1b0237cc1d5d4fcd5b1238bd7e7d86af4"
+  },
+  "new_mathematics": {
+    "fixed_curve": "Finiteness on every fixed projective algebraic curve, every degree and genus, under crossed gcds, four gates and bilateral cage.",
+    "resultants": "No cross-coprime equal-positive-degree polynomial four-gate family for r>=2.",
+    "critical_ideals": "All multiplicity vectors: critical degree intersection is one dimensional and lower degrees vanish.",
+    "simultaneous_matrix": "Smith invariants1,1,delta,0 with delta dividing3 or5; complementary factor/left-kernel support; all triples independent; product growth."
+  },
+  "imports": {
+    "MIN1": {
+      "lower_bound": 284,
+      "source": {
+        "path": "research/rc33_attack/minima/MIN1_20261202_NATIVE_B283/RECEIPT.json",
+        "commit": "a10dad7fbba7b10214a469fd70c92c8c14ae7568",
+        "git_blob_sha1": "ba038f35ce730f713b83bdb12c0bfd776396b443",
+        "proof_blob": "9bfa4b35f48ee45ca8a3aacf1b50db5119a15ece"
+      },
+      "read": [
+        "proof",
+        "receipt"
+      ],
+      "rerun_here": false,
+      "scope": "All heights and all finite cardinalities under canonical high closed strongly connected nonpermutational contract; B283 survivor {2/3}, both letters fixed",
+      "source_audit": {
+        "same_interval_generator": true,
+        "two_prunings_byte_identical": true,
+        "independent_final_fraction_audit": true,
+        "inherited_prefix_not_rerun": true
+      }
+    },
+    "MIN5": {
+      "lower_bound": 208659198286,
+      "upper_bound": 88011536665779,
+      "source": {
+        "path": "research/rc33_attack/minima/TRANSVERSAL_20261129_QUOTIENT_FIRST/RECEIPT.json",
+        "git_blob_sha1": "79cede952f1d4a4738d0ea2ef4d75f72493edc8a",
+        "archive": "research/rc33_attack/minima/TRANSVERSAL_20261129_QUOTIENT_FIRST/RC33_QUOTIENT_FIRST_CORE.tar.gz",
+        "archive_git_blob_sha1": "4d020744ac9da91c156fd1b9911f6bdf4c44cfd1",
+        "note": "Exact disjoint base-interval exclusion normal r3; imported new r2 bound with lambda>=43; no unconditional product cutoff."
+      },
+      "rerun_here": false
+    },
+    "recent_MIN5_constructive_diagnostic": {
+      "status": "NO_IMPROVED_WITNESS_DIAGNOSTIC_ONLY",
+      "receipt": "research/rc33_attack/minima/MIN5_UPPER_CONSTRUCTIVE_20261202/CLOSURE_DQ_REF_MM/RECEIPT.json",
+      "source_commit": "5a66161a97d21dc7e5a21a44a9bc6a1a78ae4731",
+      "preserved": true,
+      "not_reexecuted": true
+    }
+  },
+  "non_claims": [
+    "Global uniqueness, global finiteness and exact MIN1/MIN5 remain open.",
+    "No new global height, factor or base census.",
+    "No new core; known authentic controls only.",
+    "No new Lean formalization or remote CI execution.",
+    "All historical frontiers and protected manuscript/tag/DOI boundaries preserved."
+  ],
+  "standard_reference_policy": "Primary references are named in RESULTS_ES.md and polynomial/REFERENCES.json; applications to this contract have written proofs. No absolute novelty claim."
+}

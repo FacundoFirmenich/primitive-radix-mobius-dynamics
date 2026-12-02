@@ -1,0 +1,405 @@
+{
+  "schema_version": 2,
+  "claim_id": "RC33-GLOBAL-OBLIGATION-20261202",
+  "repository": {
+    "commit": "cd42c032967ca5558283b4a281111bbc4d128d07",
+    "dirty": true
+  },
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+    "-B",
+    "/workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/verify.py",
+    "--output",
+    "research/rc33/global-obligation-20261202/VERIFICATION.json",
+    "--manifest",
+    "research/rc33/global-obligation-20261202/RUN_MANIFEST.json",
+    "--log",
+    "research/rc33/global-obligation-20261202/VERIFY_LOG.txt"
+  ],
+  "environment": {
+    "software": [
+      {
+        "name": "Python",
+        "version": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]"
+      },
+      {
+        "name": "SymPy",
+        "version": "1.14.0"
+      }
+    ],
+    "hardware": "Linux-6.18.64-x86_64-with-glibc2.41"
+  },
+  "mathematics": {
+    "assertion_tested": "Frozen proof/source integrity, exact replay of all four declared route controls, and agreement of the seven claim records with the repository ledgers.",
+    "coefficient_domain": "Z and Q exact; symbolic polynomial identities and exact rational matrices over Q and Q[r].",
+    "conventions": "Ordered coordinates(A,C,D,Q); fixed r>=2 and original crossed-coprimality/bilateral-cage contract. Binary Smith controls keep odd complete canonical splittings.",
+    "inputs": [
+      "CLAIMS.csv",
+      "DEPENDENCIES.csv",
+      "INPUT_MANIFEST.json",
+      "README.md",
+      "RESULTS_ES.md",
+      "SOURCE_PROVENANCE.json",
+      "coupled/README_ES.md",
+      "coupled/RUN_MANIFEST.json",
+      "coupled/SIMULTANEOUS_SMITH_AND_GROWTH_ES.md",
+      "coupled/SOURCE_PROVENANCE.json",
+      "coupled/VERIFICATION.json",
+      "coupled/VERIFY_LOG.txt",
+      "coupled/run_checks.py",
+      "coupled/verify_coupled.py",
+      "polynomial/CROSS_REVIEW_COUPLED_ES.md",
+      "polynomial/CROSS_REVIEW_IDEALS_ES.md",
+      "polynomial/CURVE_FINITENESS_ES.md",
+      "polynomial/REFERENCES.json",
+      "polynomial/RUN_MANIFEST.json",
+      "polynomial/VERIFICATION.json",
+      "polynomial/VERIFY_LOG.txt",
+      "polynomial/run_curve_controls.py",
+      "polynomial/verify_curve_controls.py",
+      "quadratic/CROSS_REVIEW_CURVE_ES.md",
+      "quadratic/RESULTANT_OBSTRUCTION_ES.md",
+      "quadratic/RESULTANT_VERIFICATION.json",
+      "quadratic/RUN_MANIFEST.json",
+      "quadratic/VERIFY_LOG.txt",
+      "quadratic/conic_powers/CONIC_IDEAL_RIGIDITY_ES.md",
+      "quadratic/conic_powers/CONIC_IDEAL_VERIFICATION.json",
+      "quadratic/conic_powers/RUN_MANIFEST.json",
+      "quadratic/conic_powers/SYMBOLIC_MINORS.json",
+      "quadratic/conic_powers/VERIFY_LOG.txt",
+      "quadratic/conic_powers/conic_ideal_matrix.py",
+      "quadratic/conic_powers/run_conic_audit.py",
+      "quadratic/conic_powers/symbolic_minors.py",
+      "quadratic/conic_powers/verify_conic_ideals.py",
+      "quadratic/run_resultant_audit.py",
+      "quadratic/verify_resultants.py",
+      "subspace_audit/SUBSPACE_APPLICABILITY_ES.md",
+      "verify.py"
+    ],
+    "bounds": {
+      "authentic_curve_controls": 2,
+      "symbolic_boundary_families": 2,
+      "symbolic_uniform_ideal_multiplicities": [
+        1,
+        2
+      ],
+      "weighted_ideal_domains": 13,
+      "lower_degree_ideal_domains": 12,
+      "smith_small_coordinate_max": 61,
+      "smith_small_tuples": 287,
+      "smith_oriented_matrices": 4592,
+      "authentic_orientations": 16,
+      "dual_candidates": 64,
+      "new_global_census": false
+    },
+    "non_claims": [
+      "No global finiteness, global uniqueness, uniform all-curve height bound or exact minimum.",
+      "No new core or new census over a global height, factor or base domain.",
+      "The universal statements follow from written proofs, not from these finite controls.",
+      "Imported MIN1>=284 and the MIN5 interval were not recomputed.",
+      "No new Lean formalization or remote CI execution."
+    ]
+  },
+  "randomness": {
+    "used": false,
+    "generator": "",
+    "seed": null
+  },
+  "run": {
+    "started_at": "2026-12-02T17:55:12.258306+00:00",
+    "runtime_seconds": 3.284426936001182,
+    "exit_status": 0,
+    "status": "completed",
+    "resource_limits": {
+      "memory_bytes": null,
+      "cpu_seconds": null,
+      "max_cores": 1,
+      "max_threads": 1
+    }
+  },
+  "outputs": [
+    {
+      "path": "VERIFICATION.json",
+      "sha256": "03f003a8a6fc37a70eb448c61c5f7a049891d954e5a8e508dce08b9b91437ee7",
+      "kind": "result"
+    },
+    {
+      "path": "VERIFY_LOG.txt",
+      "sha256": "134b7818b2eaff6e55d48818554ebcead4061d1e44262775c7eb9bfc849c9254",
+      "kind": "log"
+    }
+  ],
+  "checks": [
+    "All frozen hashes agree before and after the replay.",
+    "All route input/output hashes match their recorded v2 manifests.",
+    "All four exact replay results equal the frozen route results.",
+    "All seven claim records and their dependency endpoints are consistent."
+  ],
+  "result": "PASS for the stated controls and integrity. Global finiteness and uniqueness remain open.",
+  "residual_risks": [
+    "Written universal proofs are not a formal Lean verification.",
+    "Height constants depend on each fixed curve.",
+    "The specified auxiliary-ideal obstruction does not rule out all global methods.",
+    "The adjugate dual test covers only the declared pattern repairs on the authentic core."
+  ],
+  "input_artifacts": [
+    {
+      "path": "CLAIMS.csv",
+      "sha256": "1b9a97b480852531aa2b4f99afa06c003630dfb3069eb1b8da79ce8d3f47dd1b",
+      "sha256_after": "1b9a97b480852531aa2b4f99afa06c003630dfb3069eb1b8da79ce8d3f47dd1b"
+    },
+    {
+      "path": "DEPENDENCIES.csv",
+      "sha256": "0bfe3a3196f4d9d3436f1b02e0ead60440b8fa7bc6dced02c34caa8df6334b4d",
+      "sha256_after": "0bfe3a3196f4d9d3436f1b02e0ead60440b8fa7bc6dced02c34caa8df6334b4d"
+    },
+    {
+      "path": "INPUT_MANIFEST.json",
+      "sha256": "eaddb5eacfc9b73d57cb0d9b822d6a7d35f23e93349d2c250a2899288443a10f",
+      "sha256_after": "eaddb5eacfc9b73d57cb0d9b822d6a7d35f23e93349d2c250a2899288443a10f"
+    },
+    {
+      "path": "README.md",
+      "sha256": "9d5636cd5d3f876490f9618618a6b155872015809863f20a33ca253bbad9454c",
+      "sha256_after": "9d5636cd5d3f876490f9618618a6b155872015809863f20a33ca253bbad9454c"
+    },
+    {
+      "path": "RESULTS_ES.md",
+      "sha256": "c2c903a1b3a8ba577bed68c49019b3ffd1b17488afdd16d03a699b49ffd4bfd1",
+      "sha256_after": "c2c903a1b3a8ba577bed68c49019b3ffd1b17488afdd16d03a699b49ffd4bfd1"
+    },
+    {
+      "path": "SOURCE_PROVENANCE.json",
+      "sha256": "e8b1322abdaabdc328e5fa2ec953a299f28926a37af894d0d37d90a7b2e4f16a",
+      "sha256_after": "e8b1322abdaabdc328e5fa2ec953a299f28926a37af894d0d37d90a7b2e4f16a"
+    },
+    {
+      "path": "coupled/README_ES.md",
+      "sha256": "8c92e661008c4e4e16b05176abbe5fb05b5344923291594b1190738e8c037545",
+      "sha256_after": "8c92e661008c4e4e16b05176abbe5fb05b5344923291594b1190738e8c037545"
+    },
+    {
+      "path": "coupled/RUN_MANIFEST.json",
+      "sha256": "5d273a022683775a986a8f8a5490519022721d551d90d4641e9c015d7cd948e7",
+      "sha256_after": "5d273a022683775a986a8f8a5490519022721d551d90d4641e9c015d7cd948e7"
+    },
+    {
+      "path": "coupled/SIMULTANEOUS_SMITH_AND_GROWTH_ES.md",
+      "sha256": "4f219cbda07a368ae26fef32b14aea899193675148c81ef4ba1360c8c9d4fbe9",
+      "sha256_after": "4f219cbda07a368ae26fef32b14aea899193675148c81ef4ba1360c8c9d4fbe9"
+    },
+    {
+      "path": "coupled/SOURCE_PROVENANCE.json",
+      "sha256": "059034a76a6945d7d83186e0f4a21410822c3ab0383045eb40eb4018d3d379fc",
+      "sha256_after": "059034a76a6945d7d83186e0f4a21410822c3ab0383045eb40eb4018d3d379fc"
+    },
+    {
+      "path": "coupled/VERIFICATION.json",
+      "sha256": "eb404129f9b268a2dbf89acb6744c8940b6c86e926e77c8316707568d9091c97",
+      "sha256_after": "eb404129f9b268a2dbf89acb6744c8940b6c86e926e77c8316707568d9091c97"
+    },
+    {
+      "path": "coupled/VERIFY_LOG.txt",
+      "sha256": "9d85b0463bc85c915b25c0b3ab9970379ce2727b1ead1fd031b6f1fb2c072f62",
+      "sha256_after": "9d85b0463bc85c915b25c0b3ab9970379ce2727b1ead1fd031b6f1fb2c072f62"
+    },
+    {
+      "path": "coupled/run_checks.py",
+      "sha256": "f9842ab8fca7984123a26801ab067f707225a22b8f479ba3e6e080f639998392",
+      "sha256_after": "f9842ab8fca7984123a26801ab067f707225a22b8f479ba3e6e080f639998392"
+    },
+    {
+      "path": "coupled/verify_coupled.py",
+      "sha256": "a531cde68aa35e5c57d0cf1cd6b829be8acacb0a3e4203b10ee08585eb149181",
+      "sha256_after": "a531cde68aa35e5c57d0cf1cd6b829be8acacb0a3e4203b10ee08585eb149181"
+    },
+    {
+      "path": "polynomial/CROSS_REVIEW_COUPLED_ES.md",
+      "sha256": "c2482c4a1716afc7e397e4e08e51120a2771bc298e4cc1408cf4ab11b919e126",
+      "sha256_after": "c2482c4a1716afc7e397e4e08e51120a2771bc298e4cc1408cf4ab11b919e126"
+    },
+    {
+      "path": "polynomial/CROSS_REVIEW_IDEALS_ES.md",
+      "sha256": "34c28ed005edc6b5dbf22928e21f7b924d533ae240250e1cf02d3819711ce9d5",
+      "sha256_after": "34c28ed005edc6b5dbf22928e21f7b924d533ae240250e1cf02d3819711ce9d5"
+    },
+    {
+      "path": "polynomial/CURVE_FINITENESS_ES.md",
+      "sha256": "e6127cb3ab88d37694d9f4d7f6d8d173e07634b926148dae86a468230925b105",
+      "sha256_after": "e6127cb3ab88d37694d9f4d7f6d8d173e07634b926148dae86a468230925b105"
+    },
+    {
+      "path": "polynomial/REFERENCES.json",
+      "sha256": "6e898758547e3e023cf606a930d50e86c27eabef68372c74972e24f2d53ff929",
+      "sha256_after": "6e898758547e3e023cf606a930d50e86c27eabef68372c74972e24f2d53ff929"
+    },
+    {
+      "path": "polynomial/RUN_MANIFEST.json",
+      "sha256": "359ce0888b3ffbd4feba91aaefcbceeaee88de6420511b06e679b67930c790fe",
+      "sha256_after": "359ce0888b3ffbd4feba91aaefcbceeaee88de6420511b06e679b67930c790fe"
+    },
+    {
+      "path": "polynomial/VERIFICATION.json",
+      "sha256": "8c73aef30f9895bd14b7d170e2a3334e03b202c104d1fcd7f66baa87fc45f8a9",
+      "sha256_after": "8c73aef30f9895bd14b7d170e2a3334e03b202c104d1fcd7f66baa87fc45f8a9"
+    },
+    {
+      "path": "polynomial/VERIFY_LOG.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "polynomial/run_curve_controls.py",
+      "sha256": "8a81b47173075c2da48ef373994100aa3d2dc853c4a83ea921d837e72b251c0b",
+      "sha256_after": "8a81b47173075c2da48ef373994100aa3d2dc853c4a83ea921d837e72b251c0b"
+    },
+    {
+      "path": "polynomial/verify_curve_controls.py",
+      "sha256": "27b1a786030ba395adf57c78d9e79ab75c5e393f8147053d22eb5145063fceb2",
+      "sha256_after": "27b1a786030ba395adf57c78d9e79ab75c5e393f8147053d22eb5145063fceb2"
+    },
+    {
+      "path": "quadratic/CROSS_REVIEW_CURVE_ES.md",
+      "sha256": "157a1d63231a38764579a8d785b9c694bc3ecafee1be9c1c149dcac1d48e594b",
+      "sha256_after": "157a1d63231a38764579a8d785b9c694bc3ecafee1be9c1c149dcac1d48e594b"
+    },
+    {
+      "path": "quadratic/RESULTANT_OBSTRUCTION_ES.md",
+      "sha256": "9565c75b9d344849593a9dc3ac93c61571ef0370fe6ba196a60603936e24960c",
+      "sha256_after": "9565c75b9d344849593a9dc3ac93c61571ef0370fe6ba196a60603936e24960c"
+    },
+    {
+      "path": "quadratic/RESULTANT_VERIFICATION.json",
+      "sha256": "d61c47abb928487f56afa2c850ac28078ec41be53fc7d4937af140dfd5b0eb6d",
+      "sha256_after": "d61c47abb928487f56afa2c850ac28078ec41be53fc7d4937af140dfd5b0eb6d"
+    },
+    {
+      "path": "quadratic/RUN_MANIFEST.json",
+      "sha256": "eb5f4a89af94c8d904a2358937ced08801c6546de9bd56e31fba77cdc159210d",
+      "sha256_after": "eb5f4a89af94c8d904a2358937ced08801c6546de9bd56e31fba77cdc159210d"
+    },
+    {
+      "path": "quadratic/VERIFY_LOG.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "quadratic/conic_powers/CONIC_IDEAL_RIGIDITY_ES.md",
+      "sha256": "c633bfa4a110e5239d82c10e6475b95634c592b27abee36f3f71f0589d6421ef",
+      "sha256_after": "c633bfa4a110e5239d82c10e6475b95634c592b27abee36f3f71f0589d6421ef"
+    },
+    {
+      "path": "quadratic/conic_powers/CONIC_IDEAL_VERIFICATION.json",
+      "sha256": "7c10bf1b7dd66f1f8b9f94b7a615fac477c1b39974595956a9f079ad365ab993",
+      "sha256_after": "7c10bf1b7dd66f1f8b9f94b7a615fac477c1b39974595956a9f079ad365ab993"
+    },
+    {
+      "path": "quadratic/conic_powers/RUN_MANIFEST.json",
+      "sha256": "62d992bf84d67cf5060f08f035554d9e593dd805bbb13bd91454ad9cd79728fb",
+      "sha256_after": "62d992bf84d67cf5060f08f035554d9e593dd805bbb13bd91454ad9cd79728fb"
+    },
+    {
+      "path": "quadratic/conic_powers/SYMBOLIC_MINORS.json",
+      "sha256": "f69f703d68416f964a158f988a6adf4301b32c5bf87fe4f2e28a0aa0cc34c4e7",
+      "sha256_after": "f69f703d68416f964a158f988a6adf4301b32c5bf87fe4f2e28a0aa0cc34c4e7"
+    },
+    {
+      "path": "quadratic/conic_powers/VERIFY_LOG.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha256_after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "quadratic/conic_powers/conic_ideal_matrix.py",
+      "sha256": "d5ac4df531d8514f9013909dd44044a3f2267e7152194a633d7badd31c461d4b",
+      "sha256_after": "d5ac4df531d8514f9013909dd44044a3f2267e7152194a633d7badd31c461d4b"
+    },
+    {
+      "path": "quadratic/conic_powers/run_conic_audit.py",
+      "sha256": "6dd13f46018aaffcd64b512e519e2b55d587cda0d241f16501e12e8e08023d6d",
+      "sha256_after": "6dd13f46018aaffcd64b512e519e2b55d587cda0d241f16501e12e8e08023d6d"
+    },
+    {
+      "path": "quadratic/conic_powers/symbolic_minors.py",
+      "sha256": "e212720b67f258a25dc384fb638311673fe81ec13b6bac7a72962128a34a4bc1",
+      "sha256_after": "e212720b67f258a25dc384fb638311673fe81ec13b6bac7a72962128a34a4bc1"
+    },
+    {
+      "path": "quadratic/conic_powers/verify_conic_ideals.py",
+      "sha256": "95afee7c1d821f226754c7fea3ef91111d1d928498b13a9c292a17cb60150ed4",
+      "sha256_after": "95afee7c1d821f226754c7fea3ef91111d1d928498b13a9c292a17cb60150ed4"
+    },
+    {
+      "path": "quadratic/run_resultant_audit.py",
+      "sha256": "12745839aac6bb1f579fd3b619062579d24c80ff88cb4139805cdf710dcfe3fb",
+      "sha256_after": "12745839aac6bb1f579fd3b619062579d24c80ff88cb4139805cdf710dcfe3fb"
+    },
+    {
+      "path": "quadratic/verify_resultants.py",
+      "sha256": "07775a065c45ccde5ead128c3c5970ae695d0a3d87c034ccb9afc458f248a6b5",
+      "sha256_after": "07775a065c45ccde5ead128c3c5970ae695d0a3d87c034ccb9afc458f248a6b5"
+    },
+    {
+      "path": "subspace_audit/SUBSPACE_APPLICABILITY_ES.md",
+      "sha256": "fd6b0ba9b79e856fb5c10b63c479381ecf2126c806cd899a1b168e4ee223c5e8",
+      "sha256_after": "fd6b0ba9b79e856fb5c10b63c479381ecf2126c806cd899a1b168e4ee223c5e8"
+    },
+    {
+      "path": "verify.py",
+      "sha256": "3f913ebf93d2b8f8475e4f3fb64fcf2e01c42232b5cff138f2b78a0784e41403",
+      "sha256_after": "3f913ebf93d2b8f8475e4f3fb64fcf2e01c42232b5cff138f2b78a0784e41403"
+    }
+  ],
+  "declared_results": [
+    "VERIFICATION.json"
+  ],
+  "subcommands": [
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/polynomial/verify_curve_controls.py",
+        "--output",
+        "/tmp/rc33-global-obligation-a06l5grt/curves.json"
+      ],
+      "cwd": "/tmp/rc33-global-obligation-a06l5grt",
+      "exit_status": 0,
+      "runtime_seconds": 0.3553508490003878
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/quadratic/verify_resultants.py",
+        "--output",
+        "/tmp/rc33-global-obligation-a06l5grt/resultants.json"
+      ],
+      "cwd": "/tmp/rc33-global-obligation-a06l5grt",
+      "exit_status": 0,
+      "runtime_seconds": 0.3701287140011118
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/quadratic/conic_powers/verify_conic_ideals.py",
+        "--output",
+        "/tmp/rc33-global-obligation-a06l5grt/critical_ideals.json"
+      ],
+      "cwd": "/tmp/rc33-global-obligation-a06l5grt",
+      "exit_status": 0,
+      "runtime_seconds": 1.4262198589985928
+    },
+    {
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+        "-B",
+        "/workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/coupled/verify_coupled.py",
+        "--output",
+        "/tmp/rc33-global-obligation-a06l5grt/simultaneous_matrix.json"
+      ],
+      "cwd": "/tmp/rc33-global-obligation-a06l5grt",
+      "exit_status": 0,
+      "runtime_seconds": 1.1246646640011022
+    }
+  ]
+}

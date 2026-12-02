@@ -1,0 +1,1 @@
+{"status": "PASS", "small_tuples": 287, "matrices": 4592, "known_orientations": 16, "dual_candidates": 64, "output": "/workspace/scratch/af8a134c327a/global_obligation_20261202/coupled/VERIFICATION.json"}

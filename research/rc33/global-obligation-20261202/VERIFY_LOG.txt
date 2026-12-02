@@ -1,0 +1,8 @@
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/polynomial/verify_curve_controls.py --output /tmp/rc33-global-obligation-a06l5grt/curves.json
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/quadratic/verify_resultants.py --output /tmp/rc33-global-obligation-a06l5grt/resultants.json
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/quadratic/conic_powers/verify_conic_ideals.py --output /tmp/rc33-global-obligation-a06l5grt/critical_ideals.json
+
+$ /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /workspace/scratch/af8a134c327a/global_obligation_20261202/repo/research/rc33/global-obligation-20261202/coupled/verify_coupled.py --output /tmp/rc33-global-obligation-a06l5grt/simultaneous_matrix.json
+{"status": "PASS", "small_tuples": 287, "matrices": 4592, "known_orientations": 16, "dual_candidates": 64, "output": "/tmp/rc33-global-obligation-a06l5grt/simultaneous_matrix.json"}

@@ -112,3 +112,7 @@ executed-offensive-verify:
 .PHONY: structural-global-verify
 structural-global-verify:
 	$(PYTHON) -B research/rc33/structural-global-20261202/verify.py --output outputs/reports/structural-global-20261202/VERIFICATION.json
+
+.PHONY: global-obligation-verify
+global-obligation-verify:
+	$(PYTHON) -B research/rc33/global-obligation-20261202/verify.py --output outputs/reports/global-obligation-20261202/VERIFICATION.json

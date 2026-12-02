@@ -218,3 +218,17 @@ GLOB11,GLOB10,separates_uniform_graph_and_known_fiber_obstructions
 GLOB12,GLOB2,uses_fixed_plane_residue_method
 GLOB13,EXE8,extends_imported_prefix
 GLOB13,MIN2,extends_with_imported_certificates
+OBL1,GLOB3,strengthens
+OBL1,GLOB1,uses_original_contract
+OBL2,GLOB2,strengthens
+OBL2,OBL1,generalizes_polynomial_obstruction
+OBL2,EXE3,extends_to_normal_factor3
+OBL3,GLOB1,uses_four_cycle_ideals
+OBL3,OBL2,distinguishes_local_and_global_models
+OBL4,GLOB1,uses_full_splittings
+OBL4,GLOB7,refines
+OBL5,OBL4,depends_on
+OBL5,GLOB2,strengthens
+OBL6,OBL4,depends_on
+OBL6,C011,uses_known_realization
+OBL7,GLOB13,extends_with_imported_certificates

@@ -1,0 +1,105 @@
+{
+  "status": "PASS",
+  "arithmetic": "Exact SymPy polynomials and integer/rational resultants",
+  "sympy_version": "1.14.0",
+  "symbolic_matrix_determinant": "(k - 1)*(k + 1)",
+  "generic_symmetry_domains": [
+    {
+      "generic_degrees": [
+        1,
+        1
+      ],
+      "identity": "PASS"
+    },
+    {
+      "generic_degrees": [
+        2,
+        2
+      ],
+      "identity": "PASS"
+    }
+  ],
+  "generic_multiplicativity_degrees": [
+    2,
+    1,
+    1
+  ],
+  "repeated_root_nonmonic_controls": [
+    {
+      "r": 2,
+      "A": "3*(T - 2)**2",
+      "Q": "5*T**2 + 7*T + 11",
+      "D": "31*T**2 - 70*T + 106",
+      "resultant_AD": 72900,
+      "resultant_AQ": 18225,
+      "n": 2,
+      "root_multiplicity": 2,
+      "leading_A": 3
+    },
+    {
+      "r": 3,
+      "A": "3*(T - 2)**2",
+      "Q": "5*T**2 + 7*T + 11",
+      "D": "36*T**2 - 63*T + 117",
+      "resultant_AD": 164025,
+      "resultant_AQ": 18225,
+      "n": 2,
+      "root_multiplicity": 2,
+      "leading_A": 3
+    }
+  ],
+  "hypothesis_boundary_examples": {
+    "unequal_degrees": {
+      "coordinates": [
+        "T",
+        "1",
+        "2*T + 1",
+        "T/2 + 1/2"
+      ],
+      "r": 2,
+      "degrees": [
+        1,
+        0,
+        1,
+        1
+      ],
+      "remainders": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "cross_gcds_constant": true,
+      "genuine_normal_core_family": false
+    },
+    "unit_weight": {
+      "coordinates": [
+        "T",
+        "2*T + 1",
+        "3*T + 1",
+        "T + 1"
+      ],
+      "r": 1,
+      "degrees": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "remainders": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "cross_gcds_constant": true,
+      "genuine_normal_core_family": false
+    }
+  },
+  "universal_theorem": "Four cross-coprime equal-positive-degree polynomial coordinates satisfying all four gates force r^(4n)=1.",
+  "limits": [
+    "The universal theorem is proved in the written argument, not inferred from these finite controls.",
+    "No global core enumeration or new core is claimed.",
+    "No uniform bound over all parameterized curves is claimed."
+  ]
+}
