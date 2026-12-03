@@ -25,3 +25,7 @@ The manuscript and supplementary manuscript are embargoed from this repository u
 - Integrity: `make seal && make integrity`
 
 No project-local copy of external workflow skills is permitted under `skills/`.
+
+## Owner reporting convention
+
+Read `USER_REPORTING_CONVENTIONS_ES.md`. The current MIN5 upper bound must be rendered exclusively as B* in user-facing text; never print its decimal expansion. The current task prioritizes an exact witness below B*.

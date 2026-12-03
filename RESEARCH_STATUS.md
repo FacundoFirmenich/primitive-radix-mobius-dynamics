@@ -1,5 +1,12 @@
 # Research status · RC3.3
 
+## Active constructive objective — 3 December 2026
+
+The owner requires the current MIN5 upper bound to be displayed exclusively
+as $B^\ast$. The active objective is an exactly verified five-state realization
+with base below B*. Searches without an improving witness do not improve
+that upper bound. See `USER_REPORTING_CONVENTIONS_ES.md`.
+
 ## Global obligation: all fixed curves and simultaneous arithmetic — 2 December 2026
 
 [Seven new scoped records](research/rc33/global-obligation-20261202/RESULTS_ES.md)
@@ -36,7 +43,7 @@ core, Lean formalization or remote CI execution is claimed.
 The pinned canonical import is now **MIN1>=284**, from the B283 receipt
 at scientific commit a10dad7fbba7b10214a469fd70c92c8c14ae7568 and its
 inherited prefix. Its proof and receipt were read, not rerun here.
-The MIN5 interval stays **208659198286..88011536665779**. Register:
+The MIN5 interval stays **208659198286..B***. Register:
 **167 records**. Global uniqueness, global finiteness, exact minima and
 the37/2/1 arithmetic frontier remain open or unchanged as specified.
 Manuscripts, original DOI and release tag are unchanged. Earlier
@@ -68,7 +75,7 @@ asymptotic and all-variable independence remain unproved.
 The latest pinned canonical import is **MIN1>=283**, from B281–282 and its
 inherited prefix (scientific commit5cb7bfe84cbbf7d406b8c996e3cf2b334a99abb6).
 Those base certificates were read, not rerun here. The imported MIN5 interval
-stays **208659198286..88011536665779**. Current register: **160 records**.
+stays **208659198286..B***. Current register: **160 records**.
 Global uniqueness, exact minimum bases and the37/2/1 arithmetic frontier
 remain open or unchanged as specified. No new Lean or remote CI run is
 claimed. Manuscripts, original DOI and release tag are unchanged.
@@ -80,7 +87,7 @@ Earlier sections are historical checkpoints with their original bounds.
 record completed computations and new proofs. The new exact all-height,
 all-cardinality exclusion covers bases 207..260. With the pinned canonical
 prefix through 206, **MIN1>=261**. That historical prefix was imported, not
-rerun. The imported MIN5 interval remains **208659198286..88011536665779**;
+rerun. The imported MIN5 interval remains **208659198286..B***;
 the known upper witness was independently rechecked.
 
 The binary canonical factor box through 1501 exhausted 11,429,007,597 real
